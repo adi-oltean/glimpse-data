@@ -1,0 +1,24 @@
+id: 1022
+first_name: Indigo
+last_name: Example-22
+title: Software Engineer
+email: sample-22@example.invalid
+company: Example Workshop 3
+skills:
+- Python
+- SQL
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 3
+synced_at: '2026-10-31T00:00:00+00:00'
+applications:
+- id: 2022
+  job_id: 101
+  created_at: '2026-10-31T00:00:00+00:00'
+  updated_at: '2026-10-31T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags: []

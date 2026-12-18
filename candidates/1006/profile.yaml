@@ -1,0 +1,24 @@
+id: 1006
+first_name: Indigo
+last_name: Example-06
+title: Power Electronics Engineer
+email: sample-06@example.invalid
+company: Example Workshop 2
+skills:
+- SPICE
+- PCB
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 3
+synced_at: '2026-11-06T00:00:00+00:00'
+applications:
+- id: 2006
+  job_id: 103
+  created_at: '2026-11-06T00:00:00+00:00'
+  updated_at: '2026-11-06T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags: []

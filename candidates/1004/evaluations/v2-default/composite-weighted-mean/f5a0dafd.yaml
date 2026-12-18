@@ -1,0 +1,18 @@
+candidate_id: 1004
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-20T00:00:00+00:00'
+justifications:
+  mean: Generated example. Built a replay tool for delayed queue messages. Documented
+    6 test cases.
+input_hash: f5a0dafd
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/f5a0dafd.yaml
+at: '2026-11-20T00:00:00+00:00'
+model: simulated
+scores:
+  mean: 8.36
+overall_score: 8.36
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. Documented 6 test cases.

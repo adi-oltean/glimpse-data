@@ -1,0 +1,24 @@
+id: 1013
+first_name: Sage
+last_name: Example-13
+title: Software Engineer
+email: sample-13@example.invalid
+company: Example Workshop 4
+skills:
+- Python
+- SQL
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 2
+synced_at: '2026-09-18T00:00:00+00:00'
+applications:
+- id: 2013
+  job_id: 101
+  created_at: '2026-09-18T00:00:00+00:00'
+  updated_at: '2026-09-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags: []

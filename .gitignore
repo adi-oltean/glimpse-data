@@ -1,0 +1,15 @@
+.env*
+*.sock
+*.msgpack
+*.lock
+logs/
+rankings/
+scatter/
+*.log
+*.pdf
+*.docx
+*.jsonl
+annotations*
+feedback*
+preferences*
+agent_feedback*

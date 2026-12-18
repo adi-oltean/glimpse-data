@@ -1,0 +1,25 @@
+id: 1016
+first_name: Sky
+last_name: Example-16
+title: Software Engineer
+email: sample-16@example.invalid
+company: Example Workshop 2
+skills:
+- Python
+- SQL
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 1
+synced_at: '2026-12-12T00:00:00+00:00'
+applications:
+- id: 2016
+  job_id: 101
+  created_at: '2026-12-12T00:00:00+00:00'
+  updated_at: '2026-12-12T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- intern

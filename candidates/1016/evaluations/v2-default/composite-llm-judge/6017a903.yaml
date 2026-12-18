@@ -1,0 +1,32 @@
+candidate_id: 1016
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-12T00:00:00+00:00'
+justifications:
+  fit: Generated example. Built a replay tool for delayed queue messages. Documented
+    10 test cases.
+  smart: Generated example. Built a replay tool for delayed queue messages. Documented
+    10 test cases.
+  hardworking: Generated example. Built a replay tool for delayed queue messages.
+    Documented 10 test cases.
+  trust: Generated example. Built a replay tool for delayed queue messages. Documented
+    10 test cases.
+input_hash: 6017a903
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/6017a903.yaml
+at: '2026-12-12T00:00:00+00:00'
+model: simulated
+scores:
+  fit: 5.7
+  smart: 5.5
+  hardworking: 6.5
+  trust: 4.5
+overall_score: 5.7
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. Documented 10 test cases.
+confidences:
+  fit: 0.93
+  smart: 0.54
+  hardworking: 0.58
+  trust: 0.77
