@@ -1,0 +1,27 @@
+id: 3650
+first_name: Rowan Demo
+last_name: Example-2650
+title: Software Engineer
+email: sample-2650@example.invalid
+company: Example Workshop 23
+skills:
+- Python
+- SQL
+- TypeScript
+- PostgreSQL
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 23
+schools:
+- Example Technical College 18
+synced_at: '2026-11-22T01:10:56+00:00'
+applications:
+- id: 4650
+  job_id: 101
+  created_at: '2026-11-18T21:13:56+00:00'
+  updated_at: '2026-11-22T01:10:56+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

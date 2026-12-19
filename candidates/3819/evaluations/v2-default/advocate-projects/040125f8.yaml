@@ -1,0 +1,18 @@
+candidate_id: 3819
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-09T06:39:47+00:00'
+justifications:
+  ownership: Generated example. Traced intermittent reads to a chip-select timing
+    error. I documented the bench setup and documented 61 test cases.
+input_hash: 040125f8
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/040125f8.yaml
+at: '2026-12-09T06:39:47+00:00'
+model: simulated
+scores:
+  ownership: 6.4
+overall_score: 6.4
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I documented the bench setup and documented 61 test cases.

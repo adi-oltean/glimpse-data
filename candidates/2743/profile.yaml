@@ -1,0 +1,28 @@
+id: 2743
+first_name: Drew Demo
+last_name: Example-1743
+title: Power Electronics Engineer
+email: sample-1743@example.invalid
+company: Example Studio 25
+skills:
+- Magnetics
+- SPICE
+- Thermal analysis
+- EMI
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 25
+schools:
+- Example Technical College 9
+synced_at: '2026-07-20T02:12:23+00:00'
+applications:
+- id: 3743
+  job_id: 103
+  created_at: '2026-07-14T19:21:23+00:00'
+  updated_at: '2026-07-20T02:12:23+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-07-20T02:12:23+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3472
+first_name: Lee Demo
+last_name: Example-2472
+title: Power Electronics Engineer
+email: sample-2472@example.invalid
+company: Example Studio 16
+skills:
+- Thermal analysis
+- PCB
+- EMI
+- PWM
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 6
+synced_at: '2026-11-09T14:51:41+00:00'
+applications:
+- id: 4472
+  job_id: 103
+  created_at: '2026-11-03T07:31:41+00:00'
+  updated_at: '2026-11-09T14:51:41+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-09T14:51:41+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

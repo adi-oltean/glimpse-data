@@ -1,0 +1,25 @@
+id: 3320
+first_name: Morgan Demo
+last_name: Example-2320
+title: Software Engineer
+email: sample-2320@example.invalid
+company: Example Workshop 13
+skills:
+- Go
+- Python
+- Rust
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 5
+synced_at: '2026-10-24T08:02:04+00:00'
+applications:
+- id: 4320
+  job_id: 101
+  created_at: '2026-10-22T23:42:04+00:00'
+  updated_at: '2026-10-24T08:02:04+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 3964
+first_name: Kai Demo
+last_name: Example-2964
+title: Power Electronics Engineer
+email: sample-2964@example.invalid
+company: Example Workshop 3
+skills:
+- EMI
+- DC-DC
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 2
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4964
+  job_id: 103
+  created_at: '2026-12-14T09:16:13+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

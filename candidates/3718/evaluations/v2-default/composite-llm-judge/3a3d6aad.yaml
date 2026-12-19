@@ -1,0 +1,33 @@
+candidate_id: 3718
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-29T22:28:43+00:00'
+justifications:
+  fit: Generated example. Measured efficiency across the input range of a buck converter.
+    I checked startup under load and documented 41 test cases.
+  smart: Generated example. Measured efficiency across the input range of a buck converter.
+    I checked startup under load and documented 41 test cases.
+  hardworking: Generated example. Measured efficiency across the input range of a
+    buck converter. I checked startup under load and documented 41 test cases.
+  trust: Generated example. Measured efficiency across the input range of a buck converter.
+    I checked startup under load and documented 41 test cases.
+input_hash: 3a3d6aad
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/3a3d6aad.yaml
+at: '2026-11-29T22:28:43+00:00'
+model: simulated
+scores:
+  fit: 3.1
+  smart: 1
+  hardworking: 1
+  trust: 2.9
+overall_score: 3.1
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I checked startup under load and documented
+  41 test cases.
+confidences:
+  fit: 0.79
+  smart: 0.53
+  hardworking: 0.74
+  trust: 0.61

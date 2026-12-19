@@ -1,0 +1,26 @@
+id: 2734
+first_name: Blair Demo
+last_name: Example-1734
+title: Power Electronics Engineer
+email: sample-1734@example.invalid
+company: Example Works 28
+skills:
+- DC-DC
+- SPICE
+- EMI
+- PCB
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 28
+schools:
+- Example Technical College 16
+synced_at: '2026-07-12T04:01:30+00:00'
+applications:
+- id: 3734
+  job_id: 103
+  created_at: '2026-07-11T20:23:30+00:00'
+  updated_at: '2026-07-12T04:01:30+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

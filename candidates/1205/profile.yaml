@@ -1,0 +1,26 @@
+id: 1205
+first_name: Jamie Demo
+last_name: Example-0205
+title: Software Engineer
+email: sample-0205@example.invalid
+company: Example Studio 4
+skills:
+- SQL
+- TypeScript
+- Python
+- PostgreSQL
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 4
+schools:
+- Example Technical College 8
+synced_at: '2025-02-19T23:11:20+00:00'
+applications:
+- id: 2205
+  job_id: 101
+  created_at: '2025-02-18T21:45:20+00:00'
+  updated_at: '2025-02-19T23:11:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

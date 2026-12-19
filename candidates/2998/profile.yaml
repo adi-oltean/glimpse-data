@@ -1,0 +1,28 @@
+id: 2998
+first_name: Eden Demo
+last_name: Example-1998
+title: Power Electronics Engineer
+email: sample-1998@example.invalid
+company: Example Lab 16
+skills:
+- PWM
+- GaN
+- DC-DC
+- SPICE
+- Magnetics
+- PCB
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 16
+schools:
+- Example Technical College 18
+synced_at: '2026-09-30T06:00:13+00:00'
+applications:
+- id: 3998
+  job_id: 103
+  created_at: '2026-09-25T04:57:13+00:00'
+  updated_at: '2026-09-30T06:00:13+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

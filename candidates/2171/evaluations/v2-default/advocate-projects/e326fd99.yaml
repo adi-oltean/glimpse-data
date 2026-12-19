@@ -1,0 +1,18 @@
+candidate_id: 2171
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-12-26T02:16:32+00:00'
+justifications:
+  ownership: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 37 test cases.
+input_hash: e326fd99
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/e326fd99.yaml
+at: '2025-12-26T02:16:32+00:00'
+model: simulated
+scores:
+  ownership: 4.4
+overall_score: 4.4
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I profiled memory use at peak load and documented 37 test cases.

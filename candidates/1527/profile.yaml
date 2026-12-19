@@ -1,0 +1,28 @@
+id: 1527
+first_name: Jamie Demo
+last_name: Example-0527
+title: Electrical Engineer Intern
+email: sample-0527@example.invalid
+company: Example Lab 14
+skills:
+- SystemVerilog
+- UART
+- FPGA
+- VHDL
+- Verilog
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Lab 14
+schools:
+- Example Technical College 5
+synced_at: '2025-06-03T08:34:54+00:00'
+applications:
+- id: 2527
+  job_id: 102
+  created_at: '2025-05-30T07:54:54+00:00'
+  updated_at: '2025-06-03T08:34:54+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

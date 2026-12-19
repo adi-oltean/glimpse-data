@@ -1,0 +1,27 @@
+id: 2039
+first_name: Alex Demo
+last_name: Example-1039
+title: Software Engineer
+email: sample-1039@example.invalid
+company: Example Studio 25
+skills:
+- PostgreSQL
+- Redis
+- Kubernetes
+- TypeScript
+- SQL
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 25
+schools:
+- Example Technical College 19
+synced_at: '2025-11-11T23:52:10+00:00'
+applications:
+- id: 3039
+  job_id: 101
+  created_at: '2025-11-08T19:26:10+00:00'
+  updated_at: '2025-11-11T23:52:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

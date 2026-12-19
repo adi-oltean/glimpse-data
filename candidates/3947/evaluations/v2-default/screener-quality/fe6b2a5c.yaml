@@ -1,0 +1,18 @@
+candidate_id: 3947
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-15T15:43:49+00:00'
+justifications:
+  specificity: Generated example. Created a streaming parser for compressed trace
+    files. I profiled memory use at peak load and documented 61 test cases.
+input_hash: fe6b2a5c
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/fe6b2a5c.yaml
+at: '2026-12-15T15:43:49+00:00'
+model: simulated
+scores:
+  specificity: 1.9
+overall_score: 1.9
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 61 test cases.

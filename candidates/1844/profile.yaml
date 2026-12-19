@@ -1,0 +1,27 @@
+id: 1844
+first_name: Cedar Demo
+last_name: Example-0844
+title: Software Engineer
+email: sample-0844@example.invalid
+company: Example Lab 17
+skills:
+- Go
+- Python
+- TypeScript
+- Rust
+- SQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 19
+synced_at: '2025-09-12T11:58:50+00:00'
+applications:
+- id: 2844
+  job_id: 101
+  created_at: '2025-09-05T17:36:50+00:00'
+  updated_at: '2025-09-12T11:58:50+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

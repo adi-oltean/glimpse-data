@@ -1,0 +1,18 @@
+candidate_id: 1198
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-02-24T15:44:44+00:00'
+justifications:
+  role_fit: Generated example. Simulated load changes on a converter prototype. I
+    swept the input voltage and documented 25 test cases.
+input_hash: 7944d71b
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/7944d71b.yaml
+at: '2025-02-24T15:44:44+00:00'
+model: simulated
+scores:
+  role_fit: 6.6
+overall_score: 6.6
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I swept the input voltage and documented 25 test cases.

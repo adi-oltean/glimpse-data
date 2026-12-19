@@ -1,0 +1,25 @@
+id: 3133
+first_name: Casey Demo
+last_name: Example-2133
+title: Power Electronics Engineer
+email: sample-2133@example.invalid
+company: Example Lab 7
+skills:
+- Magnetics
+- PWM
+- SPICE
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 23
+synced_at: '2026-10-06T14:27:14+00:00'
+applications:
+- id: 4133
+  job_id: 103
+  created_at: '2026-10-06T09:44:14+00:00'
+  updated_at: '2026-10-06T14:27:14+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

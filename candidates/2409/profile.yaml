@@ -1,0 +1,26 @@
+id: 2409
+first_name: Casey Demo
+last_name: Example-1409
+title: Electrical Engineer Intern
+email: sample-1409@example.invalid
+company: Example Works 28
+skills:
+- FPGA
+- Verilog
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 28
+schools:
+- Example Technical College 19
+synced_at: '2026-03-22T23:10:19+00:00'
+applications:
+- id: 3409
+  job_id: 102
+  created_at: '2026-03-21T08:59:19+00:00'
+  updated_at: '2026-03-22T23:10:19+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

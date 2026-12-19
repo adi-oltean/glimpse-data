@@ -1,0 +1,26 @@
+id: 1537
+first_name: Eden Demo
+last_name: Example-0537
+title: Power Electronics Engineer
+email: sample-0537@example.invalid
+company: Example Lab 32
+skills:
+- GaN
+- SPICE
+- PCB
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 20
+synced_at: '2025-06-05T10:50:29+00:00'
+applications:
+- id: 2537
+  job_id: 103
+  created_at: '2025-06-04T17:52:29+00:00'
+  updated_at: '2025-06-05T10:50:29+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 3647
+first_name: Sky Demo
+last_name: Example-2647
+title: Software Engineer
+email: sample-2647@example.invalid
+company: Example Workshop 3
+skills:
+- SQL
+- TypeScript
+- Go
+- PostgreSQL
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 13
+synced_at: '2026-11-19T14:20:00+00:00'
+applications:
+- id: 4647
+  job_id: 101
+  created_at: '2026-11-18T15:53:00+00:00'
+  updated_at: '2026-11-19T14:20:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

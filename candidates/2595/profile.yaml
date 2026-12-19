@@ -1,0 +1,25 @@
+id: 2595
+first_name: Ash Demo
+last_name: Example-1595
+title: Electrical Engineer
+email: sample-1595@example.invalid
+company: Example Lab 6
+skills:
+- SystemVerilog
+- KiCad
+- I2C
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 8
+synced_at: '2026-05-26T14:20:23+00:00'
+applications:
+- id: 3595
+  job_id: 102
+  created_at: '2026-05-21T15:22:23+00:00'
+  updated_at: '2026-05-26T14:20:23+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

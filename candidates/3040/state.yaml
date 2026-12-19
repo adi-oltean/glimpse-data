@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-09-30T22:35:58+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-09-30T22:35:58+00:00'
+  hash: 0fc5775c
+md:
+  ok: true
+  at: '2026-09-30T22:35:58+00:00'
+  hash: d2396b2f
+enrich:
+  ok: true
+  at: '2026-09-30T22:35:58+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-09-30T22:35:58+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 33a6490d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/33a6490d.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.6
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      screener-quality:
+        input_hash: 561f3a97
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/561f3a97.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          specificity: 5.4
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      advocate-work-history:
+        input_hash: 6a8e7687
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/6a8e7687.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          delivery: 3.6
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      advocate-education:
+        input_hash: dde93f8b
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/dde93f8b.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          learning: 6.6
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      advocate-projects:
+        input_hash: 0742f3dd
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/0742f3dd.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          ownership: 5.8
+        overall_score: 5.8
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      composite-weighted-mean:
+        input_hash: 2b45267e
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/2b45267e.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          mean: 5.6
+        overall_score: 5.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+      composite-llm-judge:
+        input_hash: bc7c477c
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/bc7c477c.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores:
+          fit: 6.7
+          smart: 4.3
+          hardworking: 5.8
+          trust: 9.6
+        overall_score: 6.7
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+        confidences:
+          fit: 0.93
+          smart: 0.66
+          hardworking: 0.81
+          trust: 0.89
+    score: 6.7
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-09-30T22:35:58+00:00'
+    score: 6.6
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 33a6490d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/33a6490d.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-09-30T22:35:58+00:00'
+    score: 6.6
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 33a6490d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/33a6490d.yaml
+        at: '2026-09-30T22:35:58+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I recorded thermal images at full load
+          and documented 63 test cases.
+index_hash: 2b66c2e9ee0c

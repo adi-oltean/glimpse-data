@@ -1,0 +1,28 @@
+id: 2599
+first_name: Ash Demo
+last_name: Example-1599
+title: Power Electronics Engineer
+email: sample-1599@example.invalid
+company: Example Works 12
+skills:
+- Magnetics
+- DC-DC
+- GaN
+- Thermal analysis
+- EMI
+- PCB
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 12
+schools:
+- Example Technical College 15
+synced_at: '2026-05-28T10:44:58+00:00'
+applications:
+- id: 3599
+  job_id: 103
+  created_at: '2026-05-24T04:26:58+00:00'
+  updated_at: '2026-05-28T10:44:58+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

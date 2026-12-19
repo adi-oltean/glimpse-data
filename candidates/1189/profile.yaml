@@ -1,0 +1,26 @@
+id: 1189
+first_name: Mika Demo
+last_name: Example-0189
+title: Power Electronics Engineer
+email: sample-0189@example.invalid
+company: Example Workshop 21
+skills:
+- EMI
+- GaN
+- PWM
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 24
+synced_at: '2025-02-20T02:39:52+00:00'
+applications:
+- id: 2189
+  job_id: 103
+  created_at: '2025-02-14T19:00:52+00:00'
+  updated_at: '2025-02-20T02:39:52+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

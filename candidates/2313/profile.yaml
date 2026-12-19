@@ -1,0 +1,27 @@
+id: 2313
+first_name: Sage Demo
+last_name: Example-1313
+title: Electrical Engineer Intern
+email: sample-1313@example.invalid
+company: Example Works 10
+skills:
+- Verilog
+- I2C
+- KiCad
+- SPI
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Works 10
+schools:
+- Example Technical College 10
+synced_at: '2026-02-23T02:26:31+00:00'
+applications:
+- id: 3313
+  job_id: 102
+  created_at: '2026-02-16T15:47:31+00:00'
+  updated_at: '2026-02-23T02:26:31+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

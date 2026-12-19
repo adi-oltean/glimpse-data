@@ -1,0 +1,25 @@
+id: 2728
+first_name: Remy Demo
+last_name: Example-1728
+title: Power Electronics Engineer
+email: sample-1728@example.invalid
+company: Example Workshop 15
+skills:
+- Thermal analysis
+- PWM
+- SPICE
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 19
+synced_at: '2026-07-16T09:29:59+00:00'
+applications:
+- id: 3728
+  job_id: 103
+  created_at: '2026-07-10T07:03:59+00:00'
+  updated_at: '2026-07-16T09:29:59+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

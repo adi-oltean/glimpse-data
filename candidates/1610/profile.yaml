@@ -1,0 +1,27 @@
+id: 1610
+first_name: Jules Demo
+last_name: Example-0610
+title: Software Engineer
+email: sample-0610@example.invalid
+company: Example Workshop 2
+skills:
+- Kubernetes
+- Go
+- Redis
+- TypeScript
+- SQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 22
+synced_at: '2025-07-01T09:30:44+00:00'
+applications:
+- id: 2610
+  job_id: 101
+  created_at: '2025-06-25T22:03:44+00:00'
+  updated_at: '2025-07-01T09:30:44+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2189
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-01-03T19:27:08+00:00'
+justifications:
+  learning: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 25 test cases.
+input_hash: 0b5aa481
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/0b5aa481.yaml
+at: '2026-01-03T19:27:08+00:00'
+model: simulated
+scores:
+  learning: 8.2
+overall_score: 8.2
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 25 test cases.

@@ -1,26 +1,27 @@
 id: 1028
-first_name: River
-last_name: Example-28
+first_name: Avery Demo
+last_name: Example-0028
 title: Software Engineer
-email: sample-28@example.invalid
-company: Example Workshop 4
+email: sample-0028@example.invalid
+company: Example Workshop 25
 skills:
+- Rust
 - Python
-- SQL
+- Kubernetes
 - Redis
-headline: Built a replay tool for delayed queue messages
+- TypeScript
+headline: Created a streaming parser for compressed trace files
 companies:
-- Example Workshop 4
+- Example Workshop 25
 schools:
-- Example Technical College 1
-synced_at: '2026-09-19T00:00:00+00:00'
+- Example Technical College 19
+synced_at: '2025-01-01T10:10:50+00:00'
 applications:
 - id: 2028
   job_id: 101
-  created_at: '2026-09-19T00:00:00+00:00'
-  updated_at: '2026-09-19T00:00:00+00:00'
-  stage_name: Review
-  status: rejected
-  rejected_at: '2026-09-19T00:00:00+00:00'
-  rejected_by: Demo Reviewer
-tags: []
+  created_at: '2024-12-27T18:55:50+00:00'
+  updated_at: '2025-01-01T10:10:50+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

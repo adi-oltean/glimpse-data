@@ -1,0 +1,26 @@
+id: 2358
+first_name: Max Demo
+last_name: Example-1358
+title: Electrical Engineer Intern
+email: sample-1358@example.invalid
+company: Example Workshop 6
+skills:
+- SPI
+- SystemVerilog
+- UART
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 8
+synced_at: '2026-03-03T09:00:23+00:00'
+applications:
+- id: 3358
+  job_id: 102
+  created_at: '2026-03-02T18:41:23+00:00'
+  updated_at: '2026-03-03T09:00:23+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-06-13T20:49:27+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-06-13T20:49:27+00:00'
+  hash: be293b6b
+md:
+  ok: true
+  at: '2025-06-13T20:49:27+00:00'
+  hash: 7096f94d
+enrich:
+  ok: true
+  at: '2025-06-13T20:49:27+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-06-13T20:49:27+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 138f2436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/138f2436.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.9
+        overall_score: 7.9
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      screener-quality:
+        input_hash: 5041ac63
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/5041ac63.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          specificity: 7.5
+        overall_score: 7.5
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      advocate-work-history:
+        input_hash: 2c3a7475
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/2c3a7475.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          delivery: 7.3
+        overall_score: 7.3
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      advocate-education:
+        input_hash: 845867d9
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/845867d9.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          learning: 7.8
+        overall_score: 7.8
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      advocate-projects:
+        input_hash: 93a3b301
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/93a3b301.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          ownership: 4.5
+        overall_score: 4.5
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      composite-weighted-mean:
+        input_hash: 85b8be71
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/85b8be71.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          mean: 7.0
+        overall_score: 7.0
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+      composite-llm-judge:
+        input_hash: 2a31ed09
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/2a31ed09.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores:
+          fit: 8.1
+          smart: 9.8
+          hardworking: 5.7
+          trust: 7.7
+        overall_score: 8.1
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+        confidences:
+          fit: 0.9
+          smart: 0.87
+          hardworking: 0.8
+          trust: 0.7
+    score: 8.1
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-06-13T20:49:27+00:00'
+    score: 7.9
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 138f2436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/138f2436.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.9
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-06-13T20:49:27+00:00'
+    score: 7.9
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 138f2436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/138f2436.yaml
+        at: '2025-06-13T20:49:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.9
+        brief: Simulated review for electrical-engineer. Traced intermittent reads
+          to a chip-select timing error. I captured traces on a logic analyzer and
+          documented 8 test cases.
+index_hash: 8f75b823356a

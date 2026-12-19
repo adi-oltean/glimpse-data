@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: f45a0a33
+md:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: 9199eead
+enrich:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: c0264bda
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c0264bda.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.7
+        overall_score: 6.7
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      screener-quality:
+        input_hash: 0ca94937
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/0ca94937.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          specificity: 6.7
+        overall_score: 6.7
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      advocate-work-history:
+        input_hash: 1a318678
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/1a318678.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          delivery: 2.3
+        overall_score: 2.3
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      advocate-education:
+        input_hash: 6503c33c
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/6503c33c.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          learning: 5.6
+        overall_score: 5.6
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      advocate-projects:
+        input_hash: ca2979da
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/ca2979da.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          ownership: 6.9
+        overall_score: 6.9
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      composite-weighted-mean:
+        input_hash: 3c933b2e
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/3c933b2e.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          mean: 5.64
+        overall_score: 5.64
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+      composite-llm-judge:
+        input_hash: 1804585a
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/1804585a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          fit: 6.3
+          smart: 4.1
+          hardworking: 5.5
+          trust: 5.5
+        overall_score: 6.3
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+        confidences:
+          fit: 0.57
+          smart: 0.8
+          hardworking: 0.59
+          trust: 0.57
+    score: 6.3
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 6.7
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: c0264bda
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c0264bda.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.7
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 6.7
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: c0264bda
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c0264bda.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.7
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I captured traces on a logic analyzer and documented 38
+          test cases.
+index_hash: bdeac1390ddb

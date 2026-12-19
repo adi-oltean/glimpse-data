@@ -1,0 +1,28 @@
+id: 1856
+first_name: Remy Demo
+last_name: Example-0856
+title: Software Engineer
+email: sample-0856@example.invalid
+company: Example Workshop 25
+skills:
+- SQL
+- PostgreSQL
+- Go
+- Rust
+- Redis
+- TypeScript
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 25
+schools:
+- Example Technical College 12
+synced_at: '2025-09-12T09:50:09+00:00'
+applications:
+- id: 2856
+  job_id: 101
+  created_at: '2025-09-11T01:25:09+00:00'
+  updated_at: '2025-09-12T09:50:09+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

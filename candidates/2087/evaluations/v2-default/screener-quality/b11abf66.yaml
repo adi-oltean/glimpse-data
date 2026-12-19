@@ -1,0 +1,18 @@
+candidate_id: 2087
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-11-23T01:26:39+00:00'
+justifications:
+  specificity: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I replayed traffic from a test harness and documented 42 test cases.
+input_hash: b11abf66
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/b11abf66.yaml
+at: '2025-11-23T01:26:39+00:00'
+model: simulated
+scores:
+  specificity: 1.2
+overall_score: 1.2
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I replayed traffic from a test harness and documented 42 test cases.

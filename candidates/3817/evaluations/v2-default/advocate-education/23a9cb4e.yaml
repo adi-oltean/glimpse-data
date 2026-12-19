@@ -1,0 +1,19 @@
+candidate_id: 3817
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-09T10:24:33+00:00'
+justifications:
+  learning: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 52 test cases.
+input_hash: 23a9cb4e
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/23a9cb4e.yaml
+at: '2026-12-09T10:24:33+00:00'
+model: simulated
+scores:
+  learning: 5.7
+overall_score: 5.7
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I compared measurements with the circuit model and documented 52 test
+  cases.

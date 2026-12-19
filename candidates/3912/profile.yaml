@@ -1,0 +1,29 @@
+id: 3912
+first_name: Jules Demo
+last_name: Example-2912
+title: Electrical Engineer Intern
+email: sample-2912@example.invalid
+company: Example Studio 13
+skills:
+- SPI
+- I2C
+- KiCad
+- VHDL
+- Verilog
+- FPGA
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Studio 13
+schools:
+- Example Technical College 10
+synced_at: '2026-12-15T15:09:57+00:00'
+applications:
+- id: 4912
+  job_id: 102
+  created_at: '2026-12-10T13:08:57+00:00'
+  updated_at: '2026-12-15T15:09:57+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

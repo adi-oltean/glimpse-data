@@ -1,0 +1,26 @@
+id: 3970
+first_name: Kai Demo
+last_name: Example-2970
+title: Power Electronics Engineer
+email: sample-2970@example.invalid
+company: Example Studio 23
+skills:
+- GaN
+- Magnetics
+- DC-DC
+- SPICE
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 23
+schools:
+- Example Technical College 15
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4970
+  job_id: 103
+  created_at: '2026-12-15T01:22:40+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

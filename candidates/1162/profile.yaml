@@ -1,0 +1,30 @@
+id: 1162
+first_name: Sky Demo
+last_name: Example-0162
+title: Power Electronics Engineer
+email: sample-0162@example.invalid
+company: Example Studio 1
+skills:
+- EMI
+- PCB
+- DC-DC
+- GaN
+- Magnetics
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 1
+schools:
+- Example Technical College 8
+synced_at: '2025-02-08T02:51:50+00:00'
+applications:
+- id: 2162
+  job_id: 103
+  created_at: '2025-02-07T23:49:50+00:00'
+  updated_at: '2025-02-08T02:51:50+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-02-08T02:51:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

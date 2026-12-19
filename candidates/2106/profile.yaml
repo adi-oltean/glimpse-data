@@ -1,0 +1,26 @@
+id: 2106
+first_name: Remy Demo
+last_name: Example-1106
+title: Electrical Engineer
+email: sample-1106@example.invalid
+company: Example Works 2
+skills:
+- KiCad
+- Verilog
+- UART
+- SystemVerilog
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 2
+schools:
+- Example Technical College 23
+synced_at: '2025-12-04T04:52:02+00:00'
+applications:
+- id: 3106
+  job_id: 102
+  created_at: '2025-11-28T15:43:02+00:00'
+  updated_at: '2025-12-04T04:52:02+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

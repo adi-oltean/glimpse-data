@@ -1,0 +1,29 @@
+id: 2673
+first_name: Riley Demo
+last_name: Example-1673
+title: Electrical Engineer Intern
+email: sample-1673@example.invalid
+company: Example Lab 1
+skills:
+- UART
+- SystemVerilog
+- VHDL
+- I2C
+- SPI
+- FPGA
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 23
+synced_at: '2026-06-25T10:17:22+00:00'
+applications:
+- id: 3673
+  job_id: 102
+  created_at: '2026-06-22T08:28:22+00:00'
+  updated_at: '2026-06-25T10:17:22+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

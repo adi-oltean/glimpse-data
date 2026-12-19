@@ -1,0 +1,26 @@
+id: 1098
+first_name: Eden Demo
+last_name: Example-0098
+title: Electrical Engineer
+email: sample-0098@example.invalid
+company: Example Works 32
+skills:
+- VHDL
+- KiCad
+- FPGA
+- I2C
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 32
+schools:
+- Example Technical College 18
+synced_at: '2025-01-23T19:23:48+00:00'
+applications:
+- id: 2098
+  job_id: 102
+  created_at: '2025-01-16T23:53:48+00:00'
+  updated_at: '2025-01-23T19:23:48+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 3041
+first_name: Indigo Demo
+last_name: Example-2041
+title: Software Engineer
+email: sample-2041@example.invalid
+company: Example Works 29
+skills:
+- Kubernetes
+- Rust
+- Python
+- Redis
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 29
+schools:
+- Example Technical College 16
+synced_at: '2026-10-04T21:52:22+00:00'
+applications:
+- id: 4041
+  job_id: 101
+  created_at: '2026-09-28T16:25:22+00:00'
+  updated_at: '2026-10-04T21:52:22+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

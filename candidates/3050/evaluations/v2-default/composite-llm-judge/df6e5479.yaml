@@ -1,0 +1,32 @@
+candidate_id: 3050
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-09-30T07:27:06+00:00'
+justifications:
+  fit: Generated example. Wrote a collector for out-of-order sensor readings. I checked
+    recovery after a restart and documented 51 test cases.
+  smart: Generated example. Wrote a collector for out-of-order sensor readings. I
+    checked recovery after a restart and documented 51 test cases.
+  hardworking: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 51 test cases.
+  trust: Generated example. Wrote a collector for out-of-order sensor readings. I
+    checked recovery after a restart and documented 51 test cases.
+input_hash: df6e5479
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/df6e5479.yaml
+at: '2026-09-30T07:27:06+00:00'
+model: simulated
+scores:
+  fit: 4.4
+  smart: 3.3
+  hardworking: 4.0
+  trust: 4.6
+overall_score: 4.4
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 51 test cases.
+confidences:
+  fit: 0.52
+  smart: 0.86
+  hardworking: 0.81
+  trust: 0.57

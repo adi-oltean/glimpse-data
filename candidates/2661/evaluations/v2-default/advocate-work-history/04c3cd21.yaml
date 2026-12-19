@@ -1,0 +1,19 @@
+candidate_id: 2661
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-06-19T07:45:55+00:00'
+justifications:
+  delivery: Generated example. Designed a loopback fixture for a sensor board. I compared
+    timing against a reference board and documented 9 test cases.
+input_hash: 04c3cd21
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/04c3cd21.yaml
+at: '2026-06-19T07:45:55+00:00'
+model: simulated
+scores:
+  delivery: 3.7
+overall_score: 3.7
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I compared timing against a reference board and documented 9 test
+  cases.

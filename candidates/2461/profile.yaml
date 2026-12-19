@@ -1,0 +1,28 @@
+id: 2461
+first_name: Lee Demo
+last_name: Example-1461
+title: Power Electronics Engineer
+email: sample-1461@example.invalid
+company: Example Lab 29
+skills:
+- SPICE
+- EMI
+- Thermal analysis
+- Magnetics
+- GaN
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 29
+schools:
+- Example Technical College 22
+synced_at: '2026-04-13T09:20:47+00:00'
+applications:
+- id: 3461
+  job_id: 103
+  created_at: '2026-04-07T14:39:47+00:00'
+  updated_at: '2026-04-13T09:20:47+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 1798
+first_name: Eden Demo
+last_name: Example-0798
+title: Power Electronics Engineer
+email: sample-0798@example.invalid
+company: Example Lab 17
+skills:
+- PCB
+- PWM
+- DC-DC
+- SPICE
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 15
+synced_at: '2025-08-24T09:03:34+00:00'
+applications:
+- id: 2798
+  job_id: 103
+  created_at: '2025-08-23T19:15:34+00:00'
+  updated_at: '2025-08-24T09:03:34+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

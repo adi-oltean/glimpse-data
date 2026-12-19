@@ -1,0 +1,28 @@
+id: 2926
+first_name: Avery Demo
+last_name: Example-1926
+title: Power Electronics Engineer
+email: sample-1926@example.invalid
+company: Example Lab 3
+skills:
+- EMI
+- DC-DC
+- Magnetics
+- PCB
+- SPICE
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 20
+synced_at: '2026-09-21T20:25:51+00:00'
+applications:
+- id: 3926
+  job_id: 103
+  created_at: '2026-09-19T20:03:51+00:00'
+  updated_at: '2026-09-21T20:25:51+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

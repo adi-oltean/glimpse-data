@@ -1,0 +1,27 @@
+id: 1826
+first_name: Sam Demo
+last_name: Example-0826
+title: Software Engineer
+email: sample-0826@example.invalid
+company: Example Works 24
+skills:
+- Go
+- Python
+- Kubernetes
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 24
+schools:
+- Example Technical College 19
+synced_at: '2025-09-07T01:55:53+00:00'
+applications:
+- id: 2826
+  job_id: 101
+  created_at: '2025-09-01T14:45:53+00:00'
+  updated_at: '2025-09-07T01:55:53+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-09-07T01:55:53+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

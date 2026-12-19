@@ -1,0 +1,25 @@
+id: 1421
+first_name: Cedar Demo
+last_name: Example-0421
+title: Software Engineer
+email: sample-0421@example.invalid
+company: Example Lab 15
+skills:
+- TypeScript
+- SQL
+- Rust
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 15
+schools:
+- Example Technical College 2
+synced_at: '2025-04-27T07:08:35+00:00'
+applications:
+- id: 2421
+  job_id: 101
+  created_at: '2025-04-25T04:33:35+00:00'
+  updated_at: '2025-04-27T07:08:35+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

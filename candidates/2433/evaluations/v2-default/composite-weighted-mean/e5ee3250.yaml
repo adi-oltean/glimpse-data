@@ -1,0 +1,18 @@
+candidate_id: 2433
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-04-04T09:01:43+00:00'
+justifications:
+  mean: Generated example. Verified a packet arbiter under burst traffic. I documented
+    the bench setup and documented 13 test cases.
+input_hash: e5ee3250
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/e5ee3250.yaml
+at: '2026-04-04T09:01:43+00:00'
+model: simulated
+scores:
+  mean: 5.88
+overall_score: 5.88
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I documented the bench setup and documented 13 test cases.

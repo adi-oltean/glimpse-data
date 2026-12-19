@@ -1,0 +1,30 @@
+id: 2642
+first_name: Alex Demo
+last_name: Example-1642
+title: Software Engineer
+email: sample-1642@example.invalid
+company: Example Workshop 1
+skills:
+- PostgreSQL
+- TypeScript
+- SQL
+- Python
+- Go
+- Rust
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 23
+synced_at: '2026-06-14T11:11:52+00:00'
+applications:
+- id: 3642
+  job_id: 101
+  created_at: '2026-06-09T12:30:52+00:00'
+  updated_at: '2026-06-14T11:11:52+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-06-14T11:11:52+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2660
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-06-16T06:59:13+00:00'
+justifications:
+  mean: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 37 test cases.
+input_hash: e1f77a5f
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/e1f77a5f.yaml
+at: '2026-06-16T06:59:13+00:00'
+model: simulated
+scores:
+  mean: 8.38
+overall_score: 8.38
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 37 test cases.

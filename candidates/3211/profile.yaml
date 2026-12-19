@@ -1,0 +1,26 @@
+id: 3211
+first_name: Eden Demo
+last_name: Example-2211
+title: Power Electronics Engineer Intern
+email: sample-2211@example.invalid
+company: Example Works 19
+skills:
+- Thermal analysis
+- EMI
+- PWM
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 19
+schools:
+- Example Technical College 16
+synced_at: '2026-10-13T00:47:43+00:00'
+applications:
+- id: 4211
+  job_id: 103
+  created_at: '2026-10-12T07:00:43+00:00'
+  updated_at: '2026-10-13T00:47:43+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

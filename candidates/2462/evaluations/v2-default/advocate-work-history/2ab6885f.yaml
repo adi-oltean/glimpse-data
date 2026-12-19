@@ -1,0 +1,18 @@
+candidate_id: 2462
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-04-13T17:54:42+00:00'
+justifications:
+  delivery: Generated example. Wrote a collector for out-of-order sensor readings.
+    I replayed traffic from a test harness and documented 17 test cases.
+input_hash: 2ab6885f
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/2ab6885f.yaml
+at: '2026-04-13T17:54:42+00:00'
+model: simulated
+scores:
+  delivery: 6.5
+overall_score: 6.5
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I replayed traffic from a test harness and documented 17 test cases.

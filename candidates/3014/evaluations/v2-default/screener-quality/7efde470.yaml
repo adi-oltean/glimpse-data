@@ -1,0 +1,18 @@
+candidate_id: 3014
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-29T06:25:30+00:00'
+justifications:
+  specificity: Generated example. Built a keyboard-accessible incident dashboard.
+    I checked recovery after a restart and documented 38 test cases.
+input_hash: 7efde470
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/7efde470.yaml
+at: '2026-09-29T06:25:30+00:00'
+model: simulated
+scores:
+  specificity: 4.3
+overall_score: 4.3
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 38 test cases.

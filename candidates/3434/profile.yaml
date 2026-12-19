@@ -1,0 +1,27 @@
+id: 3434
+first_name: Fern Demo
+last_name: Example-2434
+title: Software Engineer
+email: sample-2434@example.invalid
+company: Example Studio 10
+skills:
+- Rust
+- SQL
+- Python
+- PostgreSQL
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 16
+synced_at: '2026-11-05T01:34:31+00:00'
+applications:
+- id: 4434
+  job_id: 101
+  created_at: '2026-10-31T12:57:31+00:00'
+  updated_at: '2026-11-05T01:34:31+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,33 @@
+candidate_id: 3068
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-01T09:23:48+00:00'
+justifications:
+  fit: Generated example. Wrote a collector for out-of-order sensor readings. I added
+    regression tests for edge cases and documented 36 test cases.
+  smart: Generated example. Wrote a collector for out-of-order sensor readings. I
+    added regression tests for edge cases and documented 36 test cases.
+  hardworking: Generated example. Wrote a collector for out-of-order sensor readings.
+    I added regression tests for edge cases and documented 36 test cases.
+  trust: Generated example. Wrote a collector for out-of-order sensor readings. I
+    added regression tests for edge cases and documented 36 test cases.
+input_hash: 708a0434
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/708a0434.yaml
+at: '2026-10-01T09:23:48+00:00'
+model: simulated
+scores:
+  fit: 5.2
+  smart: 8.7
+  hardworking: 7.6
+  trust: 8.4
+overall_score: 5.2
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I added regression tests for edge cases and documented 36 test
+  cases.
+confidences:
+  fit: 0.94
+  smart: 0.61
+  hardworking: 0.83
+  trust: 0.7

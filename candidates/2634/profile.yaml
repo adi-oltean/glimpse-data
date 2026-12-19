@@ -1,0 +1,28 @@
+id: 2634
+first_name: Sage Demo
+last_name: Example-1634
+title: Electrical Engineer
+email: sample-1634@example.invalid
+company: Example Studio 16
+skills:
+- VHDL
+- Verilog
+- KiCad
+- I2C
+- UART
+- SystemVerilog
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 18
+synced_at: '2026-06-07T22:55:22+00:00'
+applications:
+- id: 3634
+  job_id: 102
+  created_at: '2026-06-07T05:03:22+00:00'
+  updated_at: '2026-06-07T22:55:22+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,32 @@
+candidate_id: 1316
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-03-28T04:21:03+00:00'
+justifications:
+  fit: Generated example. Built a replay tool for delayed queue messages. I added
+    regression tests for edge cases and documented 48 test cases.
+  smart: Generated example. Built a replay tool for delayed queue messages. I added
+    regression tests for edge cases and documented 48 test cases.
+  hardworking: Generated example. Built a replay tool for delayed queue messages.
+    I added regression tests for edge cases and documented 48 test cases.
+  trust: Generated example. Built a replay tool for delayed queue messages. I added
+    regression tests for edge cases and documented 48 test cases.
+input_hash: 6ccc08aa
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/6ccc08aa.yaml
+at: '2025-03-28T04:21:03+00:00'
+model: simulated
+scores:
+  fit: 8.9
+  smart: 10
+  hardworking: 8.5
+  trust: 8.2
+overall_score: 8.9
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I added regression tests for edge cases and documented 48 test cases.
+confidences:
+  fit: 0.64
+  smart: 0.51
+  hardworking: 0.95
+  trust: 0.55

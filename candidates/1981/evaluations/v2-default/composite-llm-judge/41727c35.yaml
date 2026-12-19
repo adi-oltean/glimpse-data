@@ -1,0 +1,32 @@
+candidate_id: 1981
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-10-20T17:34:16+00:00'
+justifications:
+  fit: Generated example. Rerouted the high-current loop of a battery charger. I swept
+    the input voltage and documented 44 test cases.
+  smart: Generated example. Rerouted the high-current loop of a battery charger. I
+    swept the input voltage and documented 44 test cases.
+  hardworking: Generated example. Rerouted the high-current loop of a battery charger.
+    I swept the input voltage and documented 44 test cases.
+  trust: Generated example. Rerouted the high-current loop of a battery charger. I
+    swept the input voltage and documented 44 test cases.
+input_hash: 41727c35
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/41727c35.yaml
+at: '2025-10-20T17:34:16+00:00'
+model: simulated
+scores:
+  fit: 4.6
+  smart: 6.2
+  hardworking: 5.6
+  trust: 6.3
+overall_score: 4.6
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I swept the input voltage and documented 44 test cases.
+confidences:
+  fit: 0.79
+  smart: 0.53
+  hardworking: 0.77
+  trust: 0.86

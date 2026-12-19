@@ -1,0 +1,29 @@
+id: 3965
+first_name: Rowan Demo
+last_name: Example-2965
+title: Software Engineer Intern
+email: sample-2965@example.invalid
+company: Example Workshop 30
+skills:
+- Go
+- Redis
+- SQL
+- Rust
+- Kubernetes
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 30
+schools:
+- Example Technical College 3
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4965
+  job_id: 101
+  created_at: '2026-12-14T10:55:10+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

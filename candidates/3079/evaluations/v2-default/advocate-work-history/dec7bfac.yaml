@@ -1,0 +1,19 @@
+candidate_id: 3079
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-04T20:18:50+00:00'
+justifications:
+  delivery: Generated example. Simulated load changes on a converter prototype. I
+    recorded thermal images at full load and documented 23 test cases.
+input_hash: dec7bfac
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/dec7bfac.yaml
+at: '2026-10-04T20:18:50+00:00'
+model: simulated
+scores:
+  delivery: 6.9
+overall_score: 6.9
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I recorded thermal images at full load and documented 23 test
+  cases.

@@ -1,0 +1,25 @@
+id: 1535
+first_name: Ash Demo
+last_name: Example-0535
+title: Software Engineer
+email: sample-0535@example.invalid
+company: Example Lab 14
+skills:
+- SQL
+- Go
+- Python
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 14
+schools:
+- Example Technical College 16
+synced_at: '2025-06-05T18:13:49+00:00'
+applications:
+- id: 2535
+  job_id: 101
+  created_at: '2025-06-03T11:35:49+00:00'
+  updated_at: '2025-06-05T18:13:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

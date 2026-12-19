@@ -1,0 +1,26 @@
+id: 3438
+first_name: Ash Demo
+last_name: Example-2438
+title: Electrical Engineer Intern
+email: sample-2438@example.invalid
+company: Example Works 8
+skills:
+- FPGA
+- UART
+- SPI
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 8
+schools:
+- Example Technical College 18
+synced_at: '2026-11-06T20:37:39+00:00'
+applications:
+- id: 4438
+  job_id: 102
+  created_at: '2026-10-31T17:45:39+00:00'
+  updated_at: '2026-11-06T20:37:39+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

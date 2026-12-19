@@ -1,0 +1,32 @@
+candidate_id: 2477
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-04-19T13:40:50+00:00'
+justifications:
+  fit: Generated example. Added expiry jitter to a cache for transit timetables. I
+    profiled memory use at peak load and documented 14 test cases.
+  smart: Generated example. Added expiry jitter to a cache for transit timetables.
+    I profiled memory use at peak load and documented 14 test cases.
+  hardworking: Generated example. Added expiry jitter to a cache for transit timetables.
+    I profiled memory use at peak load and documented 14 test cases.
+  trust: Generated example. Added expiry jitter to a cache for transit timetables.
+    I profiled memory use at peak load and documented 14 test cases.
+input_hash: 9edbac99
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/9edbac99.yaml
+at: '2026-04-19T13:40:50+00:00'
+model: simulated
+scores:
+  fit: 7.1
+  smart: 6.2
+  hardworking: 1
+  trust: 6.0
+overall_score: 7.1
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I profiled memory use at peak load and documented 14 test cases.
+confidences:
+  fit: 0.69
+  smart: 0.52
+  hardworking: 0.58
+  trust: 0.58

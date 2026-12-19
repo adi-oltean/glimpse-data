@@ -1,0 +1,25 @@
+id: 3551
+first_name: Max Demo
+last_name: Example-2551
+title: Software Engineer
+email: sample-2551@example.invalid
+company: Example Lab 24
+skills:
+- SQL
+- Rust
+- Python
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 24
+schools:
+- Example Technical College 10
+synced_at: '2026-11-15T13:59:45+00:00'
+applications:
+- id: 4551
+  job_id: 101
+  created_at: '2026-11-10T15:17:45+00:00'
+  updated_at: '2026-11-15T13:59:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

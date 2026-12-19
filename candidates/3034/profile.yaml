@@ -1,0 +1,25 @@
+id: 3034
+first_name: Linden Demo
+last_name: Example-2034
+title: Power Electronics Engineer
+email: sample-2034@example.invalid
+company: Example Studio 14
+skills:
+- PWM
+- SPICE
+- EMI
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 15
+synced_at: '2026-10-02T20:07:29+00:00'
+applications:
+- id: 4034
+  job_id: 103
+  created_at: '2026-09-28T04:44:29+00:00'
+  updated_at: '2026-10-02T20:07:29+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

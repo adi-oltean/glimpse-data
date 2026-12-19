@@ -1,0 +1,28 @@
+id: 2274
+first_name: Sage Demo
+last_name: Example-1274
+title: Electrical Engineer
+email: sample-1274@example.invalid
+company: Example Lab 5
+skills:
+- Verilog
+- VHDL
+- SPI
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 5
+schools:
+- Example Technical College 20
+synced_at: '2026-02-07T01:20:01+00:00'
+applications:
+- id: 3274
+  job_id: 102
+  created_at: '2026-01-31T13:03:01+00:00'
+  updated_at: '2026-02-07T01:20:01+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-02-07T01:20:01+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

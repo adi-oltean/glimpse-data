@@ -1,0 +1,18 @@
+candidate_id: 2844
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-29T20:21:04+00:00'
+justifications:
+  delivery: Generated example. Implemented a clock-domain crossing monitor. I compared
+    timing against a reference board and documented 11 test cases.
+input_hash: 5acde48e
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/5acde48e.yaml
+at: '2026-08-29T20:21:04+00:00'
+model: simulated
+scores:
+  delivery: 5.6
+overall_score: 5.6
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I compared timing against a reference board and documented 11 test cases.

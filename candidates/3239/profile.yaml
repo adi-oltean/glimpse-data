@@ -1,0 +1,28 @@
+id: 3239
+first_name: Morgan Demo
+last_name: Example-2239
+title: Software Engineer
+email: sample-2239@example.invalid
+company: Example Workshop 28
+skills:
+- PostgreSQL
+- TypeScript
+- Rust
+- Go
+- Kubernetes
+- Redis
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 20
+synced_at: '2026-10-20T12:28:17+00:00'
+applications:
+- id: 4239
+  job_id: 101
+  created_at: '2026-10-15T16:26:17+00:00'
+  updated_at: '2026-10-20T12:28:17+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

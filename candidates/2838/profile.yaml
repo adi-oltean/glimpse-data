@@ -1,0 +1,27 @@
+id: 2838
+first_name: Rowan Demo
+last_name: Example-1838
+title: Electrical Engineer
+email: sample-1838@example.invalid
+company: Example Lab 2
+skills:
+- UART
+- SystemVerilog
+- I2C
+- KiCad
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 2
+schools:
+- Example Technical College 20
+synced_at: '2026-08-22T05:10:41+00:00'
+applications:
+- id: 3838
+  job_id: 102
+  created_at: '2026-08-22T00:01:41+00:00'
+  updated_at: '2026-08-22T05:10:41+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

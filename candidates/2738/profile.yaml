@@ -1,0 +1,26 @@
+id: 2738
+first_name: Jules Demo
+last_name: Example-1738
+title: Software Engineer
+email: sample-1738@example.invalid
+company: Example Works 3
+skills:
+- PostgreSQL
+- Python
+- Kubernetes
+- Redis
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 3
+schools:
+- Example Technical College 22
+synced_at: '2026-07-16T22:10:54+00:00'
+applications:
+- id: 3738
+  job_id: 101
+  created_at: '2026-07-13T12:53:54+00:00'
+  updated_at: '2026-07-16T22:10:54+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

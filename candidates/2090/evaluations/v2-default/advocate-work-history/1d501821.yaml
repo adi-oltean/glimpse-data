@@ -1,0 +1,19 @@
+candidate_id: 2090
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-11-27T00:16:20+00:00'
+justifications:
+  delivery: Generated example. Added expiry jitter to a cache for transit timetables.
+    I replayed traffic from a test harness and documented 49 test cases.
+input_hash: 1d501821
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/1d501821.yaml
+at: '2025-11-27T00:16:20+00:00'
+model: simulated
+scores:
+  delivery: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I replayed traffic from a test harness and documented 49 test
+  cases.

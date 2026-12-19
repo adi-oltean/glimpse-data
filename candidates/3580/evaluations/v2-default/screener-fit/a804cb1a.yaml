@@ -1,0 +1,19 @@
+candidate_id: 3580
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-18T00:52:17+00:00'
+justifications:
+  role_fit: Generated example. Rerouted the high-current loop of a battery charger.
+    I recorded thermal images at full load and documented 32 test cases.
+input_hash: a804cb1a
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/a804cb1a.yaml
+at: '2026-11-18T00:52:17+00:00'
+model: simulated
+scores:
+  role_fit: 2.6
+overall_score: 2.6
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I recorded thermal images at full load and documented 32 test
+  cases.

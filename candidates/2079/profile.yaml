@@ -1,0 +1,25 @@
+id: 2079
+first_name: Reese Demo
+last_name: Example-1079
+title: Electrical Engineer
+email: sample-1079@example.invalid
+company: Example Workshop 4
+skills:
+- VHDL
+- Verilog
+- KiCad
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 16
+synced_at: '2025-11-21T16:15:16+00:00'
+applications:
+- id: 3079
+  job_id: 102
+  created_at: '2025-11-20T14:33:16+00:00'
+  updated_at: '2025-11-21T16:15:16+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

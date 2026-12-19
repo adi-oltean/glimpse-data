@@ -1,0 +1,27 @@
+id: 1153
+first_name: Alex Demo
+last_name: Example-0153
+title: Power Electronics Engineer
+email: sample-0153@example.invalid
+company: Example Works 21
+skills:
+- Thermal analysis
+- PWM
+- PCB
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 21
+schools:
+- Example Technical College 8
+synced_at: '2025-02-12T18:44:50+00:00'
+applications:
+- id: 2153
+  job_id: 103
+  created_at: '2025-02-05T19:19:50+00:00'
+  updated_at: '2025-02-12T18:44:50+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-02-12T18:44:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

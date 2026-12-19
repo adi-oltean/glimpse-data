@@ -1,0 +1,26 @@
+id: 1693
+first_name: Lee Demo
+last_name: Example-0693
+title: Power Electronics Engineer
+email: sample-0693@example.invalid
+company: Example Workshop 4
+skills:
+- GaN
+- PCB
+- Thermal analysis
+- PWM
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 13
+synced_at: '2025-07-25T01:17:26+00:00'
+applications:
+- id: 2693
+  job_id: 103
+  created_at: '2025-07-21T23:07:26+00:00'
+  updated_at: '2025-07-25T01:17:26+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

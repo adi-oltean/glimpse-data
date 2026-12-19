@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-07-06T02:21:31+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-07-06T02:21:31+00:00'
+  hash: 072db93f
+md:
+  ok: true
+  at: '2026-07-06T02:21:31+00:00'
+  hash: cb25f3a1
+enrich:
+  ok: true
+  at: '2026-07-06T02:21:31+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-07-06T02:21:31+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 887e579d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/887e579d.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.0
+        overall_score: 4.0
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      screener-quality:
+        input_hash: 4a5d047b
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/4a5d047b.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          specificity: 6.0
+        overall_score: 6.0
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      advocate-work-history:
+        input_hash: 599ed220
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/599ed220.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          delivery: 7.6
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      advocate-education:
+        input_hash: c6ea9553
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/c6ea9553.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          learning: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      advocate-projects:
+        input_hash: afeb754c
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/afeb754c.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          ownership: 6.0
+        overall_score: 6.0
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      composite-weighted-mean:
+        input_hash: 8b226141
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/8b226141.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          mean: 5.64
+        overall_score: 5.64
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+      composite-llm-judge:
+        input_hash: e00b9217
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/e00b9217.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores:
+          fit: 4.8
+          smart: 5.3
+          hardworking: 3.7
+          trust: 4.9
+        overall_score: 4.8
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+        confidences:
+          fit: 0.82
+          smart: 0.77
+          hardworking: 0.86
+          trust: 0.59
+    score: 4.8
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-07-06T02:21:31+00:00'
+    score: 4.0
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 887e579d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/887e579d.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.0
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-07-06T02:21:31+00:00'
+    score: 4.0
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 887e579d
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/887e579d.yaml
+        at: '2026-07-06T02:21:31+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.0
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I checked startup under load and documented
+          58 test cases.
+index_hash: 14ceda475855

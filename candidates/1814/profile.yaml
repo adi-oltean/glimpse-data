@@ -1,0 +1,28 @@
+id: 1814
+first_name: Taylor Demo
+last_name: Example-0814
+title: Software Engineer Intern
+email: sample-0814@example.invalid
+company: Example Studio 29
+skills:
+- Python
+- Redis
+- TypeScript
+- Kubernetes
+- PostgreSQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 29
+schools:
+- Example Technical College 12
+synced_at: '2025-09-03T01:43:23+00:00'
+applications:
+- id: 2814
+  job_id: 101
+  created_at: '2025-08-28T10:19:23+00:00'
+  updated_at: '2025-09-03T01:43:23+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

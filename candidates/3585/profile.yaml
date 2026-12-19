@@ -1,0 +1,28 @@
+id: 3585
+first_name: Lee Demo
+last_name: Example-2585
+title: Electrical Engineer
+email: sample-2585@example.invalid
+company: Example Works 19
+skills:
+- UART
+- FPGA
+- I2C
+- KiCad
+- Verilog
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 19
+schools:
+- Example Technical College 22
+synced_at: '2026-11-18T08:30:38+00:00'
+applications:
+- id: 4585
+  job_id: 102
+  created_at: '2026-11-12T15:45:38+00:00'
+  updated_at: '2026-11-18T08:30:38+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

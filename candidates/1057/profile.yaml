@@ -1,0 +1,28 @@
+id: 1057
+first_name: Drew Demo
+last_name: Example-0057
+title: Power Electronics Engineer
+email: sample-0057@example.invalid
+company: Example Lab 4
+skills:
+- PWM
+- PCB
+- Thermal analysis
+- DC-DC
+- Magnetics
+- EMI
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 19
+synced_at: '2025-01-05T11:52:03+00:00'
+applications:
+- id: 2057
+  job_id: 103
+  created_at: '2025-01-04T10:09:03+00:00'
+  updated_at: '2025-01-05T11:52:03+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

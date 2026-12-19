@@ -1,0 +1,18 @@
+candidate_id: 1517
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-06-01T22:10:09+00:00'
+justifications:
+  mean: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 39 test cases.
+input_hash: 8ab1f5ce
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/8ab1f5ce.yaml
+at: '2025-06-01T22:10:09+00:00'
+model: simulated
+scores:
+  mean: 9.24
+overall_score: 9.24
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I profiled memory use at peak load and documented 39 test cases.

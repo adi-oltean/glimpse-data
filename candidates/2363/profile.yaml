@@ -1,0 +1,26 @@
+id: 2363
+first_name: Eden Demo
+last_name: Example-1363
+title: Software Engineer
+email: sample-1363@example.invalid
+company: Example Studio 8
+skills:
+- Kubernetes
+- TypeScript
+- Rust
+- PostgreSQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 21
+synced_at: '2026-03-09T08:09:26+00:00'
+applications:
+- id: 3363
+  job_id: 101
+  created_at: '2026-03-04T10:36:26+00:00'
+  updated_at: '2026-03-09T08:09:26+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

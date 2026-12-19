@@ -1,0 +1,28 @@
+id: 3465
+first_name: Blair Demo
+last_name: Example-2465
+title: Electrical Engineer Intern
+email: sample-2465@example.invalid
+company: Example Workshop 23
+skills:
+- VHDL
+- I2C
+- Verilog
+- SPI
+- FPGA
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 23
+schools:
+- Example Technical College 18
+synced_at: '2026-11-06T15:17:19+00:00'
+applications:
+- id: 4465
+  job_id: 102
+  created_at: '2026-11-02T16:22:19+00:00'
+  updated_at: '2026-11-06T15:17:19+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

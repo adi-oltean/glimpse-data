@@ -1,0 +1,27 @@
+id: 2467
+first_name: Blair Demo
+last_name: Example-1467
+title: Power Electronics Engineer Intern
+email: sample-1467@example.invalid
+company: Example Lab 26
+skills:
+- SPICE
+- EMI
+- Magnetics
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 26
+schools:
+- Example Technical College 7
+synced_at: '2026-04-11T08:12:46+00:00'
+applications:
+- id: 3467
+  job_id: 103
+  created_at: '2026-04-10T08:02:46+00:00'
+  updated_at: '2026-04-11T08:12:46+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

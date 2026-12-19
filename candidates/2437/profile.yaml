@@ -1,0 +1,28 @@
+id: 2437
+first_name: Mika Demo
+last_name: Example-1437
+title: Power Electronics Engineer
+email: sample-1437@example.invalid
+company: Example Studio 10
+skills:
+- EMI
+- Thermal analysis
+- Magnetics
+- GaN
+- PCB
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 23
+synced_at: '2026-04-06T11:21:26+00:00'
+applications:
+- id: 3437
+  job_id: 103
+  created_at: '2026-03-30T15:04:26+00:00'
+  updated_at: '2026-04-06T11:21:26+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

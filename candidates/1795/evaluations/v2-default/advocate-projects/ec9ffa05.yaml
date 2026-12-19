@@ -1,0 +1,19 @@
+candidate_id: 1795
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-28T20:08:36+00:00'
+justifications:
+  ownership: Generated example. Measured efficiency across the input range of a buck
+    converter. I swept the input voltage and documented 46 test cases.
+input_hash: ec9ffa05
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/ec9ffa05.yaml
+at: '2025-08-28T20:08:36+00:00'
+model: simulated
+scores:
+  ownership: 9.4
+overall_score: 9.4
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I swept the input voltage and documented 46
+  test cases.

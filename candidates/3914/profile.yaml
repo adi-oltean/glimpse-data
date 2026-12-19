@@ -1,0 +1,27 @@
+id: 3914
+first_name: River Demo
+last_name: Example-2914
+title: Software Engineer
+email: sample-2914@example.invalid
+company: Example Workshop 14
+skills:
+- Redis
+- TypeScript
+- Go
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 14
+schools:
+- Example Technical College 19
+synced_at: '2026-12-16T17:22:33+00:00'
+applications:
+- id: 4914
+  job_id: 101
+  created_at: '2026-12-10T13:39:33+00:00'
+  updated_at: '2026-12-16T17:22:33+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-16T17:22:33+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

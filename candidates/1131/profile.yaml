@@ -1,0 +1,26 @@
+id: 1131
+first_name: Drew Demo
+last_name: Example-0131
+title: Electrical Engineer
+email: sample-0131@example.invalid
+company: Example Lab 8
+skills:
+- Verilog
+- VHDL
+- FPGA
+- UART
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 15
+synced_at: '2025-02-01T01:48:59+00:00'
+applications:
+- id: 2131
+  job_id: 102
+  created_at: '2025-01-29T04:49:59+00:00'
+  updated_at: '2025-02-01T01:48:59+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

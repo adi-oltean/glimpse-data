@@ -1,0 +1,28 @@
+id: 2284
+first_name: River Demo
+last_name: Example-1284
+title: Power Electronics Engineer
+email: sample-1284@example.invalid
+company: Example Studio 24
+skills:
+- DC-DC
+- PCB
+- PWM
+- GaN
+- SPICE
+- Thermal analysis
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 11
+synced_at: '2026-02-10T01:14:54+00:00'
+applications:
+- id: 3284
+  job_id: 103
+  created_at: '2026-02-03T16:36:54+00:00'
+  updated_at: '2026-02-10T01:14:54+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

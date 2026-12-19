@@ -1,0 +1,19 @@
+candidate_id: 1957
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-10-14T08:03:05+00:00'
+justifications:
+  delivery: Generated example. Rerouted the high-current loop of a battery charger.
+    I recorded thermal images at full load and documented 59 test cases.
+input_hash: cb6ab41b
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/cb6ab41b.yaml
+at: '2025-10-14T08:03:05+00:00'
+model: simulated
+scores:
+  delivery: 3.8
+overall_score: 3.8
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I recorded thermal images at full load and documented 59 test
+  cases.

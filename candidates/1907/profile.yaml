@@ -1,0 +1,27 @@
+id: 1907
+first_name: Blair Demo
+last_name: Example-0907
+title: Software Engineer
+email: sample-0907@example.invalid
+company: Example Studio 20
+skills:
+- Python
+- SQL
+- PostgreSQL
+- Redis
+- Rust
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 20
+schools:
+- Example Technical College 11
+synced_at: '2025-09-28T19:50:48+00:00'
+applications:
+- id: 2907
+  job_id: 101
+  created_at: '2025-09-27T06:39:48+00:00'
+  updated_at: '2025-09-28T19:50:48+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 1590
+first_name: Casey Demo
+last_name: Example-0590
+title: Electrical Engineer Intern
+email: sample-0590@example.invalid
+company: Example Lab 24
+skills:
+- KiCad
+- Verilog
+- SystemVerilog
+- SPI
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Lab 24
+schools:
+- Example Technical College 8
+synced_at: '2025-06-24T01:29:25+00:00'
+applications:
+- id: 2590
+  job_id: 102
+  created_at: '2025-06-21T06:12:25+00:00'
+  updated_at: '2025-06-24T01:29:25+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-06-24T01:29:25+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 3273
+first_name: Sky Demo
+last_name: Example-2273
+title: Electrical Engineer
+email: sample-2273@example.invalid
+company: Example Works 24
+skills:
+- UART
+- KiCad
+- SystemVerilog
+- SPI
+- I2C
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 24
+schools:
+- Example Technical College 19
+synced_at: '2026-10-20T11:16:43+00:00'
+applications:
+- id: 4273
+  job_id: 102
+  created_at: '2026-10-19T04:39:43+00:00'
+  updated_at: '2026-10-20T11:16:43+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

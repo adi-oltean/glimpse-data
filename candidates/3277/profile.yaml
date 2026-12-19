@@ -1,0 +1,30 @@
+id: 3277
+first_name: Ash Demo
+last_name: Example-2277
+title: Power Electronics Engineer
+email: sample-2277@example.invalid
+company: Example Works 15
+skills:
+- SPICE
+- PCB
+- DC-DC
+- PWM
+- EMI
+- Thermal analysis
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 15
+schools:
+- Example Technical College 5
+synced_at: '2026-10-22T14:39:36+00:00'
+applications:
+- id: 4277
+  job_id: 103
+  created_at: '2026-10-19T08:06:36+00:00'
+  updated_at: '2026-10-22T14:39:36+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-22T14:39:36+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

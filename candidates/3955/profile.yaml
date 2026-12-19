@@ -1,0 +1,27 @@
+id: 3955
+first_name: Linden Demo
+last_name: Example-2955
+title: Power Electronics Engineer Intern
+email: sample-2955@example.invalid
+company: Example Workshop 19
+skills:
+- Thermal analysis
+- GaN
+- SPICE
+- EMI
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 10
+synced_at: '2026-12-13T13:14:25+00:00'
+applications:
+- id: 4955
+  job_id: 103
+  created_at: '2026-12-13T10:00:25+00:00'
+  updated_at: '2026-12-13T13:14:25+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

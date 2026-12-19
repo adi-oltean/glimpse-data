@@ -1,0 +1,26 @@
+id: 3359
+first_name: Max Demo
+last_name: Example-2359
+title: Software Engineer Intern
+email: sample-2359@example.invalid
+company: Example Workshop 31
+skills:
+- Kubernetes
+- PostgreSQL
+- SQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 31
+schools:
+- Example Technical College 23
+synced_at: '2026-11-01T01:32:10+00:00'
+applications:
+- id: 4359
+  job_id: 101
+  created_at: '2026-10-25T09:49:10+00:00'
+  updated_at: '2026-11-01T01:32:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,28 @@
+id: 1805
+first_name: Taylor Demo
+last_name: Example-0805
+title: Software Engineer Intern
+email: sample-0805@example.invalid
+company: Example Works 21
+skills:
+- TypeScript
+- Kubernetes
+- SQL
+- Go
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 21
+schools:
+- Example Technical College 16
+synced_at: '2025-08-28T20:28:10+00:00'
+applications:
+- id: 2805
+  job_id: 101
+  created_at: '2025-08-25T18:37:10+00:00'
+  updated_at: '2025-08-28T20:28:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 2532
+first_name: Max Demo
+last_name: Example-1532
+title: Electrical Engineer Intern
+email: sample-1532@example.invalid
+company: Example Workshop 19
+skills:
+- VHDL
+- SystemVerilog
+- KiCad
+- Verilog
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 10
+synced_at: '2026-05-04T08:16:16+00:00'
+applications:
+- id: 3532
+  job_id: 102
+  created_at: '2026-05-02T23:53:16+00:00'
+  updated_at: '2026-05-04T08:16:16+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

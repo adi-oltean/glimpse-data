@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-26T17:09:03+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-26T17:09:03+00:00'
+  hash: bbcb4381
+md:
+  ok: true
+  at: '2026-10-26T17:09:03+00:00'
+  hash: f51e603d
+enrich:
+  ok: true
+  at: '2026-10-26T17:09:03+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-26T17:09:03+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: e39a0536
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/e39a0536.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.2
+        overall_score: 6.2
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      screener-quality:
+        input_hash: bd8df4f1
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/bd8df4f1.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          specificity: 6.4
+        overall_score: 6.4
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      advocate-work-history:
+        input_hash: bdb11412
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/bdb11412.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          delivery: 6.6
+        overall_score: 6.6
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      advocate-education:
+        input_hash: 214ca86c
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/214ca86c.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          learning: 8.8
+        overall_score: 8.8
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      advocate-projects:
+        input_hash: 935b683f
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/935b683f.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          ownership: 6.3
+        overall_score: 6.3
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      composite-weighted-mean:
+        input_hash: 4858080b
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/4858080b.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          mean: 6.86
+        overall_score: 6.86
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+      composite-llm-judge:
+        input_hash: dcc4865c
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/dcc4865c.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores:
+          fit: 6.7
+          smart: 8.6
+          hardworking: 8.3
+          trust: 5.9
+        overall_score: 6.7
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+        confidences:
+          fit: 0.84
+          smart: 0.59
+          hardworking: 0.73
+          trust: 0.76
+    score: 6.7
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-26T17:09:03+00:00'
+    score: 6.2
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: e39a0536
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/e39a0536.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.2
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-26T17:09:03+00:00'
+    score: 6.2
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: e39a0536
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/e39a0536.yaml
+        at: '2026-10-26T17:09:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.2
+        brief: Simulated review for electrical-engineer. Debugged a bus lockup on
+          a temperature logger. I captured traces on a logic analyzer and documented
+          41 test cases.
+index_hash: 9354608762b1

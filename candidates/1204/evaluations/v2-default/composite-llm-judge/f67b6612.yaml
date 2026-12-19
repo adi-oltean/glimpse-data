@@ -1,0 +1,32 @@
+candidate_id: 1204
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-24T05:44:34+00:00'
+justifications:
+  fit: Generated example. Mapped hot spots on an isolated supply. I swept the input
+    voltage and documented 45 test cases.
+  smart: Generated example. Mapped hot spots on an isolated supply. I swept the input
+    voltage and documented 45 test cases.
+  hardworking: Generated example. Mapped hot spots on an isolated supply. I swept
+    the input voltage and documented 45 test cases.
+  trust: Generated example. Mapped hot spots on an isolated supply. I swept the input
+    voltage and documented 45 test cases.
+input_hash: f67b6612
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/f67b6612.yaml
+at: '2025-02-24T05:44:34+00:00'
+model: simulated
+scores:
+  fit: 6.1
+  smart: 5.3
+  hardworking: 5.7
+  trust: 7.0
+overall_score: 6.1
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I swept the input voltage and documented 45 test cases.
+confidences:
+  fit: 0.73
+  smart: 0.74
+  hardworking: 0.59
+  trust: 0.52

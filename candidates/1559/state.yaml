@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-06-12T13:15:30+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-06-12T13:15:30+00:00'
+  hash: 09b03464
+md:
+  ok: true
+  at: '2025-06-12T13:15:30+00:00'
+  hash: d2a81c1e
+enrich:
+  ok: true
+  at: '2025-06-12T13:15:30+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-06-12T13:15:30+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: c54d8ab2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c54d8ab2.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 9.6
+        overall_score: 9.6
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      screener-quality:
+        input_hash: db157e64
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/db157e64.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          specificity: 9.3
+        overall_score: 9.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      advocate-work-history:
+        input_hash: f8f4fd3a
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/f8f4fd3a.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          delivery: 5.8
+        overall_score: 5.8
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      advocate-education:
+        input_hash: e15a196f
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/e15a196f.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          learning: 6.7
+        overall_score: 6.7
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      advocate-projects:
+        input_hash: e2217f08
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/e2217f08.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          ownership: 8.3
+        overall_score: 8.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      composite-weighted-mean:
+        input_hash: 5b58f1ba
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/5b58f1ba.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          mean: 7.94
+        overall_score: 7.94
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+      composite-llm-judge:
+        input_hash: 7113cd76
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/7113cd76.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores:
+          fit: 8.7
+          smart: 8.3
+          hardworking: 6.5
+          trust: 10
+        overall_score: 8.7
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+        confidences:
+          fit: 0.66
+          smart: 0.89
+          hardworking: 0.57
+          trust: 0.58
+    score: 8.7
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-06-12T13:15:30+00:00'
+    score: 9.6
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: c54d8ab2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c54d8ab2.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 9.6
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-06-12T13:15:30+00:00'
+    score: 9.6
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: c54d8ab2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c54d8ab2.yaml
+        at: '2025-06-12T13:15:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 9.6
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I checked recovery after a restart and documented 23
+          test cases.
+index_hash: 4f12c624ac11

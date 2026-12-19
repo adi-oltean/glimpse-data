@@ -1,0 +1,18 @@
+candidate_id: 2840
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-08-22T17:18:26+00:00'
+justifications:
+  specificity: Generated example. Partitioned an event store by ingestion date. I
+    profiled memory use at peak load and documented 16 test cases.
+input_hash: 2109964d
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/2109964d.yaml
+at: '2026-08-22T17:18:26+00:00'
+model: simulated
+scores:
+  specificity: 5.7
+overall_score: 5.7
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I profiled memory use at peak load and documented 16 test cases.

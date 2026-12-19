@@ -1,0 +1,26 @@
+id: 1420
+first_name: Sunny Demo
+last_name: Example-0420
+title: Power Electronics Engineer
+email: sample-0420@example.invalid
+company: Example Workshop 17
+skills:
+- DC-DC
+- GaN
+- EMI
+- PCB
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 17
+schools:
+- Example Technical College 5
+synced_at: '2025-04-30T17:53:37+00:00'
+applications:
+- id: 2420
+  job_id: 103
+  created_at: '2025-04-25T03:21:37+00:00'
+  updated_at: '2025-04-30T17:53:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

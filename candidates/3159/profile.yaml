@@ -1,0 +1,27 @@
+id: 3159
+first_name: Kai Demo
+last_name: Example-2159
+title: Electrical Engineer
+email: sample-2159@example.invalid
+company: Example Workshop 16
+skills:
+- SPI
+- I2C
+- FPGA
+- SystemVerilog
+- KiCad
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Workshop 16
+schools:
+- Example Technical College 3
+synced_at: '2026-10-11T10:30:44+00:00'
+applications:
+- id: 4159
+  job_id: 102
+  created_at: '2026-10-08T05:35:44+00:00'
+  updated_at: '2026-10-11T10:30:44+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

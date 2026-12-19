@@ -1,0 +1,29 @@
+id: 1868
+first_name: Cedar Demo
+last_name: Example-0868
+title: Software Engineer
+email: sample-0868@example.invalid
+company: Example Works 16
+skills:
+- Kubernetes
+- Redis
+- TypeScript
+- PostgreSQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 16
+schools:
+- Example Technical College 2
+synced_at: '2025-09-17T05:08:31+00:00'
+applications:
+- id: 2868
+  job_id: 101
+  created_at: '2025-09-14T09:31:31+00:00'
+  updated_at: '2025-09-17T05:08:31+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-09-17T05:08:31+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

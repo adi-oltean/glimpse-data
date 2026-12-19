@@ -1,0 +1,19 @@
+candidate_id: 3323
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-29T03:05:08+00:00'
+justifications:
+  mean: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 17 test cases.
+input_hash: 0fd7333c
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/0fd7333c.yaml
+at: '2026-10-29T03:05:08+00:00'
+model: simulated
+scores:
+  mean: 4.2
+overall_score: 4.2
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I added regression tests for edge cases and documented 17 test
+  cases.

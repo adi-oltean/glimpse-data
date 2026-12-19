@@ -1,0 +1,19 @@
+candidate_id: 1925
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-10-09T09:26:48+00:00'
+justifications:
+  ownership: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 18 test cases.
+input_hash: 70dab13a
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/70dab13a.yaml
+at: '2025-10-09T09:26:48+00:00'
+model: simulated
+scores:
+  ownership: 2.7
+overall_score: 2.7
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 18 test
+  cases.

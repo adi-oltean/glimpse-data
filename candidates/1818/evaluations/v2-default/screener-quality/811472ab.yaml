@@ -1,0 +1,18 @@
+candidate_id: 1818
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-09-03T12:18:57+00:00'
+justifications:
+  specificity: Generated example. Debugged a bus lockup on a temperature logger. I
+    tested the interface at multiple clock rates and documented 52 test cases.
+input_hash: 811472ab
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/811472ab.yaml
+at: '2025-09-03T12:18:57+00:00'
+model: simulated
+scores:
+  specificity: 3.4
+overall_score: 3.4
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I tested the interface at multiple clock rates and documented 52 test cases.

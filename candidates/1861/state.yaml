@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-09-17T05:46:51+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-09-17T05:46:51+00:00'
+  hash: ca6324ac
+md:
+  ok: true
+  at: '2025-09-17T05:46:51+00:00'
+  hash: 97fa2a74
+enrich:
+  ok: true
+  at: '2025-09-17T05:46:51+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-09-17T05:46:51+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 314e489c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/314e489c.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.3
+        overall_score: 3.3
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      screener-quality:
+        input_hash: bab86795
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/bab86795.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          specificity: 4.9
+        overall_score: 4.9
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      advocate-work-history:
+        input_hash: 14411a08
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/14411a08.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          delivery: 5.5
+        overall_score: 5.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      advocate-education:
+        input_hash: 53b24a26
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/53b24a26.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          learning: 6.8
+        overall_score: 6.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      advocate-projects:
+        input_hash: a82467df
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/a82467df.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          ownership: 6.2
+        overall_score: 6.2
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      composite-weighted-mean:
+        input_hash: 416847a2
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/416847a2.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          mean: 5.34
+        overall_score: 5.34
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+      composite-llm-judge:
+        input_hash: 88df38b3
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/88df38b3.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores:
+          fit: 3.4
+          smart: 3.2
+          hardworking: 3.7
+          trust: 3.2
+        overall_score: 3.4
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+        confidences:
+          fit: 0.67
+          smart: 0.89
+          hardworking: 0.72
+          trust: 0.68
+    score: 3.4
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-09-17T05:46:51+00:00'
+    score: 3.3
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 314e489c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/314e489c.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.3
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-09-17T05:46:51+00:00'
+    score: 3.3
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 314e489c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/314e489c.yaml
+        at: '2025-09-17T05:46:51+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.3
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I compared measurements with the circuit
+          model and documented 31 test cases.
+index_hash: 7ef81471ea2d

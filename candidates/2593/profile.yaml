@@ -1,0 +1,26 @@
+id: 2593
+first_name: Reese Demo
+last_name: Example-1593
+title: Power Electronics Engineer
+email: sample-1593@example.invalid
+company: Example Works 17
+skills:
+- GaN
+- EMI
+- SPICE
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 17
+schools:
+- Example Technical College 12
+synced_at: '2026-05-23T19:02:31+00:00'
+applications:
+- id: 3593
+  job_id: 103
+  created_at: '2026-05-21T10:28:31+00:00'
+  updated_at: '2026-05-23T19:02:31+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

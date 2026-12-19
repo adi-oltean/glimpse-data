@@ -1,0 +1,29 @@
+id: 3335
+first_name: Jules Demo
+last_name: Example-2335
+title: Software Engineer
+email: sample-2335@example.invalid
+company: Example Workshop 4
+skills:
+- Kubernetes
+- SQL
+- TypeScript
+- PostgreSQL
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 6
+synced_at: '2026-10-29T22:32:01+00:00'
+applications:
+- id: 4335
+  job_id: 101
+  created_at: '2026-10-23T21:07:01+00:00'
+  updated_at: '2026-10-29T22:32:01+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-29T22:32:01+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

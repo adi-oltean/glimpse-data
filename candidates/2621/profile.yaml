@@ -1,0 +1,26 @@
+id: 2621
+first_name: Indigo Demo
+last_name: Example-1621
+title: Software Engineer
+email: sample-1621@example.invalid
+company: Example Studio 15
+skills:
+- Redis
+- Rust
+- SQL
+- Kubernetes
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 15
+schools:
+- Example Technical College 1
+synced_at: '2026-06-02T22:02:55+00:00'
+applications:
+- id: 3621
+  job_id: 101
+  created_at: '2026-06-01T17:24:55+00:00'
+  updated_at: '2026-06-02T22:02:55+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

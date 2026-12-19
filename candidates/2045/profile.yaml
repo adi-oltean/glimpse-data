@@ -1,0 +1,28 @@
+id: 2045
+first_name: Alex Demo
+last_name: Example-1045
+title: Software Engineer
+email: sample-1045@example.invalid
+company: Example Workshop 24
+skills:
+- Python
+- Go
+- SQL
+- TypeScript
+- Rust
+- Kubernetes
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 24
+schools:
+- Example Technical College 2
+synced_at: '2025-11-14T02:44:24+00:00'
+applications:
+- id: 3045
+  job_id: 101
+  created_at: '2025-11-10T07:23:24+00:00'
+  updated_at: '2025-11-14T02:44:24+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

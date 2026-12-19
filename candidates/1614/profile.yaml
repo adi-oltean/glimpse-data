@@ -1,0 +1,28 @@
+id: 1614
+first_name: Sunny Demo
+last_name: Example-0614
+title: Electrical Engineer
+email: sample-0614@example.invalid
+company: Example Studio 32
+skills:
+- I2C
+- UART
+- SPI
+- KiCad
+- FPGA
+- SystemVerilog
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Studio 32
+schools:
+- Example Technical College 24
+synced_at: '2025-07-01T03:48:06+00:00'
+applications:
+- id: 2614
+  job_id: 102
+  created_at: '2025-06-27T17:06:06+00:00'
+  updated_at: '2025-07-01T03:48:06+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

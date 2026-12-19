@@ -1,0 +1,27 @@
+id: 2828
+first_name: Parker Demo
+last_name: Example-1828
+title: Software Engineer
+email: sample-1828@example.invalid
+company: Example Works 32
+skills:
+- PostgreSQL
+- Rust
+- Redis
+- Kubernetes
+- SQL
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 32
+schools:
+- Example Technical College 3
+synced_at: '2026-08-22T06:04:42+00:00'
+applications:
+- id: 3828
+  job_id: 101
+  created_at: '2026-08-19T03:47:42+00:00'
+  updated_at: '2026-08-22T06:04:42+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

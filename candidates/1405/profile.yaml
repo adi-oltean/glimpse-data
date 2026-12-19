@@ -1,0 +1,29 @@
+id: 1405
+first_name: Taylor Demo
+last_name: Example-0405
+title: Power Electronics Engineer
+email: sample-0405@example.invalid
+company: Example Works 24
+skills:
+- GaN
+- EMI
+- Magnetics
+- PCB
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 24
+schools:
+- Example Technical College 16
+synced_at: '2025-04-19T01:30:20+00:00'
+applications:
+- id: 2405
+  job_id: 103
+  created_at: '2025-04-19T00:13:20+00:00'
+  updated_at: '2025-04-19T01:30:20+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-04-19T01:30:20+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

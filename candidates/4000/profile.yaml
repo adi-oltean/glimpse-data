@@ -1,0 +1,27 @@
+id: 4000
+first_name: Rowan Demo
+last_name: Example-3000
+title: Power Electronics Engineer
+email: sample-3000@example.invalid
+company: Example Studio 25
+skills:
+- EMI
+- SPICE
+- Thermal analysis
+- Magnetics
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 25
+schools:
+- Example Technical College 16
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 5000
+  job_id: 103
+  created_at: '2026-12-18T00:00:00+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

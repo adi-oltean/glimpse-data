@@ -1,0 +1,26 @@
+id: 1272
+first_name: Fern Demo
+last_name: Example-0272
+title: Electrical Engineer
+email: sample-0272@example.invalid
+company: Example Works 21
+skills:
+- SPI
+- Verilog
+- SystemVerilog
+- KiCad
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Works 21
+schools:
+- Example Technical College 6
+synced_at: '2025-03-11T13:15:53+00:00'
+applications:
+- id: 2272
+  job_id: 102
+  created_at: '2025-03-08T18:14:53+00:00'
+  updated_at: '2025-03-11T13:15:53+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

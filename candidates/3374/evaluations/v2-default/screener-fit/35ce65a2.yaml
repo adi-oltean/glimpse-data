@@ -1,0 +1,18 @@
+candidate_id: 3374
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-31T06:32:40+00:00'
+justifications:
+  role_fit: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 57 test cases.
+input_hash: 35ce65a2
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/35ce65a2.yaml
+at: '2026-10-31T06:32:40+00:00'
+model: simulated
+scores:
+  role_fit: 6.8
+overall_score: 6.8
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I profiled memory use at peak load and documented 57 test cases.

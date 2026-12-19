@@ -1,0 +1,18 @@
+candidate_id: 2084
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-11-24T18:12:41+00:00'
+justifications:
+  ownership: Generated example. Built a keyboard-accessible incident dashboard. I
+    added regression tests for edge cases and documented 51 test cases.
+input_hash: f06f7e7f
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/f06f7e7f.yaml
+at: '2025-11-24T18:12:41+00:00'
+model: simulated
+scores:
+  ownership: 5.2
+overall_score: 5.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 51 test cases.

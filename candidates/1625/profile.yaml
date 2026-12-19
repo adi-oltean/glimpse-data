@@ -1,0 +1,27 @@
+id: 1625
+first_name: Sam Demo
+last_name: Example-0625
+title: Software Engineer
+email: sample-0625@example.invalid
+company: Example Workshop 24
+skills:
+- Go
+- PostgreSQL
+- SQL
+- TypeScript
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 24
+schools:
+- Example Technical College 18
+synced_at: '2025-07-01T19:17:27+00:00'
+applications:
+- id: 2625
+  job_id: 101
+  created_at: '2025-06-30T20:47:27+00:00'
+  updated_at: '2025-07-01T19:17:27+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

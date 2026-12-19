@@ -1,0 +1,27 @@
+id: 3665
+first_name: Riley Demo
+last_name: Example-2665
+title: Software Engineer Intern
+email: sample-2665@example.invalid
+company: Example Workshop 15
+skills:
+- PostgreSQL
+- TypeScript
+- Kubernetes
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 10
+synced_at: '2026-11-26T03:08:32+00:00'
+applications:
+- id: 4665
+  job_id: 101
+  created_at: '2026-11-19T16:36:32+00:00'
+  updated_at: '2026-11-26T03:08:32+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

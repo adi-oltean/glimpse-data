@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-05-21T14:03:48+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-05-21T14:03:48+00:00'
+  hash: f928c320
+md:
+  ok: true
+  at: '2026-05-21T14:03:48+00:00'
+  hash: f0114790
+enrich:
+  ok: true
+  at: '2026-05-21T14:03:48+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-05-21T14:03:48+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 664e32f0
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/664e32f0.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.7
+        overall_score: 7.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      screener-quality:
+        input_hash: 8d4249d7
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/8d4249d7.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          specificity: 6.9
+        overall_score: 6.9
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      advocate-work-history:
+        input_hash: d88c67e2
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/d88c67e2.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          delivery: 6.0
+        overall_score: 6.0
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      advocate-education:
+        input_hash: 67d9a948
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/67d9a948.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          learning: 7.2
+        overall_score: 7.2
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      advocate-projects:
+        input_hash: 426e5077
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/426e5077.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          ownership: 8.3
+        overall_score: 8.3
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      composite-weighted-mean:
+        input_hash: 036aa0b7
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/036aa0b7.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          mean: 7.22
+        overall_score: 7.22
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+      composite-llm-judge:
+        input_hash: 158ac4b6
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/158ac4b6.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores:
+          fit: 5.3
+          smart: 7.4
+          hardworking: 9.5
+          trust: 7.8
+        overall_score: 5.3
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+        confidences:
+          fit: 0.94
+          smart: 0.61
+          hardworking: 0.5
+          trust: 0.89
+    score: 5.3
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-05-21T14:03:48+00:00'
+    score: 7.7
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 664e32f0
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/664e32f0.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-05-21T14:03:48+00:00'
+    score: 7.7
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 664e32f0
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/664e32f0.yaml
+        at: '2026-05-21T14:03:48+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I checked startup under load
+          and documented 36 test cases.
+index_hash: 6ba03c152244

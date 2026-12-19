@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-09-11T00:00:00+00:00'
-  is_rejected_all: true
+  at: '2024-12-28T11:20:01+00:00'
+  is_rejected_all: false
 txt:
   ok: true
-  at: '2026-09-11T00:00:00+00:00'
-  hash: a95e75d0
+  at: '2024-12-28T11:20:01+00:00'
+  hash: f7e5c44c
 md:
   ok: true
-  at: '2026-09-11T00:00:00+00:00'
-  hash: 05d1294f
+  at: '2024-12-28T11:20:01+00:00'
+  hash: 5cfb0e7b
 enrich:
   ok: true
-  at: '2026-09-11T00:00:00+00:00'
+  at: '2024-12-28T11:20:01+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-09-11T00:00:00+00:00'
+    at: '2024-12-28T11:20:01+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: db793361
+        input_hash: ff9ea088
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/db793361.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/ff9ea088.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores: &id001
-          role_fit: 5.5
-        overall_score: 5.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          role_fit: 8.6
+        overall_score: 8.6
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       screener-quality:
-        input_hash: 8282dcbd
+        input_hash: 30b726ca
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/8282dcbd.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/30b726ca.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          specificity: 5.4
-        overall_score: 5.4
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          specificity: 6.9
+        overall_score: 6.9
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       advocate-work-history:
-        input_hash: 429430cd
+        input_hash: 5150c2a0
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/429430cd.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/5150c2a0.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          delivery: 7.3
-        overall_score: 7.3
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          delivery: 5.8
+        overall_score: 5.8
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       advocate-education:
-        input_hash: 8869c0ea
+        input_hash: 510e41bc
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/8869c0ea.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/510e41bc.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          learning: 6.0
-        overall_score: 6.0
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          learning: 6.1
+        overall_score: 6.1
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       advocate-projects:
-        input_hash: b4d717ef
+        input_hash: 2b32f9c1
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/b4d717ef.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/2b32f9c1.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          ownership: 7.1
-        overall_score: 7.1
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          ownership: 5.4
+        overall_score: 5.4
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       composite-weighted-mean:
-        input_hash: a35ec27c
+        input_hash: cb492f94
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/a35ec27c.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/cb492f94.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          mean: 6.26
-        overall_score: 6.26
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          mean: 6.56
+        overall_score: 6.56
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
       composite-llm-judge:
-        input_hash: 261bb9b2
+        input_hash: e4e91b05
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/261bb9b2.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/e4e91b05.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores:
-          fit: 6.3
-          smart: 4.9
-          hardworking: 7.5
-          trust: 7.1
-        overall_score: 6.3
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+          fit: 8.1
+          smart: 9.0
+          hardworking: 7.3
+          trust: 6.5
+        overall_score: 8.1
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
         confidences:
-          fit: 0.94
-          smart: 0.92
-          hardworking: 0.88
-          trust: 0.57
-    score: 6.3
-    tier: average
+          fit: 0.84
+          smart: 0.86
+          hardworking: 0.59
+          trust: 0.94
+    score: 8.1
+    tier: top
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-09-11T00:00:00+00:00'
-    score: 5.5
-    tier: average
+    at: '2024-12-28T11:20:01+00:00'
+    score: 8.6
+    tier: top
     agents:
       screener-fit:
-        input_hash: db793361
+        input_hash: ff9ea088
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/db793361.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/ff9ea088.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
+        overall_score: 8.6
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-09-11T00:00:00+00:00'
-    score: 5.5
-    tier: average
+    at: '2024-12-28T11:20:01+00:00'
+    score: 8.6
+    tier: top
     agents:
       screener-fit:
-        input_hash: db793361
+        input_hash: ff9ea088
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/db793361.yaml
-        at: '2026-09-11T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/ff9ea088.yaml
+        at: '2024-12-28T11:20:01+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 8 test cases.
-index_hash: ec9935fd5266
+        overall_score: 8.6
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I compared timing against a reference board and documented
+          7 test cases.
+index_hash: 7bf49e1b05ae

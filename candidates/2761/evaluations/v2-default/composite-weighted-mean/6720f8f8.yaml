@@ -1,0 +1,19 @@
+candidate_id: 2761
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-30T00:46:38+00:00'
+justifications:
+  mean: Generated example. Rerouted the high-current loop of a battery charger. I
+    recorded thermal images at full load and documented 20 test cases.
+input_hash: 6720f8f8
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/6720f8f8.yaml
+at: '2026-07-30T00:46:38+00:00'
+model: simulated
+scores:
+  mean: 5.56
+overall_score: 5.56
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I recorded thermal images at full load and documented 20 test
+  cases.

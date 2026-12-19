@@ -1,0 +1,27 @@
+id: 3907
+first_name: Sunny Demo
+last_name: Example-2907
+title: Power Electronics Engineer
+email: sample-2907@example.invalid
+company: Example Studio 11
+skills:
+- EMI
+- PCB
+- Thermal analysis
+- Magnetics
+- GaN
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 4
+synced_at: '2026-12-13T19:57:28+00:00'
+applications:
+- id: 4907
+  job_id: 103
+  created_at: '2026-12-10T01:51:28+00:00'
+  updated_at: '2026-12-13T19:57:28+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

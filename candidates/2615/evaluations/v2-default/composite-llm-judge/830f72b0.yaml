@@ -1,0 +1,32 @@
+candidate_id: 2615
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-06-03T19:53:13+00:00'
+justifications:
+  fit: Generated example. Implemented a rolling upgrade check for batch workers. I
+    checked recovery after a restart and documented 7 test cases.
+  smart: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 7 test cases.
+  hardworking: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 7 test cases.
+  trust: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 7 test cases.
+input_hash: 830f72b0
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/830f72b0.yaml
+at: '2026-06-03T19:53:13+00:00'
+model: simulated
+scores:
+  fit: 5.6
+  smart: 7.1
+  hardworking: 6.7
+  trust: 9.0
+overall_score: 5.6
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I checked recovery after a restart and documented 7 test cases.
+confidences:
+  fit: 0.68
+  smart: 0.88
+  hardworking: 0.72
+  trust: 0.65

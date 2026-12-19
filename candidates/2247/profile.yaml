@@ -1,0 +1,26 @@
+id: 2247
+first_name: Sunny Demo
+last_name: Example-1247
+title: Electrical Engineer
+email: sample-1247@example.invalid
+company: Example Lab 17
+skills:
+- FPGA
+- SPI
+- UART
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 22
+synced_at: '2026-01-24T19:51:41+00:00'
+applications:
+- id: 3247
+  job_id: 102
+  created_at: '2026-01-19T17:56:41+00:00'
+  updated_at: '2026-01-24T19:51:41+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

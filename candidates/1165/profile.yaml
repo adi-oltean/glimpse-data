@@ -1,0 +1,30 @@
+id: 1165
+first_name: Alex Demo
+last_name: Example-0165
+title: Power Electronics Engineer
+email: sample-0165@example.invalid
+company: Example Works 15
+skills:
+- GaN
+- DC-DC
+- SPICE
+- EMI
+- Thermal analysis
+- PWM
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 15
+schools:
+- Example Technical College 6
+synced_at: '2025-02-09T13:51:31+00:00'
+applications:
+- id: 2165
+  job_id: 103
+  created_at: '2025-02-08T09:16:31+00:00'
+  updated_at: '2025-02-09T13:51:31+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-02-09T13:51:31+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

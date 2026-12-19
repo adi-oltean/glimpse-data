@@ -1,0 +1,26 @@
+id: 3118
+first_name: Drew Demo
+last_name: Example-2118
+title: Power Electronics Engineer
+email: sample-2118@example.invalid
+company: Example Studio 21
+skills:
+- EMI
+- Magnetics
+- Thermal analysis
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 2
+synced_at: '2026-10-10T14:03:09+00:00'
+applications:
+- id: 4118
+  job_id: 103
+  created_at: '2026-10-04T18:23:09+00:00'
+  updated_at: '2026-10-10T14:03:09+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

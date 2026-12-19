@@ -1,0 +1,25 @@
+id: 1525
+first_name: Max Demo
+last_name: Example-0525
+title: Power Electronics Engineer
+email: sample-0525@example.invalid
+company: Example Works 9
+skills:
+- DC-DC
+- Magnetics
+- Thermal analysis
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 9
+schools:
+- Example Technical College 1
+synced_at: '2025-06-03T13:04:38+00:00'
+applications:
+- id: 2525
+  job_id: 103
+  created_at: '2025-05-30T03:19:38+00:00'
+  updated_at: '2025-06-03T13:04:38+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

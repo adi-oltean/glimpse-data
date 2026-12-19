@@ -1,0 +1,18 @@
+candidate_id: 1421
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-04-27T07:08:35+00:00'
+justifications:
+  specificity: Generated example. Built a keyboard-accessible incident dashboard.
+    I profiled memory use at peak load and documented 57 test cases.
+input_hash: a8de16db
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/a8de16db.yaml
+at: '2025-04-27T07:08:35+00:00'
+model: simulated
+scores:
+  specificity: 9.2
+overall_score: 9.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I profiled memory use at peak load and documented 57 test cases.

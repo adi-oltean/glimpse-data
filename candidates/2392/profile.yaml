@@ -1,0 +1,27 @@
+id: 2392
+first_name: Quinn Demo
+last_name: Example-1392
+title: Power Electronics Engineer
+email: sample-1392@example.invalid
+company: Example Lab 7
+skills:
+- Thermal analysis
+- PWM
+- GaN
+- SPICE
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 12
+synced_at: '2026-03-22T07:33:13+00:00'
+applications:
+- id: 3392
+  job_id: 103
+  created_at: '2026-03-17T13:18:13+00:00'
+  updated_at: '2026-03-22T07:33:13+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

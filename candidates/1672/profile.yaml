@@ -1,0 +1,25 @@
+id: 1672
+first_name: River Demo
+last_name: Example-0672
+title: Power Electronics Engineer
+email: sample-0672@example.invalid
+company: Example Lab 11
+skills:
+- Thermal analysis
+- Magnetics
+- PCB
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 11
+schools:
+- Example Technical College 16
+synced_at: '2025-07-17T02:07:54+00:00'
+applications:
+- id: 2672
+  job_id: 103
+  created_at: '2025-07-14T14:48:54+00:00'
+  updated_at: '2025-07-17T02:07:54+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

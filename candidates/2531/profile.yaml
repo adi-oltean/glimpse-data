@@ -1,0 +1,30 @@
+id: 2531
+first_name: Jamie Demo
+last_name: Example-1531
+title: Software Engineer
+email: sample-1531@example.invalid
+company: Example Works 9
+skills:
+- Go
+- Python
+- PostgreSQL
+- TypeScript
+- SQL
+- Rust
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 9
+schools:
+- Example Technical College 11
+synced_at: '2026-05-04T20:24:02+00:00'
+applications:
+- id: 3531
+  job_id: 101
+  created_at: '2026-05-02T20:55:02+00:00'
+  updated_at: '2026-05-04T20:24:02+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-05-04T20:24:02+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

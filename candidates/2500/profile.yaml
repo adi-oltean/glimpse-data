@@ -1,0 +1,26 @@
+id: 2500
+first_name: Remy Demo
+last_name: Example-1500
+title: Power Electronics Engineer
+email: sample-1500@example.invalid
+company: Example Works 15
+skills:
+- PCB
+- DC-DC
+- PWM
+- GaN
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 15
+schools:
+- Example Technical College 7
+synced_at: '2026-04-28T18:34:46+00:00'
+applications:
+- id: 3500
+  job_id: 103
+  created_at: '2026-04-22T06:23:46+00:00'
+  updated_at: '2026-04-28T18:34:46+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

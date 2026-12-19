@@ -1,0 +1,27 @@
+id: 3227
+first_name: Sage Demo
+last_name: Example-2227
+title: Software Engineer
+email: sample-2227@example.invalid
+company: Example Workshop 10
+skills:
+- Redis
+- Kubernetes
+- Rust
+- SQL
+- TypeScript
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 4
+synced_at: '2026-10-14T16:49:31+00:00'
+applications:
+- id: 4227
+  job_id: 101
+  created_at: '2026-10-14T03:58:31+00:00'
+  updated_at: '2026-10-14T16:49:31+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

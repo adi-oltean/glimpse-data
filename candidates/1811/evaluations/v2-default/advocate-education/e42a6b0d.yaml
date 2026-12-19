@@ -1,0 +1,18 @@
+candidate_id: 1811
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-30T15:08:36+00:00'
+justifications:
+  learning: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I profiled memory use at peak load and documented 42 test cases.
+input_hash: e42a6b0d
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/e42a6b0d.yaml
+at: '2025-08-30T15:08:36+00:00'
+model: simulated
+scores:
+  learning: 4.8
+overall_score: 4.8
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 42 test cases.

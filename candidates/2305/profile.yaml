@@ -1,0 +1,25 @@
+id: 2305
+first_name: Riley Demo
+last_name: Example-1305
+title: Power Electronics Engineer
+email: sample-1305@example.invalid
+company: Example Workshop 6
+skills:
+- PWM
+- GaN
+- Thermal analysis
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 3
+synced_at: '2026-02-16T17:25:10+00:00'
+applications:
+- id: 3305
+  job_id: 103
+  created_at: '2026-02-12T06:59:10+00:00'
+  updated_at: '2026-02-16T17:25:10+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

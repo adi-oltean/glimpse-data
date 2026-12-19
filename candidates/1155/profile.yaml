@@ -1,0 +1,28 @@
+id: 1155
+first_name: Sam Demo
+last_name: Example-0155
+title: Electrical Engineer
+email: sample-0155@example.invalid
+company: Example Lab 18
+skills:
+- FPGA
+- VHDL
+- KiCad
+- UART
+- SystemVerilog
+- Verilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 19
+synced_at: '2025-02-06T17:55:02+00:00'
+applications:
+- id: 2155
+  job_id: 102
+  created_at: '2025-02-06T10:09:02+00:00'
+  updated_at: '2025-02-06T17:55:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-11-24T16:33:22+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-11-24T16:33:22+00:00'
+  hash: 31fd175f
+md:
+  ok: true
+  at: '2026-11-24T16:33:22+00:00'
+  hash: 6fe50adf
+enrich:
+  ok: true
+  at: '2026-11-24T16:33:22+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-11-24T16:33:22+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 40c7d93f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/40c7d93f.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.3
+        overall_score: 3.3
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      screener-quality:
+        input_hash: 2d6f53a8
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/2d6f53a8.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          specificity: 5.8
+        overall_score: 5.8
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      advocate-work-history:
+        input_hash: 9bb0cc29
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/9bb0cc29.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          delivery: 6.8
+        overall_score: 6.8
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      advocate-education:
+        input_hash: 7c0e1a02
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/7c0e1a02.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          learning: 7.4
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      advocate-projects:
+        input_hash: ad29446e
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/ad29446e.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          ownership: 7.5
+        overall_score: 7.5
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      composite-weighted-mean:
+        input_hash: 56eb0b1c
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/56eb0b1c.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          mean: 6.16
+        overall_score: 6.16
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+      composite-llm-judge:
+        input_hash: fa9679b9
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/fa9679b9.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores:
+          fit: 2.5
+          smart: 3.1
+          hardworking: 5.3
+          trust: 6.2
+        overall_score: 2.5
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+        confidences:
+          fit: 0.77
+          smart: 0.57
+          hardworking: 0.53
+          trust: 0.75
+    score: 2.5
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-11-24T16:33:22+00:00'
+    score: 3.3
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 40c7d93f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/40c7d93f.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.3
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-11-24T16:33:22+00:00'
+    score: 3.3
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 40c7d93f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/40c7d93f.yaml
+        at: '2026-11-24T16:33:22+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.3
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I profiled memory use at peak load and documented
+          53 test cases.
+index_hash: 2e83379105c9

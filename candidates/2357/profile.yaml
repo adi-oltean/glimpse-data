@@ -1,0 +1,28 @@
+id: 2357
+first_name: Sage Demo
+last_name: Example-1357
+title: Software Engineer
+email: sample-1357@example.invalid
+company: Example Studio 29
+skills:
+- Kubernetes
+- PostgreSQL
+- SQL
+- Python
+- Go
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 29
+schools:
+- Example Technical College 4
+synced_at: '2026-03-04T05:22:16+00:00'
+applications:
+- id: 3357
+  job_id: 101
+  created_at: '2026-03-02T16:42:16+00:00'
+  updated_at: '2026-03-04T05:22:16+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

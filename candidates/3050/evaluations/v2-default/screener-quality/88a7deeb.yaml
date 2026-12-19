@@ -1,0 +1,18 @@
+candidate_id: 3050
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-30T07:27:06+00:00'
+justifications:
+  specificity: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 51 test cases.
+input_hash: 88a7deeb
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/88a7deeb.yaml
+at: '2026-09-30T07:27:06+00:00'
+model: simulated
+scores:
+  specificity: 2.4
+overall_score: 2.4
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 51 test cases.

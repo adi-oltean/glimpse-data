@@ -1,0 +1,27 @@
+id: 1639
+first_name: Reese Demo
+last_name: Example-0639
+title: Power Electronics Engineer
+email: sample-0639@example.invalid
+company: Example Studio 30
+skills:
+- PCB
+- PWM
+- DC-DC
+- GaN
+- Magnetics
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Studio 30
+schools:
+- Example Technical College 10
+synced_at: '2025-07-10T15:13:24+00:00'
+applications:
+- id: 2639
+  job_id: 103
+  created_at: '2025-07-05T12:13:24+00:00'
+  updated_at: '2025-07-10T15:13:24+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

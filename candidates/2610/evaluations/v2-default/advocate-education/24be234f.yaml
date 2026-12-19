@@ -1,0 +1,18 @@
+candidate_id: 2610
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-05-28T04:32:11+00:00'
+justifications:
+  learning: Generated example. Debugged a bus lockup on a temperature logger. I documented
+    the bench setup and documented 36 test cases.
+input_hash: 24be234f
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/24be234f.yaml
+at: '2026-05-28T04:32:11+00:00'
+model: simulated
+scores:
+  learning: 8.6
+overall_score: 8.6
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I documented the bench setup and documented 36 test cases.

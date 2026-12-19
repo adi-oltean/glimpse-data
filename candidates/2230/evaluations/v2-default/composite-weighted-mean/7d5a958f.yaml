@@ -1,0 +1,19 @@
+candidate_id: 2230
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-01-19T04:16:23+00:00'
+justifications:
+  mean: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 57 test cases.
+input_hash: 7d5a958f
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/7d5a958f.yaml
+at: '2026-01-19T04:16:23+00:00'
+model: simulated
+scores:
+  mean: 6.06
+overall_score: 6.06
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I compared measurements with the circuit model and documented 57 test
+  cases.

@@ -1,0 +1,28 @@
+id: 3502
+first_name: Indigo Demo
+last_name: Example-2502
+title: Power Electronics Engineer
+email: sample-2502@example.invalid
+company: Example Lab 30
+skills:
+- DC-DC
+- EMI
+- PWM
+- Magnetics
+- Thermal analysis
+- PCB
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 24
+synced_at: '2026-11-12T19:51:47+00:00'
+applications:
+- id: 4502
+  job_id: 103
+  created_at: '2026-11-07T00:36:47+00:00'
+  updated_at: '2026-11-12T19:51:47+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

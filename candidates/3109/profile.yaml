@@ -1,0 +1,28 @@
+id: 3109
+first_name: River Demo
+last_name: Example-2109
+title: Power Electronics Engineer
+email: sample-2109@example.invalid
+company: Example Lab 17
+skills:
+- GaN
+- Magnetics
+- DC-DC
+- SPICE
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 12
+synced_at: '2026-10-07T07:03:42+00:00'
+applications:
+- id: 4109
+  job_id: 103
+  created_at: '2026-10-04T06:15:42+00:00'
+  updated_at: '2026-10-07T07:03:42+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-07T07:03:42+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

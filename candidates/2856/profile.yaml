@@ -1,0 +1,25 @@
+id: 2856
+first_name: Quinn Demo
+last_name: Example-1856
+title: Electrical Engineer
+email: sample-1856@example.invalid
+company: Example Works 29
+skills:
+- FPGA
+- VHDL
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 29
+schools:
+- Example Technical College 21
+synced_at: '2026-09-01T19:34:35+00:00'
+applications:
+- id: 3856
+  job_id: 102
+  created_at: '2026-08-27T19:45:35+00:00'
+  updated_at: '2026-09-01T19:34:35+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

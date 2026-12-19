@@ -1,0 +1,32 @@
+candidate_id: 1649
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-13T13:05:01+00:00'
+justifications:
+  fit: Generated example. Created a streaming parser for compressed trace files. I
+    replayed traffic from a test harness and documented 42 test cases.
+  smart: Generated example. Created a streaming parser for compressed trace files.
+    I replayed traffic from a test harness and documented 42 test cases.
+  hardworking: Generated example. Created a streaming parser for compressed trace
+    files. I replayed traffic from a test harness and documented 42 test cases.
+  trust: Generated example. Created a streaming parser for compressed trace files.
+    I replayed traffic from a test harness and documented 42 test cases.
+input_hash: 8278363c
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/8278363c.yaml
+at: '2025-07-13T13:05:01+00:00'
+model: simulated
+scores:
+  fit: 1.6
+  smart: 1
+  hardworking: 2.5
+  trust: 2.4
+overall_score: 1.6
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I replayed traffic from a test harness and documented 42 test cases.
+confidences:
+  fit: 0.59
+  smart: 0.63
+  hardworking: 0.94
+  trust: 0.68

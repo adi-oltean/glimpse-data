@@ -1,0 +1,29 @@
+id: 3917
+first_name: Remy Demo
+last_name: Example-2917
+title: Software Engineer
+email: sample-2917@example.invalid
+company: Example Works 25
+skills:
+- Kubernetes
+- PostgreSQL
+- Redis
+- Rust
+- Python
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 25
+schools:
+- Example Technical College 12
+synced_at: '2026-12-15T13:11:47+00:00'
+applications:
+- id: 4917
+  job_id: 101
+  created_at: '2026-12-10T18:11:47+00:00'
+  updated_at: '2026-12-15T13:11:47+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-12-15T13:11:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

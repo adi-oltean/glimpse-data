@@ -1,0 +1,19 @@
+candidate_id: 3904
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-12T22:27:37+00:00'
+justifications:
+  ownership: Generated example. Simulated load changes on a converter prototype. I
+    recorded thermal images at full load and documented 21 test cases.
+input_hash: 181812fe
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/181812fe.yaml
+at: '2026-12-12T22:27:37+00:00'
+model: simulated
+scores:
+  ownership: 4.9
+overall_score: 4.9
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I recorded thermal images at full load and documented 21 test
+  cases.

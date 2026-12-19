@@ -1,0 +1,26 @@
+id: 1981
+first_name: River Demo
+last_name: Example-0981
+title: Power Electronics Engineer
+email: sample-0981@example.invalid
+company: Example Workshop 16
+skills:
+- PCB
+- Thermal analysis
+- Magnetics
+- EMI
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 16
+schools:
+- Example Technical College 7
+synced_at: '2025-10-20T17:34:16+00:00'
+applications:
+- id: 2981
+  job_id: 103
+  created_at: '2025-10-19T22:55:16+00:00'
+  updated_at: '2025-10-20T17:34:16+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

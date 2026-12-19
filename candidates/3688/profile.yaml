@@ -1,0 +1,26 @@
+id: 3688
+first_name: River Demo
+last_name: Example-2688
+title: Power Electronics Engineer
+email: sample-2688@example.invalid
+company: Example Workshop 22
+skills:
+- SPICE
+- GaN
+- Thermal analysis
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 22
+schools:
+- Example Technical College 16
+synced_at: '2026-11-25T07:06:09+00:00'
+applications:
+- id: 4688
+  job_id: 103
+  created_at: '2026-11-21T15:04:09+00:00'
+  updated_at: '2026-11-25T07:06:09+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

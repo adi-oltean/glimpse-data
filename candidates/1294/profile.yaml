@@ -1,0 +1,27 @@
+id: 1294
+first_name: Robin Demo
+last_name: Example-0294
+title: Power Electronics Engineer
+email: sample-0294@example.invalid
+company: Example Works 26
+skills:
+- DC-DC
+- SPICE
+- PCB
+- EMI
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 26
+schools:
+- Example Technical College 15
+synced_at: '2025-03-23T07:55:34+00:00'
+applications:
+- id: 2294
+  job_id: 103
+  created_at: '2025-03-16T16:49:34+00:00'
+  updated_at: '2025-03-23T07:55:34+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

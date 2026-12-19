@@ -1,0 +1,25 @@
+id: 2871
+first_name: Avery Demo
+last_name: Example-1871
+title: Electrical Engineer
+email: sample-1871@example.invalid
+company: Example Works 4
+skills:
+- I2C
+- FPGA
+- KiCad
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Works 4
+schools:
+- Example Technical College 19
+synced_at: '2026-09-08T03:16:33+00:00'
+applications:
+- id: 3871
+  job_id: 102
+  created_at: '2026-09-02T23:45:33+00:00'
+  updated_at: '2026-09-08T03:16:33+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

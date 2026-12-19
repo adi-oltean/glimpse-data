@@ -1,0 +1,18 @@
+candidate_id: 3290
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-25T21:01:53+00:00'
+justifications:
+  specificity: Generated example. Built a replay tool for delayed queue messages.
+    I checked recovery after a restart and documented 42 test cases.
+input_hash: fef1fcd6
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/fef1fcd6.yaml
+at: '2026-10-25T21:01:53+00:00'
+model: simulated
+scores:
+  specificity: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I checked recovery after a restart and documented 42 test cases.

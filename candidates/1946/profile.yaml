@@ -1,0 +1,27 @@
+id: 1946
+first_name: Quinn Demo
+last_name: Example-0946
+title: Software Engineer
+email: sample-0946@example.invalid
+company: Example Works 10
+skills:
+- SQL
+- Rust
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 10
+schools:
+- Example Technical College 1
+synced_at: '2025-10-12T22:41:31+00:00'
+applications:
+- id: 2946
+  job_id: 101
+  created_at: '2025-10-08T08:38:31+00:00'
+  updated_at: '2025-10-12T22:41:31+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-10-12T22:41:31+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

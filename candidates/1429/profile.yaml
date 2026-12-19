@@ -1,0 +1,27 @@
+id: 1429
+first_name: Jules Demo
+last_name: Example-0429
+title: Power Electronics Engineer Intern
+email: sample-0429@example.invalid
+company: Example Workshop 7
+skills:
+- PCB
+- DC-DC
+- Thermal analysis
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 7
+schools:
+- Example Technical College 19
+synced_at: '2025-05-01T03:35:08+00:00'
+applications:
+- id: 2429
+  job_id: 103
+  created_at: '2025-04-28T05:53:08+00:00'
+  updated_at: '2025-05-01T03:35:08+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

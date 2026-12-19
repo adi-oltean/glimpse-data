@@ -1,0 +1,28 @@
+id: 3195
+first_name: Casey Demo
+last_name: Example-2195
+title: Electrical Engineer
+email: sample-2195@example.invalid
+company: Example Workshop 21
+skills:
+- FPGA
+- SPI
+- SystemVerilog
+- VHDL
+- I2C
+- Verilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 18
+synced_at: '2026-10-12T11:21:49+00:00'
+applications:
+- id: 4195
+  job_id: 102
+  created_at: '2026-10-10T23:41:49+00:00'
+  updated_at: '2026-10-12T11:21:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1565
+first_name: Indigo Demo
+last_name: Example-0565
+title: Software Engineer
+email: sample-0565@example.invalid
+company: Example Lab 16
+skills:
+- PostgreSQL
+- Rust
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 16
+schools:
+- Example Technical College 24
+synced_at: '2025-06-17T17:08:12+00:00'
+applications:
+- id: 2565
+  job_id: 101
+  created_at: '2025-06-12T12:10:12+00:00'
+  updated_at: '2025-06-17T17:08:12+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

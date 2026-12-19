@@ -1,0 +1,32 @@
+candidate_id: 2194
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-01-07T20:05:15+00:00'
+justifications:
+  fit: Generated example. Characterized core heating in a transformer prototype. I
+    swept the input voltage and documented 14 test cases.
+  smart: Generated example. Characterized core heating in a transformer prototype.
+    I swept the input voltage and documented 14 test cases.
+  hardworking: Generated example. Characterized core heating in a transformer prototype.
+    I swept the input voltage and documented 14 test cases.
+  trust: Generated example. Characterized core heating in a transformer prototype.
+    I swept the input voltage and documented 14 test cases.
+input_hash: 84a431e5
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/84a431e5.yaml
+at: '2026-01-07T20:05:15+00:00'
+model: simulated
+scores:
+  fit: 9.6
+  smart: 4.7
+  hardworking: 9.2
+  trust: 8.0
+overall_score: 9.6
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I swept the input voltage and documented 14 test cases.
+confidences:
+  fit: 0.63
+  smart: 0.52
+  hardworking: 0.61
+  trust: 0.53

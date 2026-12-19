@@ -1,0 +1,28 @@
+id: 2254
+first_name: Reese Demo
+last_name: Example-1254
+title: Power Electronics Engineer
+email: sample-1254@example.invalid
+company: Example Lab 23
+skills:
+- SPICE
+- DC-DC
+- Thermal analysis
+- PCB
+- PWM
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 1
+synced_at: '2026-01-26T07:01:26+00:00'
+applications:
+- id: 3254
+  job_id: 103
+  created_at: '2026-01-21T20:21:26+00:00'
+  updated_at: '2026-01-26T07:01:26+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

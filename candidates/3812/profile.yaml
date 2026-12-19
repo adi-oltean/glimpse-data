@@ -1,0 +1,25 @@
+id: 3812
+first_name: Indigo Demo
+last_name: Example-2812
+title: Software Engineer
+email: sample-2812@example.invalid
+company: Example Works 12
+skills:
+- Rust
+- SQL
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 12
+schools:
+- Example Technical College 21
+synced_at: '2026-12-04T10:03:42+00:00'
+applications:
+- id: 4812
+  job_id: 101
+  created_at: '2026-12-03T05:18:42+00:00'
+  updated_at: '2026-12-04T10:03:42+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

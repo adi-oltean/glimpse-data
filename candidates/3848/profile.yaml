@@ -1,0 +1,28 @@
+id: 3848
+first_name: Jules Demo
+last_name: Example-2848
+title: Software Engineer
+email: sample-2848@example.invalid
+company: Example Workshop 5
+skills:
+- TypeScript
+- Redis
+- Python
+- Rust
+- Go
+- Kubernetes
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 5
+schools:
+- Example Technical College 7
+synced_at: '2026-12-07T19:43:29+00:00'
+applications:
+- id: 4848
+  job_id: 101
+  created_at: '2026-12-06T01:36:29+00:00'
+  updated_at: '2026-12-07T19:43:29+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

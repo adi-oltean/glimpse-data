@@ -1,0 +1,26 @@
+id: 3695
+first_name: Taylor Demo
+last_name: Example-2695
+title: Software Engineer
+email: sample-2695@example.invalid
+company: Example Studio 19
+skills:
+- Kubernetes
+- TypeScript
+- PostgreSQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 19
+schools:
+- Example Technical College 20
+synced_at: '2026-11-25T20:10:55+00:00'
+applications:
+- id: 4695
+  job_id: 101
+  created_at: '2026-11-22T08:28:55+00:00'
+  updated_at: '2026-11-25T20:10:55+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

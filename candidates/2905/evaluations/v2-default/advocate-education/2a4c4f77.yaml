@@ -1,0 +1,19 @@
+candidate_id: 2905
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-23T08:09:19+00:00'
+justifications:
+  learning: Generated example. Rerouted the high-current loop of a battery charger.
+    I compared measurements with the circuit model and documented 30 test cases.
+input_hash: 2a4c4f77
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/2a4c4f77.yaml
+at: '2026-09-23T08:09:19+00:00'
+model: simulated
+scores:
+  learning: 4.1
+overall_score: 4.1
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I compared measurements with the circuit model and documented
+  30 test cases.

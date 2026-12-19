@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-09-04T09:22:42+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-09-04T09:22:42+00:00'
+  hash: 02098147
+md:
+  ok: true
+  at: '2025-09-04T09:22:42+00:00'
+  hash: 41bd049c
+enrich:
+  ok: true
+  at: '2025-09-04T09:22:42+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-09-04T09:22:42+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 78ed33da
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/78ed33da.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.9
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      screener-quality:
+        input_hash: a096cc9a
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/a096cc9a.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          specificity: 7.1
+        overall_score: 7.1
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      advocate-work-history:
+        input_hash: 0b9fb885
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/0b9fb885.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          delivery: 7.0
+        overall_score: 7.0
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      advocate-education:
+        input_hash: 61a131f1
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/61a131f1.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          learning: 6.0
+        overall_score: 6.0
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      advocate-projects:
+        input_hash: 660d6687
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/660d6687.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          ownership: 4.7
+        overall_score: 4.7
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      composite-weighted-mean:
+        input_hash: 4f9bd79e
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/4f9bd79e.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          mean: 6.14
+        overall_score: 6.14
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+      composite-llm-judge:
+        input_hash: 09402867
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/09402867.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores:
+          fit: 5.2
+          smart: 7.4
+          hardworking: 7.2
+          trust: 6.2
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+        confidences:
+          fit: 0.67
+          smart: 0.69
+          hardworking: 0.74
+          trust: 0.95
+    score: 5.2
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-09-04T09:22:42+00:00'
+    score: 5.9
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 78ed33da
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/78ed33da.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-09-04T09:22:42+00:00'
+    score: 5.9
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 78ed33da
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/78ed33da.yaml
+        at: '2025-09-04T09:22:42+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I checked recovery after a restart and documented
+          57 test cases.
+index_hash: e838d8d5e615

@@ -1,0 +1,28 @@
+id: 2027
+first_name: Casey Demo
+last_name: Example-1027
+title: Software Engineer
+email: sample-1027@example.invalid
+company: Example Workshop 1
+skills:
+- TypeScript
+- Redis
+- Rust
+- PostgreSQL
+- SQL
+- Kubernetes
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 19
+synced_at: '2025-11-06T05:50:15+00:00'
+applications:
+- id: 3027
+  job_id: 101
+  created_at: '2025-11-03T12:14:15+00:00'
+  updated_at: '2025-11-06T05:50:15+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

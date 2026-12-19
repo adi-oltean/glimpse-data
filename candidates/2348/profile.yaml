@@ -1,0 +1,27 @@
+id: 2348
+first_name: Eden Demo
+last_name: Example-1348
+title: Software Engineer
+email: sample-1348@example.invalid
+company: Example Studio 8
+skills:
+- Go
+- Rust
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 13
+synced_at: '2026-03-03T02:30:37+00:00'
+applications:
+- id: 3348
+  job_id: 101
+  created_at: '2026-02-27T20:55:37+00:00'
+  updated_at: '2026-03-03T02:30:37+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-03-03T02:30:37+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

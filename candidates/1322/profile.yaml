@@ -1,0 +1,27 @@
+id: 1322
+first_name: Kai Demo
+last_name: Example-0322
+title: Software Engineer
+email: sample-0322@example.invalid
+company: Example Workshop 15
+skills:
+- TypeScript
+- PostgreSQL
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 10
+synced_at: '2025-03-25T12:41:44+00:00'
+applications:
+- id: 2322
+  job_id: 101
+  created_at: '2025-03-25T08:38:44+00:00'
+  updated_at: '2025-03-25T12:41:44+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-03-25T12:41:44+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

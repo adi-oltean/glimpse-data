@@ -1,0 +1,19 @@
+candidate_id: 3642
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-22T01:44:50+00:00'
+justifications:
+  specificity: Generated example. Added a diagnostic port to a motor controller. I
+    tested the interface at multiple clock rates and documented 8 test cases.
+input_hash: dbd5e831
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/dbd5e831.yaml
+at: '2026-11-22T01:44:50+00:00'
+model: simulated
+scores:
+  specificity: 9.3
+overall_score: 9.3
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I tested the interface at multiple clock rates and documented 8 test
+  cases.

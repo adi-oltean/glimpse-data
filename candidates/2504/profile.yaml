@@ -1,0 +1,26 @@
+id: 2504
+first_name: River Demo
+last_name: Example-1504
+title: Software Engineer
+email: sample-1504@example.invalid
+company: Example Workshop 2
+skills:
+- Redis
+- TypeScript
+- SQL
+- Python
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 19
+synced_at: '2026-04-29T12:34:37+00:00'
+applications:
+- id: 3504
+  job_id: 101
+  created_at: '2026-04-23T06:49:37+00:00'
+  updated_at: '2026-04-29T12:34:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

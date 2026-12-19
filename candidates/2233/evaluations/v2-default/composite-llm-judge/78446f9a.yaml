@@ -1,0 +1,34 @@
+candidate_id: 2233
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-01-18T19:49:01+00:00'
+justifications:
+  fit: Generated example. Measured efficiency across the input range of a buck converter.
+    I recorded thermal images at full load and documented 10 test cases.
+  smart: Generated example. Measured efficiency across the input range of a buck converter.
+    I recorded thermal images at full load and documented 10 test cases.
+  hardworking: Generated example. Measured efficiency across the input range of a
+    buck converter. I recorded thermal images at full load and documented 10 test
+    cases.
+  trust: Generated example. Measured efficiency across the input range of a buck converter.
+    I recorded thermal images at full load and documented 10 test cases.
+input_hash: 78446f9a
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/78446f9a.yaml
+at: '2026-01-18T19:49:01+00:00'
+model: simulated
+scores:
+  fit: 7.2
+  smart: 7.3
+  hardworking: 9.2
+  trust: 6.1
+overall_score: 7.2
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I recorded thermal images at full load and
+  documented 10 test cases.
+confidences:
+  fit: 0.86
+  smart: 0.68
+  hardworking: 0.89
+  trust: 0.64

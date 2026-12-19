@@ -1,0 +1,25 @@
+id: 2221
+first_name: Drew Demo
+last_name: Example-1221
+title: Power Electronics Engineer
+email: sample-1221@example.invalid
+company: Example Studio 26
+skills:
+- PCB
+- DC-DC
+- GaN
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 24
+synced_at: '2026-01-14T23:11:51+00:00'
+applications:
+- id: 3221
+  job_id: 103
+  created_at: '2026-01-09T05:51:51+00:00'
+  updated_at: '2026-01-14T23:11:51+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

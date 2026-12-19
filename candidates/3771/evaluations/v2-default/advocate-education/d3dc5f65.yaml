@@ -1,0 +1,18 @@
+candidate_id: 3771
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-03T01:28:34+00:00'
+justifications:
+  learning: Generated example. Verified a packet arbiter under burst traffic. I tested
+    the interface at multiple clock rates and documented 14 test cases.
+input_hash: d3dc5f65
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/d3dc5f65.yaml
+at: '2026-12-03T01:28:34+00:00'
+model: simulated
+scores:
+  learning: 4.3
+overall_score: 4.3
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I tested the interface at multiple clock rates and documented 14 test cases.

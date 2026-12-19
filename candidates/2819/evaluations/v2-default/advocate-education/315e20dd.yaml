@@ -1,0 +1,18 @@
+candidate_id: 2819
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-17T20:51:37+00:00'
+justifications:
+  learning: Generated example. Created a streaming parser for compressed trace files.
+    I replayed traffic from a test harness and documented 20 test cases.
+input_hash: 315e20dd
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/315e20dd.yaml
+at: '2026-08-17T20:51:37+00:00'
+model: simulated
+scores:
+  learning: 3.6
+overall_score: 3.6
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I replayed traffic from a test harness and documented 20 test cases.

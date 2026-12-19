@@ -1,0 +1,29 @@
+id: 3620
+first_name: Mika Demo
+last_name: Example-2620
+title: Software Engineer Intern
+email: sample-2620@example.invalid
+company: Example Works 18
+skills:
+- Kubernetes
+- Rust
+- PostgreSQL
+- Python
+- SQL
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 18
+schools:
+- Example Technical College 13
+synced_at: '2026-11-18T00:28:39+00:00'
+applications:
+- id: 4620
+  job_id: 101
+  created_at: '2026-11-16T01:28:39+00:00'
+  updated_at: '2026-11-18T00:28:39+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

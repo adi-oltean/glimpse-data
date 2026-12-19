@@ -1,0 +1,27 @@
+id: 3055
+first_name: Sage Demo
+last_name: Example-2055
+title: Power Electronics Engineer
+email: sample-2055@example.invalid
+company: Example Workshop 4
+skills:
+- DC-DC
+- GaN
+- SPICE
+- PCB
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 8
+synced_at: '2026-09-30T21:07:17+00:00'
+applications:
+- id: 4055
+  job_id: 103
+  created_at: '2026-09-29T22:11:17+00:00'
+  updated_at: '2026-09-30T21:07:17+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

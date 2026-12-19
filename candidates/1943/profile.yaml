@@ -1,0 +1,28 @@
+id: 1943
+first_name: Lee Demo
+last_name: Example-0943
+title: Software Engineer
+email: sample-0943@example.invalid
+company: Example Lab 17
+skills:
+- PostgreSQL
+- Kubernetes
+- SQL
+- Rust
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 20
+synced_at: '2025-10-14T09:48:35+00:00'
+applications:
+- id: 2943
+  job_id: 101
+  created_at: '2025-10-08T00:03:35+00:00'
+  updated_at: '2025-10-14T09:48:35+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-10-14T09:48:35+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

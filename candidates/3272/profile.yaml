@@ -1,0 +1,27 @@
+id: 3272
+first_name: Jules Demo
+last_name: Example-2272
+title: Software Engineer
+email: sample-2272@example.invalid
+company: Example Works 28
+skills:
+- Python
+- PostgreSQL
+- Redis
+- TypeScript
+- Kubernetes
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 28
+schools:
+- Example Technical College 23
+synced_at: '2026-10-22T06:15:41+00:00'
+applications:
+- id: 4272
+  job_id: 101
+  created_at: '2026-10-19T03:51:41+00:00'
+  updated_at: '2026-10-22T06:15:41+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

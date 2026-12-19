@@ -1,0 +1,18 @@
+candidate_id: 3472
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-09T14:51:41+00:00'
+justifications:
+  specificity: Generated example. Mapped hot spots on an isolated supply. I swept
+    the input voltage and documented 51 test cases.
+input_hash: '90052583'
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/90052583.yaml
+at: '2026-11-09T14:51:41+00:00'
+model: simulated
+scores:
+  specificity: 7.5
+overall_score: 7.5
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I swept the input voltage and documented 51 test cases.

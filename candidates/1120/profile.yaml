@@ -1,0 +1,26 @@
+id: 1120
+first_name: Reese Demo
+last_name: Example-0120
+title: Power Electronics Engineer
+email: sample-0120@example.invalid
+company: Example Works 5
+skills:
+- EMI
+- SPICE
+- PWM
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 5
+schools:
+- Example Technical College 11
+synced_at: '2025-01-28T23:11:58+00:00'
+applications:
+- id: 2120
+  job_id: 103
+  created_at: '2025-01-27T15:09:58+00:00'
+  updated_at: '2025-01-28T23:11:58+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

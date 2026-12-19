@@ -1,0 +1,28 @@
+id: 2006
+first_name: Riley Demo
+last_name: Example-1006
+title: Software Engineer Intern
+email: sample-1006@example.invalid
+company: Example Lab 17
+skills:
+- Python
+- TypeScript
+- Redis
+- Rust
+- PostgreSQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 23
+synced_at: '2025-10-29T21:35:29+00:00'
+applications:
+- id: 3006
+  job_id: 101
+  created_at: '2025-10-29T10:05:29+00:00'
+  updated_at: '2025-10-29T21:35:29+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

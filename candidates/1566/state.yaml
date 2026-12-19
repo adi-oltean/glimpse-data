@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-06-15T06:49:35+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-06-15T06:49:35+00:00'
+  hash: a50f7995
+md:
+  ok: true
+  at: '2025-06-15T06:49:35+00:00'
+  hash: 9d8bf365
+enrich:
+  ok: true
+  at: '2025-06-15T06:49:35+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-06-15T06:49:35+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 41ae3d20
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/41ae3d20.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.1
+        overall_score: 6.1
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      screener-quality:
+        input_hash: a39243d3
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/a39243d3.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          specificity: 6.5
+        overall_score: 6.5
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      advocate-work-history:
+        input_hash: 7b850dfd
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/7b850dfd.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          delivery: 8.1
+        overall_score: 8.1
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      advocate-education:
+        input_hash: 1eb01dfa
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/1eb01dfa.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          learning: 5.9
+        overall_score: 5.9
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      advocate-projects:
+        input_hash: bf52043a
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/bf52043a.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          ownership: 6.0
+        overall_score: 6.0
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      composite-weighted-mean:
+        input_hash: 2013dc1b
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/2013dc1b.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          mean: 6.52
+        overall_score: 6.52
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+      composite-llm-judge:
+        input_hash: 227371cc
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/227371cc.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores:
+          fit: 6.9
+          smart: 7.5
+          hardworking: 7.6
+          trust: 4.5
+        overall_score: 6.9
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+        confidences:
+          fit: 0.8
+          smart: 0.73
+          hardworking: 0.84
+          trust: 0.88
+    score: 6.9
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-06-15T06:49:35+00:00'
+    score: 6.1
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 41ae3d20
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/41ae3d20.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.1
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-06-15T06:49:35+00:00'
+    score: 6.1
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 41ae3d20
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/41ae3d20.yaml
+        at: '2025-06-15T06:49:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.1
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I captured traces on a logic analyzer and documented
+          52 test cases.
+index_hash: 343fb9c8800c

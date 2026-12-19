@@ -1,0 +1,30 @@
+id: 1451
+first_name: Kai Demo
+last_name: Example-0451
+title: Software Engineer
+email: sample-0451@example.invalid
+company: Example Workshop 14
+skills:
+- Kubernetes
+- PostgreSQL
+- Rust
+- TypeScript
+- Go
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 14
+schools:
+- Example Technical College 11
+synced_at: '2025-05-08T19:13:05+00:00'
+applications:
+- id: 2451
+  job_id: 101
+  created_at: '2025-05-05T01:35:05+00:00'
+  updated_at: '2025-05-08T19:13:05+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-05-08T19:13:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

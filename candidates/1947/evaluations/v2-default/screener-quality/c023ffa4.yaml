@@ -1,0 +1,18 @@
+candidate_id: 1947
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-11T05:40:51+00:00'
+justifications:
+  specificity: Generated example. Designed a loopback fixture for a sensor board.
+    I captured traces on a logic analyzer and documented 43 test cases.
+input_hash: c023ffa4
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/c023ffa4.yaml
+at: '2025-10-11T05:40:51+00:00'
+model: simulated
+scores:
+  specificity: 3.6
+overall_score: 3.6
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I captured traces on a logic analyzer and documented 43 test cases.

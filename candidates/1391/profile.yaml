@@ -1,0 +1,27 @@
+id: 1391
+first_name: Sage Demo
+last_name: Example-0391
+title: Software Engineer Intern
+email: sample-0391@example.invalid
+company: Example Works 31
+skills:
+- Rust
+- Python
+- Redis
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 31
+schools:
+- Example Technical College 23
+synced_at: '2025-04-17T00:08:08+00:00'
+applications:
+- id: 2391
+  job_id: 101
+  created_at: '2025-04-13T14:22:08+00:00'
+  updated_at: '2025-04-17T00:08:08+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

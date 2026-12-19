@@ -1,0 +1,18 @@
+candidate_id: 3899
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-11T13:04:14+00:00'
+justifications:
+  delivery: Generated example. Wrote a collector for out-of-order sensor readings.
+    I profiled memory use at peak load and documented 4 test cases.
+input_hash: c53c5fff
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/c53c5fff.yaml
+at: '2026-12-11T13:04:14+00:00'
+model: simulated
+scores:
+  delivery: 5.7
+overall_score: 5.7
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I profiled memory use at peak load and documented 4 test cases.

@@ -1,0 +1,18 @@
+candidate_id: 3981
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-18T00:00:00+00:00'
+justifications:
+  ownership: Generated example. Implemented a clock-domain crossing monitor. I captured
+    traces on a logic analyzer and documented 38 test cases.
+input_hash: ca2979da
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/ca2979da.yaml
+at: '2026-12-18T00:00:00+00:00'
+model: simulated
+scores:
+  ownership: 6.9
+overall_score: 6.9
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I captured traces on a logic analyzer and documented 38 test cases.

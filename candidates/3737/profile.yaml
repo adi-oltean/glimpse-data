@@ -1,0 +1,28 @@
+id: 3737
+first_name: Eden Demo
+last_name: Example-2737
+title: Software Engineer
+email: sample-2737@example.invalid
+company: Example Studio 1
+skills:
+- Python
+- TypeScript
+- Rust
+- Go
+- SQL
+- PostgreSQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 1
+schools:
+- Example Technical College 7
+synced_at: '2026-11-29T20:42:41+00:00'
+applications:
+- id: 4737
+  job_id: 101
+  created_at: '2026-11-26T12:30:41+00:00'
+  updated_at: '2026-11-29T20:42:41+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1043
+first_name: Sage Demo
+last_name: Example-0043
+title: Software Engineer
+email: sample-0043@example.invalid
+company: Example Works 28
+skills:
+- Rust
+- SQL
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 28
+schools:
+- Example Technical College 24
+synced_at: '2025-01-06T18:19:16+00:00'
+applications:
+- id: 2043
+  job_id: 101
+  created_at: '2025-01-01T02:20:16+00:00'
+  updated_at: '2025-01-06T18:19:16+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

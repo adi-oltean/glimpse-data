@@ -1,0 +1,19 @@
+candidate_id: 1225
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-03-01T22:13:43+00:00'
+justifications:
+  mean: Generated example. Characterized core heating in a transformer prototype.
+    I recorded thermal images at full load and documented 52 test cases.
+input_hash: 7179ff66
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/7179ff66.yaml
+at: '2025-03-01T22:13:43+00:00'
+model: simulated
+scores:
+  mean: 6.36
+overall_score: 6.36
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I recorded thermal images at full load and documented
+  52 test cases.

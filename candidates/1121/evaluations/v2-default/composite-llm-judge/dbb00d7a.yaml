@@ -1,0 +1,32 @@
+candidate_id: 1121
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-01-30T04:57:00+00:00'
+justifications:
+  fit: Generated example. Created a streaming parser for compressed trace files. I
+    profiled memory use at peak load and documented 8 test cases.
+  smart: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 8 test cases.
+  hardworking: Generated example. Created a streaming parser for compressed trace
+    files. I profiled memory use at peak load and documented 8 test cases.
+  trust: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 8 test cases.
+input_hash: dbb00d7a
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/dbb00d7a.yaml
+at: '2025-01-30T04:57:00+00:00'
+model: simulated
+scores:
+  fit: 3.9
+  smart: 7.2
+  hardworking: 6.5
+  trust: 9.1
+overall_score: 3.9
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 8 test cases.
+confidences:
+  fit: 0.78
+  smart: 0.83
+  hardworking: 0.77
+  trust: 0.71

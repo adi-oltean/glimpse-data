@@ -1,0 +1,27 @@
+id: 2196
+first_name: Kai Demo
+last_name: Example-1196
+title: Electrical Engineer
+email: sample-1196@example.invalid
+company: Example Studio 10
+skills:
+- I2C
+- Verilog
+- SPI
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 6
+synced_at: '2026-01-07T23:32:03+00:00'
+applications:
+- id: 3196
+  job_id: 102
+  created_at: '2026-01-01T07:16:03+00:00'
+  updated_at: '2026-01-07T23:32:03+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-01-07T23:32:03+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

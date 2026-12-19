@@ -1,0 +1,27 @@
+id: 2880
+first_name: Parker Demo
+last_name: Example-1880
+title: Electrical Engineer
+email: sample-1880@example.invalid
+company: Example Lab 30
+skills:
+- SPI
+- VHDL
+- Verilog
+- KiCad
+- UART
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 8
+synced_at: '2026-09-11T04:46:10+00:00'
+applications:
+- id: 3880
+  job_id: 102
+  created_at: '2026-09-06T13:38:10+00:00'
+  updated_at: '2026-09-11T04:46:10+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

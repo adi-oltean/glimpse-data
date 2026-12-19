@@ -1,0 +1,18 @@
+candidate_id: 1298
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-03-20T08:01:07+00:00'
+justifications:
+  delivery: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 62 test cases.
+input_hash: 0497a857
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/0497a857.yaml
+at: '2025-03-20T08:01:07+00:00'
+model: simulated
+scores:
+  delivery: 5.0
+overall_score: 5.0
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 62 test cases.

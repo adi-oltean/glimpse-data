@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-11-28T00:00:00+00:00'
+  at: '2024-12-30T06:21:58+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-11-28T00:00:00+00:00'
-  hash: 64ee89c1
+  at: '2024-12-30T06:21:58+00:00'
+  hash: c6fbd88c
 md:
   ok: true
-  at: '2026-11-28T00:00:00+00:00'
-  hash: b11ef1d4
+  at: '2024-12-30T06:21:58+00:00'
+  hash: 305d2aed
 enrich:
   ok: true
-  at: '2026-11-28T00:00:00+00:00'
+  at: '2024-12-30T06:21:58+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-11-28T00:00:00+00:00'
+    at: '2024-12-30T06:21:58+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 73d0759c
+        input_hash: be1d88f8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/73d0759c.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/be1d88f8.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores: &id001
-          role_fit: 6.8
-        overall_score: 6.8
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          role_fit: 4.1
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       screener-quality:
-        input_hash: acb3b17a
+        input_hash: a6c54cd0
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/acb3b17a.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/a6c54cd0.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          specificity: 6.8
-        overall_score: 6.8
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          specificity: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       advocate-work-history:
-        input_hash: afc09900
+        input_hash: d9036ef5
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/afc09900.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/d9036ef5.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          delivery: 8.1
-        overall_score: 8.1
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          delivery: 2.7
+        overall_score: 2.7
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       advocate-education:
-        input_hash: 10f037d4
+        input_hash: 23c66203
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/10f037d4.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/23c66203.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          learning: 6.2
-        overall_score: 6.2
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          learning: 2.3
+        overall_score: 2.3
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       advocate-projects:
-        input_hash: 9c1270fc
+        input_hash: abb53e25
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/9c1270fc.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/abb53e25.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          ownership: 7.2
-        overall_score: 7.2
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          ownership: 4.2
+        overall_score: 4.2
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       composite-weighted-mean:
-        input_hash: d6e1aeb3
+        input_hash: d749b083
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/d6e1aeb3.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/d749b083.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          mean: 7.02
-        overall_score: 7.02
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          mean: 3.58
+        overall_score: 3.58
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
       composite-llm-judge:
-        input_hash: 0325fd77
+        input_hash: 8d0073d4
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/0325fd77.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/8d0073d4.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores:
-          fit: 8.8
-          smart: 8.7
-          hardworking: 6.2
-          trust: 6.6
-        overall_score: 8.8
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+          fit: 4.4
+          smart: 1
+          hardworking: 5.7
+          trust: 2.5
+        overall_score: 4.4
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
         confidences:
-          fit: 0.62
-          smart: 0.92
-          hardworking: 0.9
-          trust: 0.9
-    score: 8.8
-    tier: top
+          fit: 0.92
+          smart: 0.53
+          hardworking: 0.65
+          trust: 0.91
+    score: 4.4
+    tier: below_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-11-28T00:00:00+00:00'
-    score: 6.8
-    tier: average
+    at: '2024-12-30T06:21:58+00:00'
+    score: 4.1
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: 73d0759c
+        input_hash: be1d88f8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/73d0759c.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/be1d88f8.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.8
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-11-28T00:00:00+00:00'
-    score: 6.8
-    tier: average
+    at: '2024-12-30T06:21:58+00:00'
+    score: 4.1
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: 73d0759c
+        input_hash: be1d88f8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/73d0759c.yaml
-        at: '2026-11-28T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/be1d88f8.yaml
+        at: '2024-12-30T06:21:58+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.8
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 8 test cases.
-index_hash: 70489e90e422
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I swept the input voltage and documented
+          53 test cases.
+index_hash: 6628c127295e

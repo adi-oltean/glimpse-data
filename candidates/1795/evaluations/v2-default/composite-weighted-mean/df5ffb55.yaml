@@ -1,0 +1,19 @@
+candidate_id: 1795
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-08-28T20:08:36+00:00'
+justifications:
+  mean: Generated example. Measured efficiency across the input range of a buck converter.
+    I swept the input voltage and documented 46 test cases.
+input_hash: df5ffb55
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/df5ffb55.yaml
+at: '2025-08-28T20:08:36+00:00'
+model: simulated
+scores:
+  mean: 6.86
+overall_score: 6.86
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I swept the input voltage and documented 46
+  test cases.

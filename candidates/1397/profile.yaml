@@ -1,0 +1,25 @@
+id: 1397
+first_name: Alex Demo
+last_name: Example-0397
+title: Software Engineer
+email: sample-0397@example.invalid
+company: Example Workshop 6
+skills:
+- Rust
+- Python
+- TypeScript
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 14
+synced_at: '2025-04-19T05:13:33+00:00'
+applications:
+- id: 2397
+  job_id: 101
+  created_at: '2025-04-16T03:31:33+00:00'
+  updated_at: '2025-04-19T05:13:33+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

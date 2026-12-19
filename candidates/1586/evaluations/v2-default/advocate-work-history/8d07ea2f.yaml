@@ -1,0 +1,18 @@
+candidate_id: 1586
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-20T22:34:33+00:00'
+justifications:
+  delivery: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 20 test cases.
+input_hash: 8d07ea2f
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/8d07ea2f.yaml
+at: '2025-06-20T22:34:33+00:00'
+model: simulated
+scores:
+  delivery: 1
+overall_score: 1
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I added regression tests for edge cases and documented 20 test cases.

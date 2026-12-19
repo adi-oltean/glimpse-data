@@ -1,0 +1,18 @@
+candidate_id: 3975
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-17T01:03:28+00:00'
+justifications:
+  delivery: Generated example. Routed a low-noise microphone preamplifier. I captured
+    traces on a logic analyzer and documented 46 test cases.
+input_hash: fca4019f
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/fca4019f.yaml
+at: '2026-12-17T01:03:28+00:00'
+model: simulated
+scores:
+  delivery: 3.0
+overall_score: 3.0
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I captured traces on a logic analyzer and documented 46 test cases.

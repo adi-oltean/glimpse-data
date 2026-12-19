@@ -1,0 +1,18 @@
+candidate_id: 2699
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-06T21:55:17+00:00'
+justifications:
+  mean: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 22 test cases.
+input_hash: '53376765'
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/53376765.yaml
+at: '2026-07-06T21:55:17+00:00'
+model: simulated
+scores:
+  mean: 3.24
+overall_score: 3.24
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 22 test cases.

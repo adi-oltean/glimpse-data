@@ -1,0 +1,18 @@
+candidate_id: 2955
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-28T14:41:34+00:00'
+justifications:
+  role_fit: Generated example. Routed a low-noise microphone preamplifier. I tested
+    the interface at multiple clock rates and documented 23 test cases.
+input_hash: d5bafb55
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/d5bafb55.yaml
+at: '2026-09-28T14:41:34+00:00'
+model: simulated
+scores:
+  role_fit: 4.4
+overall_score: 4.4
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I tested the interface at multiple clock rates and documented 23 test cases.

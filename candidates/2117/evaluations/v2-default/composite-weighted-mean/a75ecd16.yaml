@@ -1,0 +1,18 @@
+candidate_id: 2117
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-12-06T19:32:44+00:00'
+justifications:
+  mean: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 21 test cases.
+input_hash: a75ecd16
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/a75ecd16.yaml
+at: '2025-12-06T19:32:44+00:00'
+model: simulated
+scores:
+  mean: 5.7
+overall_score: 5.7
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I profiled memory use at peak load and documented 21 test cases.

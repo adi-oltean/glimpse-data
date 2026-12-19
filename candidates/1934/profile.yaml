@@ -1,0 +1,30 @@
+id: 1934
+first_name: Sunny Demo
+last_name: Example-0934
+title: Software Engineer
+email: sample-0934@example.invalid
+company: Example Workshop 23
+skills:
+- Rust
+- Go
+- Kubernetes
+- SQL
+- TypeScript
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Workshop 23
+schools:
+- Example Technical College 21
+synced_at: '2025-10-11T23:18:23+00:00'
+applications:
+- id: 2934
+  job_id: 101
+  created_at: '2025-10-06T03:41:23+00:00'
+  updated_at: '2025-10-11T23:18:23+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-10-11T23:18:23+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

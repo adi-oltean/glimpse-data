@@ -1,0 +1,31 @@
+id: 1440
+first_name: Eden Demo
+last_name: Example-0440
+title: Electrical Engineer Intern
+email: sample-0440@example.invalid
+company: Example Workshop 14
+skills:
+- UART
+- VHDL
+- SystemVerilog
+- Verilog
+- FPGA
+- KiCad
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 14
+schools:
+- Example Technical College 1
+synced_at: '2025-05-09T13:10:46+00:00'
+applications:
+- id: 2440
+  job_id: 102
+  created_at: '2025-05-03T17:09:46+00:00'
+  updated_at: '2025-05-09T13:10:46+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-05-09T13:10:46+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

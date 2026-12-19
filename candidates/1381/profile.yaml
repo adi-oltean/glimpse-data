@@ -1,0 +1,26 @@
+id: 1381
+first_name: Blair Demo
+last_name: Example-0381
+title: Power Electronics Engineer
+email: sample-0381@example.invalid
+company: Example Workshop 8
+skills:
+- SPICE
+- PCB
+- DC-DC
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 8
+schools:
+- Example Technical College 19
+synced_at: '2025-04-16T10:31:49+00:00'
+applications:
+- id: 2381
+  job_id: 103
+  created_at: '2025-04-11T04:05:49+00:00'
+  updated_at: '2025-04-16T10:31:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

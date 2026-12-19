@@ -1,0 +1,27 @@
+id: 2916
+first_name: Sam Demo
+last_name: Example-1916
+title: Electrical Engineer
+email: sample-1916@example.invalid
+company: Example Lab 5
+skills:
+- UART
+- SystemVerilog
+- Verilog
+- I2C
+- SPI
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 5
+schools:
+- Example Technical College 21
+synced_at: '2026-09-24T00:32:30+00:00'
+applications:
+- id: 3916
+  job_id: 102
+  created_at: '2026-09-19T05:08:30+00:00'
+  updated_at: '2026-09-24T00:32:30+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

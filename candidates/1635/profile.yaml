@@ -1,0 +1,25 @@
+id: 1635
+first_name: Rowan Demo
+last_name: Example-0635
+title: Electrical Engineer
+email: sample-0635@example.invalid
+company: Example Lab 1
+skills:
+- KiCad
+- FPGA
+- SPI
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 1
+synced_at: '2025-07-04T18:41:06+00:00'
+applications:
+- id: 2635
+  job_id: 102
+  created_at: '2025-07-04T00:12:06+00:00'
+  updated_at: '2025-07-04T18:41:06+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

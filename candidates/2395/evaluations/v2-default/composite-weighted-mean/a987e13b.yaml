@@ -1,0 +1,19 @@
+candidate_id: 2395
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-25T06:45:19+00:00'
+justifications:
+  mean: Generated example. Located a conducted noise peak in a motor drive. I recorded
+    thermal images at full load and documented 45 test cases.
+input_hash: a987e13b
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/a987e13b.yaml
+at: '2026-03-25T06:45:19+00:00'
+model: simulated
+scores:
+  mean: 2.72
+overall_score: 2.72
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I recorded thermal images at full load and documented 45 test
+  cases.

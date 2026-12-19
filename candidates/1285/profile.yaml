@@ -1,0 +1,26 @@
+id: 1285
+first_name: Cedar Demo
+last_name: Example-0285
+title: Power Electronics Engineer
+email: sample-0285@example.invalid
+company: Example Works 21
+skills:
+- PCB
+- DC-DC
+- SPICE
+- Magnetics
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 21
+schools:
+- Example Technical College 8
+synced_at: '2025-03-18T16:43:20+00:00'
+applications:
+- id: 2285
+  job_id: 103
+  created_at: '2025-03-11T23:17:20+00:00'
+  updated_at: '2025-03-18T16:43:20+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

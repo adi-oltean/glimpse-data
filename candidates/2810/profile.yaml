@@ -1,0 +1,26 @@
+id: 2810
+first_name: Max Demo
+last_name: Example-1810
+title: Software Engineer Intern
+email: sample-1810@example.invalid
+company: Example Studio 9
+skills:
+- Python
+- Kubernetes
+- Rust
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 9
+schools:
+- Example Technical College 4
+synced_at: '2026-08-17T13:18:33+00:00'
+applications:
+- id: 3810
+  job_id: 101
+  created_at: '2026-08-11T17:37:33+00:00'
+  updated_at: '2026-08-17T13:18:33+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

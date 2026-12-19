@@ -1,0 +1,28 @@
+id: 3488
+first_name: Sky Demo
+last_name: Example-2488
+title: Software Engineer
+email: sample-2488@example.invalid
+company: Example Studio 23
+skills:
+- Redis
+- SQL
+- Rust
+- Go
+- Kubernetes
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 23
+schools:
+- Example Technical College 9
+synced_at: '2026-11-06T08:47:21+00:00'
+applications:
+- id: 4488
+  job_id: 101
+  created_at: '2026-11-05T13:52:21+00:00'
+  updated_at: '2026-11-06T08:47:21+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

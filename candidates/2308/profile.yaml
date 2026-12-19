@@ -1,0 +1,27 @@
+id: 2308
+first_name: Sunny Demo
+last_name: Example-1308
+title: Power Electronics Engineer
+email: sample-1308@example.invalid
+company: Example Studio 16
+skills:
+- Thermal analysis
+- Magnetics
+- PCB
+- SPICE
+- PWM
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 3
+synced_at: '2026-02-19T05:06:53+00:00'
+applications:
+- id: 3308
+  job_id: 103
+  created_at: '2026-02-14T04:21:53+00:00'
+  updated_at: '2026-02-19T05:06:53+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

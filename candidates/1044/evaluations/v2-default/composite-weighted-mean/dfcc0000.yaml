@@ -1,0 +1,18 @@
+candidate_id: 1044
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-01-04T08:05:33+00:00'
+justifications:
+  mean: Generated example. Designed a loopback fixture for a sensor board. I captured
+    traces on a logic analyzer and documented 12 test cases.
+input_hash: dfcc0000
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/dfcc0000.yaml
+at: '2025-01-04T08:05:33+00:00'
+model: simulated
+scores:
+  mean: 7.08
+overall_score: 7.08
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I captured traces on a logic analyzer and documented 12 test cases.

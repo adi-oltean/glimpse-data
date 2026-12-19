@@ -1,0 +1,25 @@
+id: 3641
+first_name: Quinn Demo
+last_name: Example-2641
+title: Software Engineer
+email: sample-2641@example.invalid
+company: Example Studio 17
+skills:
+- Go
+- Rust
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 22
+synced_at: '2026-11-23T13:04:02+00:00'
+applications:
+- id: 4641
+  job_id: 101
+  created_at: '2026-11-18T05:36:02+00:00'
+  updated_at: '2026-11-23T13:04:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

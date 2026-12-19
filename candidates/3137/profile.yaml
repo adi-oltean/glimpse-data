@@ -1,0 +1,26 @@
+id: 3137
+first_name: Sam Demo
+last_name: Example-2137
+title: Software Engineer
+email: sample-2137@example.invalid
+company: Example Lab 22
+skills:
+- Python
+- Kubernetes
+- SQL
+- TypeScript
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 22
+schools:
+- Example Technical College 21
+synced_at: '2026-10-09T23:28:40+00:00'
+applications:
+- id: 4137
+  job_id: 101
+  created_at: '2026-10-06T15:14:40+00:00'
+  updated_at: '2026-10-09T23:28:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

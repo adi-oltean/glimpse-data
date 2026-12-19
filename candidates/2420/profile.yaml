@@ -1,0 +1,26 @@
+id: 2420
+first_name: Riley Demo
+last_name: Example-1420
+title: Software Engineer Intern
+email: sample-1420@example.invalid
+company: Example Workshop 15
+skills:
+- Rust
+- Redis
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 9
+synced_at: '2026-03-25T06:50:10+00:00'
+applications:
+- id: 3420
+  job_id: 101
+  created_at: '2026-03-24T10:17:10+00:00'
+  updated_at: '2026-03-25T06:50:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,19 @@
+candidate_id: 2326
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-02-21T22:20:13+00:00'
+justifications:
+  role_fit: Generated example. Measured efficiency across the input range of a buck
+    converter. I checked startup under load and documented 28 test cases.
+input_hash: 93056c97
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/93056c97.yaml
+at: '2026-02-21T22:20:13+00:00'
+model: simulated
+scores:
+  role_fit: 7.2
+overall_score: 7.2
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I checked startup under load and documented
+  28 test cases.

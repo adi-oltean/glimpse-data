@@ -1,0 +1,25 @@
+id: 1606
+first_name: Jamie Demo
+last_name: Example-0606
+title: Power Electronics Engineer
+email: sample-0606@example.invalid
+company: Example Workshop 28
+skills:
+- EMI
+- PWM
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 15
+synced_at: '2025-06-29T04:53:07+00:00'
+applications:
+- id: 2606
+  job_id: 103
+  created_at: '2025-06-24T14:31:07+00:00'
+  updated_at: '2025-06-29T04:53:07+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-01T19:44:05+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-01T19:44:05+00:00'
+  hash: b7363320
+md:
+  ok: true
+  at: '2026-12-01T19:44:05+00:00'
+  hash: 580e3a0e
+enrich:
+  ok: true
+  at: '2026-12-01T19:44:05+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-01T19:44:05+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: d37af683
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d37af683.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.8
+        overall_score: 4.8
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      screener-quality:
+        input_hash: 5cb06b55
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/5cb06b55.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          specificity: 5.9
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      advocate-work-history:
+        input_hash: 310bb4ec
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/310bb4ec.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          delivery: 7.6
+        overall_score: 7.6
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      advocate-education:
+        input_hash: 7d6633ec
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/7d6633ec.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          learning: 5.1
+        overall_score: 5.1
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      advocate-projects:
+        input_hash: 1120f0ab
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/1120f0ab.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          ownership: 7.5
+        overall_score: 7.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      composite-weighted-mean:
+        input_hash: 6a643e70
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/6a643e70.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          mean: 6.18
+        overall_score: 6.18
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+      composite-llm-judge:
+        input_hash: 24c29cbe
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/24c29cbe.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores:
+          fit: 4.5
+          smart: 4.5
+          hardworking: 6.5
+          trust: 7.0
+        overall_score: 4.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+        confidences:
+          fit: 0.52
+          smart: 0.91
+          hardworking: 0.56
+          trust: 0.88
+    score: 4.5
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-01T19:44:05+00:00'
+    score: 4.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: d37af683
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d37af683.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.8
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-01T19:44:05+00:00'
+    score: 4.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: d37af683
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d37af683.yaml
+        at: '2026-12-01T19:44:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.8
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I replayed traffic from a test harness and documented
+          51 test cases.
+index_hash: 78e784cd199d

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-12-10T15:21:30+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-12-10T15:21:30+00:00'
+  hash: cd8f744c
+md:
+  ok: true
+  at: '2025-12-10T15:21:30+00:00'
+  hash: 12a1718d
+enrich:
+  ok: true
+  at: '2025-12-10T15:21:30+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-12-10T15:21:30+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: aa7f2eca
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/aa7f2eca.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.4
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      screener-quality:
+        input_hash: 4a6ef0d3
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/4a6ef0d3.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          specificity: 5.0
+        overall_score: 5.0
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      advocate-work-history:
+        input_hash: 9c0ee1d3
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/9c0ee1d3.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          delivery: 5.4
+        overall_score: 5.4
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      advocate-education:
+        input_hash: 4ba17f0b
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/4ba17f0b.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          learning: 3.8
+        overall_score: 3.8
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      advocate-projects:
+        input_hash: 8d23b31c
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/8d23b31c.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          ownership: 2.0
+        overall_score: 2.0
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      composite-weighted-mean:
+        input_hash: b63e7ac9
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/b63e7ac9.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          mean: 4.72
+        overall_score: 4.72
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+      composite-llm-judge:
+        input_hash: caabf330
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/caabf330.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores:
+          fit: 6.4
+          smart: 4.3
+          hardworking: 3.4
+          trust: 3.5
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+        confidences:
+          fit: 0.71
+          smart: 0.62
+          hardworking: 0.67
+          trust: 0.92
+    score: 6.4
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-12-10T15:21:30+00:00'
+    score: 7.4
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: aa7f2eca
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/aa7f2eca.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-12-10T15:21:30+00:00'
+    score: 7.4
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: aa7f2eca
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/aa7f2eca.yaml
+        at: '2025-12-10T15:21:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I checked recovery after a restart and documented
+          8 test cases.
+index_hash: 7d1a5364dbcc

@@ -1,0 +1,27 @@
+id: 3628
+first_name: Sam Demo
+last_name: Example-2628
+title: Power Electronics Engineer
+email: sample-2628@example.invalid
+company: Example Lab 27
+skills:
+- PWM
+- GaN
+- DC-DC
+- EMI
+- Magnetics
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 27
+schools:
+- Example Technical College 1
+synced_at: '2026-11-18T18:55:37+00:00'
+applications:
+- id: 4628
+  job_id: 103
+  created_at: '2026-11-17T01:38:37+00:00'
+  updated_at: '2026-11-18T18:55:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

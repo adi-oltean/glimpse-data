@@ -1,0 +1,18 @@
+candidate_id: 1614
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-07-01T03:48:06+00:00'
+justifications:
+  learning: Generated example. Debugged a bus lockup on a temperature logger. I tested
+    the interface at multiple clock rates and documented 33 test cases.
+input_hash: 6e9ee862
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/6e9ee862.yaml
+at: '2025-07-01T03:48:06+00:00'
+model: simulated
+scores:
+  learning: 5.3
+overall_score: 5.3
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I tested the interface at multiple clock rates and documented 33 test cases.

@@ -1,0 +1,27 @@
+id: 3583
+first_name: Robin Demo
+last_name: Example-2583
+title: Power Electronics Engineer
+email: sample-2583@example.invalid
+company: Example Works 8
+skills:
+- SPICE
+- PWM
+- Magnetics
+- EMI
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 8
+schools:
+- Example Technical College 16
+synced_at: '2026-11-14T00:53:23+00:00'
+applications:
+- id: 4583
+  job_id: 103
+  created_at: '2026-11-12T14:49:23+00:00'
+  updated_at: '2026-11-14T00:53:23+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

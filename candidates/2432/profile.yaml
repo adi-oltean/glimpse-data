@@ -1,0 +1,27 @@
+id: 2432
+first_name: Reese Demo
+last_name: Example-1432
+title: Software Engineer
+email: sample-1432@example.invalid
+company: Example Workshop 1
+skills:
+- Go
+- SQL
+- PostgreSQL
+- Kubernetes
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 22
+synced_at: '2026-03-31T17:41:23+00:00'
+applications:
+- id: 3432
+  job_id: 101
+  created_at: '2026-03-28T13:43:23+00:00'
+  updated_at: '2026-03-31T17:41:23+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 1054
+first_name: Ash Demo
+last_name: Example-0054
+title: Power Electronics Engineer
+email: sample-0054@example.invalid
+company: Example Works 14
+skills:
+- GaN
+- Thermal analysis
+- EMI
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 14
+schools:
+- Example Technical College 24
+synced_at: '2025-01-08T08:15:42+00:00'
+applications:
+- id: 2054
+  job_id: 103
+  created_at: '2025-01-03T14:57:42+00:00'
+  updated_at: '2025-01-08T08:15:42+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

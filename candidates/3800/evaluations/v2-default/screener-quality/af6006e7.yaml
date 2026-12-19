@@ -1,0 +1,18 @@
+candidate_id: 3800
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-07T02:42:57+00:00'
+justifications:
+  specificity: Generated example. Created a streaming parser for compressed trace
+    files. I replayed traffic from a test harness and documented 53 test cases.
+input_hash: af6006e7
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/af6006e7.yaml
+at: '2026-12-07T02:42:57+00:00'
+model: simulated
+scores:
+  specificity: 6.9
+overall_score: 6.9
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I replayed traffic from a test harness and documented 53 test cases.

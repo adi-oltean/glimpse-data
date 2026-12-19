@@ -1,0 +1,25 @@
+id: 3766
+first_name: Brooke Demo
+last_name: Example-2766
+title: Power Electronics Engineer
+email: sample-2766@example.invalid
+company: Example Works 7
+skills:
+- SPICE
+- EMI
+- PCB
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 7
+schools:
+- Example Technical College 1
+synced_at: '2026-12-03T09:48:59+00:00'
+applications:
+- id: 4766
+  job_id: 103
+  created_at: '2026-11-29T06:11:59+00:00'
+  updated_at: '2026-12-03T09:48:59+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

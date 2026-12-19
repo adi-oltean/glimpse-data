@@ -1,0 +1,26 @@
+id: 2966
+first_name: Indigo Demo
+last_name: Example-1966
+title: Software Engineer
+email: sample-1966@example.invalid
+company: Example Workshop 10
+skills:
+- Python
+- Kubernetes
+- Redis
+- Rust
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 17
+synced_at: '2026-09-25T02:18:58+00:00'
+applications:
+- id: 3966
+  job_id: 101
+  created_at: '2026-09-22T06:05:58+00:00'
+  updated_at: '2026-09-25T02:18:58+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

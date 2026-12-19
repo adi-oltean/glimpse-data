@@ -1,0 +1,27 @@
+id: 1867
+first_name: Sky Demo
+last_name: Example-0867
+title: Power Electronics Engineer
+email: sample-0867@example.invalid
+company: Example Studio 5
+skills:
+- SPICE
+- EMI
+- GaN
+- Magnetics
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 19
+synced_at: '2025-09-19T19:33:28+00:00'
+applications:
+- id: 2867
+  job_id: 103
+  created_at: '2025-09-13T20:47:28+00:00'
+  updated_at: '2025-09-19T19:33:28+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

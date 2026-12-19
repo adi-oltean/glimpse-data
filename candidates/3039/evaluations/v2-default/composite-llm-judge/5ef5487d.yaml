@@ -1,0 +1,32 @@
+candidate_id: 3039
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-01T00:17:21+00:00'
+justifications:
+  fit: Generated example. Routed a low-noise microphone preamplifier. I captured traces
+    on a logic analyzer and documented 30 test cases.
+  smart: Generated example. Routed a low-noise microphone preamplifier. I captured
+    traces on a logic analyzer and documented 30 test cases.
+  hardworking: Generated example. Routed a low-noise microphone preamplifier. I captured
+    traces on a logic analyzer and documented 30 test cases.
+  trust: Generated example. Routed a low-noise microphone preamplifier. I captured
+    traces on a logic analyzer and documented 30 test cases.
+input_hash: 5ef5487d
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/5ef5487d.yaml
+at: '2026-10-01T00:17:21+00:00'
+model: simulated
+scores:
+  fit: 4.8
+  smart: 2.9
+  hardworking: 3.2
+  trust: 3.1
+overall_score: 4.8
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I captured traces on a logic analyzer and documented 30 test cases.
+confidences:
+  fit: 0.63
+  smart: 0.86
+  hardworking: 0.94
+  trust: 0.71

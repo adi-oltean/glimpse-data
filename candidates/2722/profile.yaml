@@ -1,0 +1,28 @@
+id: 2722
+first_name: Avery Demo
+last_name: Example-1722
+title: Power Electronics Engineer
+email: sample-1722@example.invalid
+company: Example Lab 9
+skills:
+- EMI
+- Magnetics
+- DC-DC
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 13
+synced_at: '2026-07-13T19:21:04+00:00'
+applications:
+- id: 3722
+  job_id: 103
+  created_at: '2026-07-09T04:20:04+00:00'
+  updated_at: '2026-07-13T19:21:04+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-07-13T19:21:04+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

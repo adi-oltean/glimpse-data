@@ -1,0 +1,26 @@
+id: 3405
+first_name: Quinn Demo
+last_name: Example-2405
+title: Electrical Engineer
+email: sample-2405@example.invalid
+company: Example Works 29
+skills:
+- SystemVerilog
+- Verilog
+- FPGA
+- KiCad
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Works 29
+schools:
+- Example Technical College 12
+synced_at: '2026-10-30T05:00:02+00:00'
+applications:
+- id: 4405
+  job_id: 102
+  created_at: '2026-10-28T16:09:02+00:00'
+  updated_at: '2026-10-30T05:00:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

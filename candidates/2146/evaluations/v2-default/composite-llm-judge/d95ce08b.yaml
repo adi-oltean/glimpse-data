@@ -1,0 +1,33 @@
+candidate_id: 2146
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-12-17T04:03:15+00:00'
+justifications:
+  fit: Generated example. Rerouted the high-current loop of a battery charger. I compared
+    measurements with the circuit model and documented 53 test cases.
+  smart: Generated example. Rerouted the high-current loop of a battery charger. I
+    compared measurements with the circuit model and documented 53 test cases.
+  hardworking: Generated example. Rerouted the high-current loop of a battery charger.
+    I compared measurements with the circuit model and documented 53 test cases.
+  trust: Generated example. Rerouted the high-current loop of a battery charger. I
+    compared measurements with the circuit model and documented 53 test cases.
+input_hash: d95ce08b
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/d95ce08b.yaml
+at: '2025-12-17T04:03:15+00:00'
+model: simulated
+scores:
+  fit: 4.9
+  smart: 9.0
+  hardworking: 4.4
+  trust: 4.4
+overall_score: 4.9
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I compared measurements with the circuit model and documented
+  53 test cases.
+confidences:
+  fit: 0.64
+  smart: 0.8
+  hardworking: 0.68
+  trust: 0.61

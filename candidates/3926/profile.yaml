@@ -1,0 +1,25 @@
+id: 3926
+first_name: Fern Demo
+last_name: Example-2926
+title: Software Engineer
+email: sample-2926@example.invalid
+company: Example Works 29
+skills:
+- Python
+- Rust
+- SQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 29
+schools:
+- Example Technical College 21
+synced_at: '2026-12-14T14:43:20+00:00'
+applications:
+- id: 4926
+  job_id: 101
+  created_at: '2026-12-11T03:56:20+00:00'
+  updated_at: '2026-12-14T14:43:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

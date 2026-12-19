@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-06-30T00:07:10+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-06-30T00:07:10+00:00'
+  hash: a6e3e73f
+md:
+  ok: true
+  at: '2025-06-30T00:07:10+00:00'
+  hash: 2948fc2b
+enrich:
+  ok: true
+  at: '2025-06-30T00:07:10+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-06-30T00:07:10+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: f9d4e59b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f9d4e59b.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 9.5
+        overall_score: 9.5
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      screener-quality:
+        input_hash: 5fa90c70
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/5fa90c70.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          specificity: 7.8
+        overall_score: 7.8
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      advocate-work-history:
+        input_hash: 86205fb0
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/86205fb0.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          delivery: 8.1
+        overall_score: 8.1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      advocate-education:
+        input_hash: ea64d9d4
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/ea64d9d4.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          learning: 7.6
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      advocate-projects:
+        input_hash: 88d25f3c
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/88d25f3c.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          ownership: 6.1
+        overall_score: 6.1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      composite-weighted-mean:
+        input_hash: fa8ff7b9
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/fa8ff7b9.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          mean: 7.82
+        overall_score: 7.82
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+      composite-llm-judge:
+        input_hash: e8799c52
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/e8799c52.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores:
+          fit: 9.1
+          smart: 7.0
+          hardworking: 6.2
+          trust: 9.3
+        overall_score: 9.1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+        confidences:
+          fit: 0.9
+          smart: 0.66
+          hardworking: 0.64
+          trust: 0.9
+    score: 9.1
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-06-30T00:07:10+00:00'
+    score: 9.5
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: f9d4e59b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f9d4e59b.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 9.5
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-06-30T00:07:10+00:00'
+    score: 9.5
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: f9d4e59b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f9d4e59b.yaml
+        at: '2025-06-30T00:07:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 9.5
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I swept the input voltage and documented 60 test
+          cases.
+index_hash: a15f6d28d5ce

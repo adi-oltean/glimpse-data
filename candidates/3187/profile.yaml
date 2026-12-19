@@ -1,0 +1,30 @@
+id: 3187
+first_name: Max Demo
+last_name: Example-2187
+title: Power Electronics Engineer
+email: sample-2187@example.invalid
+company: Example Lab 13
+skills:
+- SPICE
+- EMI
+- Magnetics
+- PCB
+- DC-DC
+- PWM
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 13
+schools:
+- Example Technical College 17
+synced_at: '2026-10-12T06:29:55+00:00'
+applications:
+- id: 4187
+  job_id: 103
+  created_at: '2026-10-10T10:55:55+00:00'
+  updated_at: '2026-10-12T06:29:55+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-12T06:29:55+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 3475
+first_name: Casey Demo
+last_name: Example-2475
+title: Power Electronics Engineer
+email: sample-2475@example.invalid
+company: Example Works 3
+skills:
+- EMI
+- Magnetics
+- GaN
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 3
+schools:
+- Example Technical College 23
+synced_at: '2026-11-07T21:22:24+00:00'
+applications:
+- id: 4475
+  job_id: 103
+  created_at: '2026-11-03T21:32:24+00:00'
+  updated_at: '2026-11-07T21:22:24+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

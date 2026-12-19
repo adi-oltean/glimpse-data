@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-08-06T16:32:03+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-08-06T16:32:03+00:00'
+  hash: 2ac06378
+md:
+  ok: true
+  at: '2026-08-06T16:32:03+00:00'
+  hash: 30ee7610
+enrich:
+  ok: true
+  at: '2026-08-06T16:32:03+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-08-06T16:32:03+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 4631b657
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4631b657.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.4
+        overall_score: 7.4
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      screener-quality:
+        input_hash: 23d6f37c
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/23d6f37c.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          specificity: 5.4
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      advocate-work-history:
+        input_hash: 154c2418
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/154c2418.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          delivery: 7.9
+        overall_score: 7.9
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      advocate-education:
+        input_hash: 1a752087
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/1a752087.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          learning: 6.1
+        overall_score: 6.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      advocate-projects:
+        input_hash: 50ddbb95
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/50ddbb95.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          ownership: 8.6
+        overall_score: 8.6
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      composite-weighted-mean:
+        input_hash: 6205ae04
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/6205ae04.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          mean: 7.08
+        overall_score: 7.08
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+      composite-llm-judge:
+        input_hash: a079502e
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/a079502e.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores:
+          fit: 6.1
+          smart: 4.7
+          hardworking: 6.6
+          trust: 1.8
+        overall_score: 6.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+        confidences:
+          fit: 0.56
+          smart: 0.91
+          hardworking: 0.88
+          trust: 0.69
+    score: 6.1
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-08-06T16:32:03+00:00'
+    score: 7.4
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 4631b657
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4631b657.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.4
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-08-06T16:32:03+00:00'
+    score: 7.4
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 4631b657
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4631b657.yaml
+        at: '2026-08-06T16:32:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.4
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          60 test cases.
+index_hash: 699b74c33260

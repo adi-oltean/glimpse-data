@@ -1,0 +1,18 @@
+candidate_id: 2570
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-05-19T21:31:10+00:00'
+justifications:
+  mean: Generated example. Wrote a collector for out-of-order sensor readings. I checked
+    recovery after a restart and documented 61 test cases.
+input_hash: e7be94cf
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/e7be94cf.yaml
+at: '2026-05-19T21:31:10+00:00'
+model: simulated
+scores:
+  mean: 2.5
+overall_score: 2.5
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 61 test cases.

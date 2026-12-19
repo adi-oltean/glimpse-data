@@ -1,0 +1,18 @@
+candidate_id: 2432
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-03-31T17:41:23+00:00'
+justifications:
+  role_fit: Generated example. Wrote a collector for out-of-order sensor readings.
+    I profiled memory use at peak load and documented 30 test cases.
+input_hash: 64ab0d91
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/64ab0d91.yaml
+at: '2026-03-31T17:41:23+00:00'
+model: simulated
+scores:
+  role_fit: 8.1
+overall_score: 8.1
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I profiled memory use at peak load and documented 30 test cases.

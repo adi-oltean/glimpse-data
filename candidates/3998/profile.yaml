@@ -1,0 +1,26 @@
+id: 3998
+first_name: Riley Demo
+last_name: Example-2998
+title: Software Engineer
+email: sample-2998@example.invalid
+company: Example Works 13
+skills:
+- SQL
+- Go
+- Rust
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 13
+schools:
+- Example Technical College 8
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4998
+  job_id: 101
+  created_at: '2026-12-17T19:51:19+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

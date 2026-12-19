@@ -1,0 +1,25 @@
+id: 1466
+first_name: River Demo
+last_name: Example-0466
+title: Software Engineer
+email: sample-0466@example.invalid
+company: Example Studio 9
+skills:
+- Rust
+- Redis
+- SQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 9
+schools:
+- Example Technical College 6
+synced_at: '2025-05-09T05:42:46+00:00'
+applications:
+- id: 2466
+  job_id: 101
+  created_at: '2025-05-08T14:36:46+00:00'
+  updated_at: '2025-05-09T05:42:46+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

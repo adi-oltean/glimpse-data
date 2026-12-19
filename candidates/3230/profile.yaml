@@ -1,0 +1,30 @@
+id: 3230
+first_name: Kai Demo
+last_name: Example-2230
+title: Software Engineer
+email: sample-2230@example.invalid
+company: Example Studio 5
+skills:
+- Python
+- Rust
+- Kubernetes
+- SQL
+- Go
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 4
+synced_at: '2026-10-17T12:30:47+00:00'
+applications:
+- id: 4230
+  job_id: 101
+  created_at: '2026-10-14T09:18:47+00:00'
+  updated_at: '2026-10-17T12:30:47+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-17T12:30:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

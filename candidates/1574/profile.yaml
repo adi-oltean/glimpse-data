@@ -1,0 +1,27 @@
+id: 1574
+first_name: Kai Demo
+last_name: Example-0574
+title: Software Engineer
+email: sample-0574@example.invalid
+company: Example Studio 22
+skills:
+- Kubernetes
+- PostgreSQL
+- Python
+- Rust
+- SQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 22
+schools:
+- Example Technical College 4
+synced_at: '2025-06-16T10:53:49+00:00'
+applications:
+- id: 2574
+  job_id: 101
+  created_at: '2025-06-14T07:20:49+00:00'
+  updated_at: '2025-06-16T10:53:49+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,19 @@
+candidate_id: 2717
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-07-12T07:56:10+00:00'
+justifications:
+  specificity: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 33 test cases.
+input_hash: 691d005d
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/691d005d.yaml
+at: '2026-07-12T07:56:10+00:00'
+model: simulated
+scores:
+  specificity: 7.2
+overall_score: 7.2
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 33 test
+  cases.

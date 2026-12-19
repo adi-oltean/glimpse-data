@@ -1,0 +1,32 @@
+candidate_id: 2074
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-11-23T14:18:04+00:00'
+justifications:
+  fit: Generated example. Mapped hot spots on an isolated supply. I checked startup
+    under load and documented 62 test cases.
+  smart: Generated example. Mapped hot spots on an isolated supply. I checked startup
+    under load and documented 62 test cases.
+  hardworking: Generated example. Mapped hot spots on an isolated supply. I checked
+    startup under load and documented 62 test cases.
+  trust: Generated example. Mapped hot spots on an isolated supply. I checked startup
+    under load and documented 62 test cases.
+input_hash: f237eb2b
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/f237eb2b.yaml
+at: '2025-11-23T14:18:04+00:00'
+model: simulated
+scores:
+  fit: 3.4
+  smart: 6.9
+  hardworking: 6.4
+  trust: 4.4
+overall_score: 3.4
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I checked startup under load and documented 62 test cases.
+confidences:
+  fit: 0.91
+  smart: 0.73
+  hardworking: 0.82
+  trust: 0.68

@@ -1,0 +1,26 @@
+id: 1304
+first_name: Eden Demo
+last_name: Example-0304
+title: Software Engineer
+email: sample-0304@example.invalid
+company: Example Workshop 4
+skills:
+- TypeScript
+- Go
+- Rust
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 10
+synced_at: '2025-03-25T21:33:20+00:00'
+applications:
+- id: 2304
+  job_id: 101
+  created_at: '2025-03-19T13:17:20+00:00'
+  updated_at: '2025-03-25T21:33:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

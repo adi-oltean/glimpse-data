@@ -1,0 +1,26 @@
+id: 3925
+first_name: Sage Demo
+last_name: Example-2925
+title: Power Electronics Engineer
+email: sample-2925@example.invalid
+company: Example Studio 15
+skills:
+- GaN
+- Magnetics
+- PCB
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 15
+schools:
+- Example Technical College 9
+synced_at: '2026-12-14T18:14:10+00:00'
+applications:
+- id: 4925
+  job_id: 103
+  created_at: '2026-12-11T03:51:10+00:00'
+  updated_at: '2026-12-14T18:14:10+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

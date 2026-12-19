@@ -1,0 +1,19 @@
+candidate_id: 2740
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-07-14T08:34:10+00:00'
+justifications:
+  specificity: Generated example. Compared switching losses in two gate driver designs.
+    I recorded thermal images at full load and documented 51 test cases.
+input_hash: 7a1324f2
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/7a1324f2.yaml
+at: '2026-07-14T08:34:10+00:00'
+model: simulated
+scores:
+  specificity: 1
+overall_score: 1
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I recorded thermal images at full load and documented 51
+  test cases.

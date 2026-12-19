@@ -1,0 +1,29 @@
+id: 1759
+first_name: Rowan Demo
+last_name: Example-0759
+title: Power Electronics Engineer Intern
+email: sample-0759@example.invalid
+company: Example Studio 20
+skills:
+- PWM
+- SPICE
+- DC-DC
+- PCB
+- GaN
+- EMI
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Studio 20
+schools:
+- Example Technical College 20
+synced_at: '2025-08-13T02:28:02+00:00'
+applications:
+- id: 2759
+  job_id: 103
+  created_at: '2025-08-10T11:26:02+00:00'
+  updated_at: '2025-08-13T02:28:02+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

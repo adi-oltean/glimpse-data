@@ -1,0 +1,25 @@
+id: 1401
+first_name: Kai Demo
+last_name: Example-0401
+title: Electrical Engineer
+email: sample-0401@example.invalid
+company: Example Works 13
+skills:
+- I2C
+- UART
+- FPGA
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Works 13
+schools:
+- Example Technical College 21
+synced_at: '2025-04-18T22:10:30+00:00'
+applications:
+- id: 2401
+  job_id: 102
+  created_at: '2025-04-17T05:26:30+00:00'
+  updated_at: '2025-04-18T22:10:30+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

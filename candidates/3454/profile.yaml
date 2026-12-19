@@ -1,0 +1,27 @@
+id: 3454
+first_name: Sam Demo
+last_name: Example-2454
+title: Power Electronics Engineer
+email: sample-2454@example.invalid
+company: Example Studio 19
+skills:
+- Thermal analysis
+- EMI
+- DC-DC
+- GaN
+- PCB
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 19
+schools:
+- Example Technical College 9
+synced_at: '2026-11-07T04:30:06+00:00'
+applications:
+- id: 4454
+  job_id: 103
+  created_at: '2026-11-01T15:21:06+00:00'
+  updated_at: '2026-11-07T04:30:06+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

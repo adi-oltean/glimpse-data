@@ -1,0 +1,26 @@
+id: 3960
+first_name: Mika Demo
+last_name: Example-2960
+title: Electrical Engineer
+email: sample-2960@example.invalid
+company: Example Lab 28
+skills:
+- Verilog
+- UART
+- FPGA
+- SystemVerilog
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 28
+schools:
+- Example Technical College 19
+synced_at: '2026-12-16T00:12:54+00:00'
+applications:
+- id: 4960
+  job_id: 102
+  created_at: '2026-12-14T01:26:54+00:00'
+  updated_at: '2026-12-16T00:12:54+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

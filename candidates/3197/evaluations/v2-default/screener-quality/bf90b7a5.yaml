@@ -1,0 +1,18 @@
+candidate_id: 3197
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-17T03:01:01+00:00'
+justifications:
+  specificity: Generated example. Partitioned an event store by ingestion date. I
+    checked recovery after a restart and documented 33 test cases.
+input_hash: bf90b7a5
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/bf90b7a5.yaml
+at: '2026-10-17T03:01:01+00:00'
+model: simulated
+scores:
+  specificity: 5.0
+overall_score: 5.0
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 33 test cases.

@@ -1,0 +1,27 @@
+id: 1145
+first_name: Reese Demo
+last_name: Example-0145
+title: Software Engineer
+email: sample-0145@example.invalid
+company: Example Works 22
+skills:
+- Rust
+- Python
+- TypeScript
+- SQL
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 22
+schools:
+- Example Technical College 17
+synced_at: '2025-02-09T06:38:09+00:00'
+applications:
+- id: 2145
+  job_id: 101
+  created_at: '2025-02-03T10:53:09+00:00'
+  updated_at: '2025-02-09T06:38:09+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

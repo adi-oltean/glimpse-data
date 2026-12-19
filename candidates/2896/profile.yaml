@@ -1,0 +1,27 @@
+id: 2896
+first_name: Indigo Demo
+last_name: Example-1896
+title: Power Electronics Engineer
+email: sample-1896@example.invalid
+company: Example Works 24
+skills:
+- EMI
+- GaN
+- SPICE
+- Magnetics
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 24
+schools:
+- Example Technical College 5
+synced_at: '2026-09-19T02:48:13+00:00'
+applications:
+- id: 3896
+  job_id: 103
+  created_at: '2026-09-12T18:11:13+00:00'
+  updated_at: '2026-09-19T02:48:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

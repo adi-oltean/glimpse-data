@@ -1,0 +1,27 @@
+id: 3247
+first_name: Quinn Demo
+last_name: Example-2247
+title: Power Electronics Engineer Intern
+email: sample-2247@example.invalid
+company: Example Workshop 26
+skills:
+- GaN
+- Thermal analysis
+- PCB
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 15
+synced_at: '2026-10-17T09:00:26+00:00'
+applications:
+- id: 4247
+  job_id: 103
+  created_at: '2026-10-16T20:25:26+00:00'
+  updated_at: '2026-10-17T09:00:26+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,25 @@
+id: 3442
+first_name: River Demo
+last_name: Example-2442
+title: Power Electronics Engineer
+email: sample-2442@example.invalid
+company: Example Lab 3
+skills:
+- GaN
+- SPICE
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 16
+synced_at: '2026-11-03T13:27:20+00:00'
+applications:
+- id: 4442
+  job_id: 103
+  created_at: '2026-10-31T23:42:20+00:00'
+  updated_at: '2026-11-03T13:27:20+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

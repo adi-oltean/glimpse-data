@@ -1,0 +1,18 @@
+candidate_id: 1477
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-05-15T03:26:00+00:00'
+justifications:
+  ownership: Generated example. Mapped hot spots on an isolated supply. I compared
+    measurements with the circuit model and documented 31 test cases.
+input_hash: f04d95a6
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/f04d95a6.yaml
+at: '2025-05-15T03:26:00+00:00'
+model: simulated
+scores:
+  ownership: 3.8
+overall_score: 3.8
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I compared measurements with the circuit model and documented 31 test cases.

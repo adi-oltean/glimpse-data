@@ -1,0 +1,25 @@
+id: 3420
+first_name: Remy Demo
+last_name: Example-2420
+title: Electrical Engineer
+email: sample-2420@example.invalid
+company: Example Lab 8
+skills:
+- Verilog
+- FPGA
+- KiCad
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 20
+synced_at: '2026-11-04T02:58:58+00:00'
+applications:
+- id: 4420
+  job_id: 102
+  created_at: '2026-10-29T20:54:58+00:00'
+  updated_at: '2026-11-04T02:58:58+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

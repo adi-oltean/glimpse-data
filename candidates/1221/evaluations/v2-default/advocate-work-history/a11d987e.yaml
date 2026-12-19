@@ -1,0 +1,18 @@
+candidate_id: 1221
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-02-23T14:40:22+00:00'
+justifications:
+  delivery: Generated example. Traced intermittent reads to a chip-select timing error.
+    I captured traces on a logic analyzer and documented 53 test cases.
+input_hash: a11d987e
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/a11d987e.yaml
+at: '2025-02-23T14:40:22+00:00'
+model: simulated
+scores:
+  delivery: 6.8
+overall_score: 6.8
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I captured traces on a logic analyzer and documented 53 test cases.

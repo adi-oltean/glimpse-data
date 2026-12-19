@@ -1,0 +1,32 @@
+candidate_id: 1674
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-17T09:22:58+00:00'
+justifications:
+  fit: Generated example. Traced intermittent reads to a chip-select timing error.
+    I documented the bench setup and documented 49 test cases.
+  smart: Generated example. Traced intermittent reads to a chip-select timing error.
+    I documented the bench setup and documented 49 test cases.
+  hardworking: Generated example. Traced intermittent reads to a chip-select timing
+    error. I documented the bench setup and documented 49 test cases.
+  trust: Generated example. Traced intermittent reads to a chip-select timing error.
+    I documented the bench setup and documented 49 test cases.
+input_hash: 90275e42
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/90275e42.yaml
+at: '2025-07-17T09:22:58+00:00'
+model: simulated
+scores:
+  fit: 5.0
+  smart: 7.3
+  hardworking: 5.6
+  trust: 5.5
+overall_score: 5.0
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I documented the bench setup and documented 49 test cases.
+confidences:
+  fit: 0.73
+  smart: 0.59
+  hardworking: 0.58
+  trust: 0.7

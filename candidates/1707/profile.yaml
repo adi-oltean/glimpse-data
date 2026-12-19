@@ -1,0 +1,29 @@
+id: 1707
+first_name: Fern Demo
+last_name: Example-0707
+title: Electrical Engineer
+email: sample-0707@example.invalid
+company: Example Lab 4
+skills:
+- UART
+- FPGA
+- SystemVerilog
+- VHDL
+- KiCad
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 13
+synced_at: '2025-07-27T17:24:06+00:00'
+applications:
+- id: 2707
+  job_id: 102
+  created_at: '2025-07-26T03:04:06+00:00'
+  updated_at: '2025-07-27T17:24:06+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-07-27T17:24:06+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

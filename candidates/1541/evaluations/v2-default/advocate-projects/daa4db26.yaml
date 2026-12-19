@@ -1,0 +1,18 @@
+candidate_id: 1541
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-10T21:03:32+00:00'
+justifications:
+  ownership: Generated example. Built a replay tool for delayed queue messages. I
+    checked recovery after a restart and documented 20 test cases.
+input_hash: daa4db26
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/daa4db26.yaml
+at: '2025-06-10T21:03:32+00:00'
+model: simulated
+scores:
+  ownership: 5.2
+overall_score: 5.2
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I checked recovery after a restart and documented 20 test cases.

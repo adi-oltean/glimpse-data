@@ -1,0 +1,26 @@
+id: 3659
+first_name: Sam Demo
+last_name: Example-2659
+title: Software Engineer
+email: sample-2659@example.invalid
+company: Example Studio 22
+skills:
+- TypeScript
+- Rust
+- PostgreSQL
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 22
+schools:
+- Example Technical College 21
+synced_at: '2026-11-23T07:26:53+00:00'
+applications:
+- id: 4659
+  job_id: 101
+  created_at: '2026-11-19T10:29:53+00:00'
+  updated_at: '2026-11-23T07:26:53+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

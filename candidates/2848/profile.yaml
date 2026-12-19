@@ -1,0 +1,28 @@
+id: 2848
+first_name: Robin Demo
+last_name: Example-1848
+title: Power Electronics Engineer Intern
+email: sample-1848@example.invalid
+company: Example Workshop 11
+skills:
+- Thermal analysis
+- EMI
+- GaN
+- Magnetics
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 11
+schools:
+- Example Technical College 16
+synced_at: '2026-08-29T12:10:35+00:00'
+applications:
+- id: 3848
+  job_id: 103
+  created_at: '2026-08-25T02:25:35+00:00'
+  updated_at: '2026-08-29T12:10:35+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,28 @@
+id: 3685
+first_name: Blair Demo
+last_name: Example-2685
+title: Power Electronics Engineer
+email: sample-2685@example.invalid
+company: Example Studio 8
+skills:
+- DC-DC
+- GaN
+- Thermal analysis
+- PCB
+- SPICE
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 15
+synced_at: '2026-11-22T06:20:37+00:00'
+applications:
+- id: 4685
+  job_id: 103
+  created_at: '2026-11-21T11:52:37+00:00'
+  updated_at: '2026-11-22T06:20:37+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

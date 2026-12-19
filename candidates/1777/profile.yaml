@@ -1,0 +1,27 @@
+id: 1777
+first_name: Blair Demo
+last_name: Example-0777
+title: Power Electronics Engineer
+email: sample-0777@example.invalid
+company: Example Works 25
+skills:
+- DC-DC
+- PWM
+- SPICE
+- GaN
+- Thermal analysis
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 25
+schools:
+- Example Technical College 7
+synced_at: '2025-08-19T22:04:27+00:00'
+applications:
+- id: 2777
+  job_id: 103
+  created_at: '2025-08-15T10:13:27+00:00'
+  updated_at: '2025-08-19T22:04:27+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

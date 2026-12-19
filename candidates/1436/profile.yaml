@@ -1,0 +1,28 @@
+id: 1436
+first_name: Casey Demo
+last_name: Example-0436
+title: Software Engineer
+email: sample-0436@example.invalid
+company: Example Works 29
+skills:
+- SQL
+- PostgreSQL
+- TypeScript
+- Kubernetes
+- Redis
+- Python
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 29
+schools:
+- Example Technical College 1
+synced_at: '2025-05-08T23:40:49+00:00'
+applications:
+- id: 2436
+  job_id: 101
+  created_at: '2025-05-03T06:37:49+00:00'
+  updated_at: '2025-05-08T23:40:49+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 1205
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-02-19T23:11:20+00:00'
+justifications:
+  learning: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I checked recovery after a restart and documented 39 test cases.
+input_hash: '51423250'
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/51423250.yaml
+at: '2025-02-19T23:11:20+00:00'
+model: simulated
+scores:
+  learning: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I checked recovery after a restart and documented 39 test cases.

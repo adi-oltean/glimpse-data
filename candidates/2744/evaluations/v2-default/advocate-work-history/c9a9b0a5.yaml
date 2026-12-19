@@ -1,0 +1,18 @@
+candidate_id: 2744
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-07-18T18:01:08+00:00'
+justifications:
+  delivery: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I replayed traffic from a test harness and documented 46 test cases.
+input_hash: c9a9b0a5
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/c9a9b0a5.yaml
+at: '2026-07-18T18:01:08+00:00'
+model: simulated
+scores:
+  delivery: 8.8
+overall_score: 8.8
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I replayed traffic from a test harness and documented 46 test cases.

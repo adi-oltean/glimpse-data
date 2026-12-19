@@ -1,0 +1,18 @@
+candidate_id: 3405
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-30T05:00:02+00:00'
+justifications:
+  role_fit: Generated example. Verified a packet arbiter under burst traffic. I compared
+    timing against a reference board and documented 38 test cases.
+input_hash: 3c7ceb67
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/3c7ceb67.yaml
+at: '2026-10-30T05:00:02+00:00'
+model: simulated
+scores:
+  role_fit: 6.0
+overall_score: 6.0
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I compared timing against a reference board and documented 38 test cases.

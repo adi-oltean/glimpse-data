@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-02T00:18:52+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-02T00:18:52+00:00'
+  hash: 132f4447
+md:
+  ok: true
+  at: '2026-12-02T00:18:52+00:00'
+  hash: 3e3ba89d
+enrich:
+  ok: true
+  at: '2026-12-02T00:18:52+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-02T00:18:52+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: f0ac22cb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f0ac22cb.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 8.2
+        overall_score: 8.2
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      screener-quality:
+        input_hash: 882a9bb0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/882a9bb0.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          specificity: 4.9
+        overall_score: 4.9
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      advocate-work-history:
+        input_hash: 93a5b543
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/93a5b543.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          delivery: 7.9
+        overall_score: 7.9
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      advocate-education:
+        input_hash: da4447d2
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/da4447d2.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          learning: 5.9
+        overall_score: 5.9
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      advocate-projects:
+        input_hash: a46e906f
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/a46e906f.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          ownership: 5.8
+        overall_score: 5.8
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      composite-weighted-mean:
+        input_hash: 1bf82096
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/1bf82096.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          mean: 6.54
+        overall_score: 6.54
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+      composite-llm-judge:
+        input_hash: d05ce76a
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/d05ce76a.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores:
+          fit: 8.2
+          smart: 5.2
+          hardworking: 9.0
+          trust: 7.5
+        overall_score: 8.2
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+        confidences:
+          fit: 0.69
+          smart: 0.52
+          hardworking: 0.78
+          trust: 0.86
+    score: 8.2
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-02T00:18:52+00:00'
+    score: 8.2
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: f0ac22cb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f0ac22cb.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.2
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-02T00:18:52+00:00'
+    score: 8.2
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: f0ac22cb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f0ac22cb.yaml
+        at: '2026-12-02T00:18:52+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.2
+        brief: Simulated review for electrical-engineer. Routed a low-noise microphone
+          preamplifier. I captured traces on a logic analyzer and documented 48 test
+          cases.
+index_hash: 611bebcc847a

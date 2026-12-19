@@ -1,0 +1,28 @@
+id: 3790
+first_name: Quinn Demo
+last_name: Example-2790
+title: Power Electronics Engineer
+email: sample-2790@example.invalid
+company: Example Workshop 31
+skills:
+- PCB
+- GaN
+- PWM
+- DC-DC
+- SPICE
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 31
+schools:
+- Example Technical College 2
+synced_at: '2026-12-05T00:10:52+00:00'
+applications:
+- id: 4790
+  job_id: 103
+  created_at: '2026-12-01T00:29:52+00:00'
+  updated_at: '2026-12-05T00:10:52+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

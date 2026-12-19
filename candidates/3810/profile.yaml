@@ -1,0 +1,25 @@
+id: 3810
+first_name: Riley Demo
+last_name: Example-2810
+title: Electrical Engineer
+email: sample-2810@example.invalid
+company: Example Works 8
+skills:
+- KiCad
+- UART
+- VHDL
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 8
+schools:
+- Example Technical College 2
+synced_at: '2026-12-03T05:01:17+00:00'
+applications:
+- id: 4810
+  job_id: 102
+  created_at: '2026-12-02T14:47:17+00:00'
+  updated_at: '2026-12-03T05:01:17+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

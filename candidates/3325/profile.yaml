@@ -1,0 +1,29 @@
+id: 3325
+first_name: Sam Demo
+last_name: Example-2325
+title: Power Electronics Engineer Intern
+email: sample-2325@example.invalid
+company: Example Lab 9
+skills:
+- Magnetics
+- PCB
+- DC-DC
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 5
+synced_at: '2026-10-28T16:02:29+00:00'
+applications:
+- id: 4325
+  job_id: 103
+  created_at: '2026-10-23T07:39:29+00:00'
+  updated_at: '2026-10-28T16:02:29+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-28T16:02:29+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

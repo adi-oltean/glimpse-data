@@ -1,0 +1,28 @@
+id: 1714
+first_name: Brooke Demo
+last_name: Example-0714
+title: Power Electronics Engineer
+email: sample-0714@example.invalid
+company: Example Lab 30
+skills:
+- DC-DC
+- EMI
+- Magnetics
+- PCB
+- Thermal analysis
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 1
+synced_at: '2025-07-31T23:15:01+00:00'
+applications:
+- id: 2714
+  job_id: 103
+  created_at: '2025-07-27T18:34:01+00:00'
+  updated_at: '2025-07-31T23:15:01+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

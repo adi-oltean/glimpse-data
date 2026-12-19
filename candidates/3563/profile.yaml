@@ -1,0 +1,25 @@
+id: 3563
+first_name: Indigo Demo
+last_name: Example-2563
+title: Software Engineer
+email: sample-2563@example.invalid
+company: Example Works 15
+skills:
+- Redis
+- Rust
+- TypeScript
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Works 15
+schools:
+- Example Technical College 3
+synced_at: '2026-11-16T01:18:44+00:00'
+applications:
+- id: 4563
+  job_id: 101
+  created_at: '2026-11-11T15:27:44+00:00'
+  updated_at: '2026-11-16T01:18:44+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

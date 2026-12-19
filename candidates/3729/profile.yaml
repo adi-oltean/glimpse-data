@@ -1,0 +1,29 @@
+id: 3729
+first_name: Drew Demo
+last_name: Example-2729
+title: Electrical Engineer Intern
+email: sample-2729@example.invalid
+company: Example Workshop 21
+skills:
+- KiCad
+- Verilog
+- FPGA
+- VHDL
+- SPI
+- I2C
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 5
+synced_at: '2026-11-27T00:34:17+00:00'
+applications:
+- id: 4729
+  job_id: 102
+  created_at: '2026-11-25T14:20:17+00:00'
+  updated_at: '2026-11-27T00:34:17+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

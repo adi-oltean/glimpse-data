@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-03T04:47:39+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-03T04:47:39+00:00'
+  hash: 0c3f359d
+md:
+  ok: true
+  at: '2026-10-03T04:47:39+00:00'
+  hash: e2a76836
+enrich:
+  ok: true
+  at: '2026-10-03T04:47:39+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-03T04:47:39+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 0fdd1aaf
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0fdd1aaf.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      screener-quality:
+        input_hash: e47b5f20
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/e47b5f20.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          specificity: 7.5
+        overall_score: 7.5
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      advocate-work-history:
+        input_hash: e1d3be43
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/e1d3be43.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          delivery: 4.0
+        overall_score: 4.0
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      advocate-education:
+        input_hash: dbeb4d70
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/dbeb4d70.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          learning: 7.9
+        overall_score: 7.9
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      advocate-projects:
+        input_hash: 2291a061
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/2291a061.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          ownership: 7.1
+        overall_score: 7.1
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      composite-weighted-mean:
+        input_hash: dbcaf1d4
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/dbcaf1d4.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          mean: 6.36
+        overall_score: 6.36
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+      composite-llm-judge:
+        input_hash: f66ef6c2
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/f66ef6c2.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores:
+          fit: 5.2
+          smart: 4.5
+          hardworking: 6.0
+          trust: 5.3
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+        confidences:
+          fit: 0.72
+          smart: 0.7
+          hardworking: 0.62
+          trust: 0.71
+    score: 5.2
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-03T04:47:39+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 0fdd1aaf
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0fdd1aaf.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-03T04:47:39+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 0fdd1aaf
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0fdd1aaf.yaml
+        at: '2026-10-03T04:47:39+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I profiled memory use at peak load and documented
+          22 test cases.
+index_hash: 3cd7940fe36d

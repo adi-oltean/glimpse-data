@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-25T18:07:10+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-25T18:07:10+00:00'
+  hash: dee7980c
+md:
+  ok: true
+  at: '2026-10-25T18:07:10+00:00'
+  hash: 16ba598b
+enrich:
+  ok: true
+  at: '2026-10-25T18:07:10+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-25T18:07:10+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 8c339207
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8c339207.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.7
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      screener-quality:
+        input_hash: fefdf2c3
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/fefdf2c3.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          specificity: 6.9
+        overall_score: 6.9
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      advocate-work-history:
+        input_hash: d0865c06
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/d0865c06.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          delivery: 3.1
+        overall_score: 3.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      advocate-education:
+        input_hash: 95747f85
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/95747f85.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          learning: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      advocate-projects:
+        input_hash: 2bb3f078
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/2bb3f078.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          ownership: 3.2
+        overall_score: 3.2
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      composite-weighted-mean:
+        input_hash: efd1dbd7
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/efd1dbd7.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          mean: 4.5
+        overall_score: 4.5
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+      composite-llm-judge:
+        input_hash: 9de8112d
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/9de8112d.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores:
+          fit: 3.0
+          smart: 8.3
+          hardworking: 5.1
+          trust: 2.2
+        overall_score: 3.0
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+        confidences:
+          fit: 0.5
+          smart: 0.62
+          hardworking: 0.51
+          trust: 0.82
+    score: 3.0
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-25T18:07:10+00:00'
+    score: 4.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 8c339207
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8c339207.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-25T18:07:10+00:00'
+    score: 4.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 8c339207
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8c339207.yaml
+        at: '2026-10-25T18:07:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I recorded thermal images at full load and documented
+          14 test cases.
+index_hash: 2044924706e2

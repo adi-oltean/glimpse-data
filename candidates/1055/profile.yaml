@@ -1,0 +1,28 @@
+id: 1055
+first_name: Eden Demo
+last_name: Example-0055
+title: Software Engineer
+email: sample-0055@example.invalid
+company: Example Studio 12
+skills:
+- Redis
+- Rust
+- TypeScript
+- Go
+- Kubernetes
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 12
+schools:
+- Example Technical College 18
+synced_at: '2025-01-05T01:27:47+00:00'
+applications:
+- id: 2055
+  job_id: 101
+  created_at: '2025-01-03T21:59:47+00:00'
+  updated_at: '2025-01-05T01:27:47+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

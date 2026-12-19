@@ -1,0 +1,25 @@
+id: 2665
+first_name: Jamie Demo
+last_name: Example-1665
+title: Power Electronics Engineer
+email: sample-1665@example.invalid
+company: Example Works 4
+skills:
+- Thermal analysis
+- DC-DC
+- EMI
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 4
+schools:
+- Example Technical College 20
+synced_at: '2026-06-18T12:32:04+00:00'
+applications:
+- id: 3665
+  job_id: 103
+  created_at: '2026-06-17T20:32:04+00:00'
+  updated_at: '2026-06-18T12:32:04+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

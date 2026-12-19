@@ -1,0 +1,18 @@
+candidate_id: 1916
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-10-04T07:08:27+00:00'
+justifications:
+  ownership: Generated example. Built a replay tool for delayed queue messages. I
+    replayed traffic from a test harness and documented 39 test cases.
+input_hash: 9508939c
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/9508939c.yaml
+at: '2025-10-04T07:08:27+00:00'
+model: simulated
+scores:
+  ownership: 6.9
+overall_score: 6.9
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I replayed traffic from a test harness and documented 39 test cases.

@@ -1,0 +1,25 @@
+id: 3331
+first_name: Remy Demo
+last_name: Example-2331
+title: Power Electronics Engineer
+email: sample-2331@example.invalid
+company: Example Lab 5
+skills:
+- SPICE
+- PWM
+- Thermal analysis
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 5
+schools:
+- Example Technical College 3
+synced_at: '2026-10-25T06:48:57+00:00'
+applications:
+- id: 4331
+  job_id: 103
+  created_at: '2026-10-23T13:26:57+00:00'
+  updated_at: '2026-10-25T06:48:57+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

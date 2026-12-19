@@ -1,0 +1,18 @@
+candidate_id: 2680
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-06-29T23:52:04+00:00'
+justifications:
+  specificity: Generated example. Characterized core heating in a transformer prototype.
+    I swept the input voltage and documented 31 test cases.
+input_hash: fe6f03b0
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/fe6f03b0.yaml
+at: '2026-06-29T23:52:04+00:00'
+model: simulated
+scores:
+  specificity: 8.8
+overall_score: 8.8
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I swept the input voltage and documented 31 test cases.

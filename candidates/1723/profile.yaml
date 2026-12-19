@@ -1,0 +1,25 @@
+id: 1723
+first_name: Alex Demo
+last_name: Example-0723
+title: Power Electronics Engineer
+email: sample-0723@example.invalid
+company: Example Workshop 11
+skills:
+- Thermal analysis
+- DC-DC
+- EMI
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 11
+schools:
+- Example Technical College 8
+synced_at: '2025-07-31T11:31:00+00:00'
+applications:
+- id: 2723
+  job_id: 103
+  created_at: '2025-07-30T04:03:00+00:00'
+  updated_at: '2025-07-31T11:31:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

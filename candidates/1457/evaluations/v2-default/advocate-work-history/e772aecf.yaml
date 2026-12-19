@@ -1,0 +1,18 @@
+candidate_id: 1457
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-05-09T23:03:56+00:00'
+justifications:
+  delivery: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 52 test cases.
+input_hash: e772aecf
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/e772aecf.yaml
+at: '2025-05-09T23:03:56+00:00'
+model: simulated
+scores:
+  delivery: 6.5
+overall_score: 6.5
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 52 test cases.

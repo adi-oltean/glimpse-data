@@ -1,0 +1,32 @@
+candidate_id: 3727
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-28T12:46:37+00:00'
+justifications:
+  fit: Generated example. Tuned dead time for a three-phase inverter. I recorded thermal
+    images at full load and documented 51 test cases.
+  smart: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 51 test cases.
+  hardworking: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 51 test cases.
+  trust: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 51 test cases.
+input_hash: 106555fb
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/106555fb.yaml
+at: '2026-11-28T12:46:37+00:00'
+model: simulated
+scores:
+  fit: 7.2
+  smart: 5.0
+  hardworking: 4.7
+  trust: 7.5
+overall_score: 7.2
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I recorded thermal images at full load and documented 51 test cases.
+confidences:
+  fit: 0.82
+  smart: 0.81
+  hardworking: 0.61
+  trust: 0.64

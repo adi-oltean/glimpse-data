@@ -1,0 +1,27 @@
+id: 1448
+first_name: Lee Demo
+last_name: Example-0448
+title: Software Engineer
+email: sample-0448@example.invalid
+company: Example Studio 14
+skills:
+- Python
+- Rust
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 14
+synced_at: '2025-05-08T01:08:42+00:00'
+applications:
+- id: 2448
+  job_id: 101
+  created_at: '2025-05-04T16:42:42+00:00'
+  updated_at: '2025-05-08T01:08:42+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-05-08T01:08:42+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

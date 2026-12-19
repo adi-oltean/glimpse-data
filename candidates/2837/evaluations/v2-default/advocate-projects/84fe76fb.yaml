@@ -1,0 +1,19 @@
+candidate_id: 2837
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-26T10:04:49+00:00'
+justifications:
+  ownership: Generated example. Wrote a collector for out-of-order sensor readings.
+    I added regression tests for edge cases and documented 59 test cases.
+input_hash: 84fe76fb
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/84fe76fb.yaml
+at: '2026-08-26T10:04:49+00:00'
+model: simulated
+scores:
+  ownership: 6.0
+overall_score: 6.0
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I added regression tests for edge cases and documented 59 test
+  cases.

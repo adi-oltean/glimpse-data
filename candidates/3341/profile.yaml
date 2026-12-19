@@ -1,0 +1,28 @@
+id: 3341
+first_name: Casey Demo
+last_name: Example-2341
+title: Software Engineer
+email: sample-2341@example.invalid
+company: Example Studio 24
+skills:
+- Go
+- Rust
+- Python
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 17
+synced_at: '2026-10-27T17:38:44+00:00'
+applications:
+- id: 4341
+  job_id: 101
+  created_at: '2026-10-24T08:57:44+00:00'
+  updated_at: '2026-10-27T17:38:44+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-27T17:38:44+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

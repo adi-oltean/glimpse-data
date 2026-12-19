@@ -1,0 +1,18 @@
+candidate_id: 1871
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-09-20T10:50:06+00:00'
+justifications:
+  specificity: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 9 test cases.
+input_hash: 1a3cb0be
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/1a3cb0be.yaml
+at: '2025-09-20T10:50:06+00:00'
+model: simulated
+scores:
+  specificity: 3.6
+overall_score: 3.6
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 9 test cases.

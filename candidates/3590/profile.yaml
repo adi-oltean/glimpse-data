@@ -1,0 +1,28 @@
+id: 3590
+first_name: River Demo
+last_name: Example-2590
+title: Software Engineer
+email: sample-2590@example.invalid
+company: Example Studio 11
+skills:
+- Go
+- Rust
+- Kubernetes
+- Python
+- TypeScript
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 4
+synced_at: '2026-11-19T11:58:19+00:00'
+applications:
+- id: 4590
+  job_id: 101
+  created_at: '2026-11-13T06:50:19+00:00'
+  updated_at: '2026-11-19T11:58:19+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

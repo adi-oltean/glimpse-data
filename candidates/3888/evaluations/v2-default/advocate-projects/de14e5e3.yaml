@@ -1,0 +1,18 @@
+candidate_id: 3888
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-11T23:33:15+00:00'
+justifications:
+  ownership: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 32 test cases.
+input_hash: de14e5e3
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/de14e5e3.yaml
+at: '2026-12-11T23:33:15+00:00'
+model: simulated
+scores:
+  ownership: 3.2
+overall_score: 3.2
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I captured traces on a logic analyzer and documented 32 test cases.

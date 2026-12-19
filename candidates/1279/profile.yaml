@@ -1,0 +1,29 @@
+id: 1279
+first_name: Blair Demo
+last_name: Example-0279
+title: Power Electronics Engineer Intern
+email: sample-0279@example.invalid
+company: Example Workshop 32
+skills:
+- PCB
+- Thermal analysis
+- SPICE
+- DC-DC
+- GaN
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 1
+synced_at: '2025-03-10T23:29:28+00:00'
+applications:
+- id: 2279
+  job_id: 103
+  created_at: '2025-03-10T08:33:28+00:00'
+  updated_at: '2025-03-10T23:29:28+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

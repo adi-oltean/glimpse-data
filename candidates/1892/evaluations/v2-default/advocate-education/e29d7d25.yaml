@@ -1,0 +1,18 @@
+candidate_id: 1892
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-09-25T13:12:02+00:00'
+justifications:
+  learning: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 25 test cases.
+input_hash: e29d7d25
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/e29d7d25.yaml
+at: '2025-09-25T13:12:02+00:00'
+model: simulated
+scores:
+  learning: 4.8
+overall_score: 4.8
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I added regression tests for edge cases and documented 25 test cases.

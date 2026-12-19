@@ -1,0 +1,19 @@
+candidate_id: 1420
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-04-30T17:53:37+00:00'
+justifications:
+  role_fit: Generated example. Measured efficiency across the input range of a buck
+    converter. I swept the input voltage and documented 53 test cases.
+input_hash: cefb2d59
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/cefb2d59.yaml
+at: '2025-04-30T17:53:37+00:00'
+model: simulated
+scores:
+  role_fit: 6.1
+overall_score: 6.1
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I swept the input voltage and documented 53
+  test cases.

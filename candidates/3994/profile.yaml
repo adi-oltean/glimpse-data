@@ -1,0 +1,27 @@
+id: 3994
+first_name: Jamie Demo
+last_name: Example-2994
+title: Power Electronics Engineer
+email: sample-2994@example.invalid
+company: Example Workshop 32
+skills:
+- GaN
+- Magnetics
+- SPICE
+- EMI
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 6
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4994
+  job_id: 103
+  created_at: '2026-12-17T08:25:52+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

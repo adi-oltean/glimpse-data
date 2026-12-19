@@ -1,0 +1,27 @@
+id: 1671
+first_name: Lee Demo
+last_name: Example-0671
+title: Electrical Engineer
+email: sample-0671@example.invalid
+company: Example Workshop 21
+skills:
+- UART
+- SystemVerilog
+- SPI
+- KiCad
+- I2C
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 6
+synced_at: '2025-07-19T10:52:33+00:00'
+applications:
+- id: 2671
+  job_id: 102
+  created_at: '2025-07-14T14:17:33+00:00'
+  updated_at: '2025-07-19T10:52:33+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

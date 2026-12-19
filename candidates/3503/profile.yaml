@@ -1,0 +1,27 @@
+id: 3503
+first_name: Brooke Demo
+last_name: Example-2503
+title: Software Engineer
+email: sample-2503@example.invalid
+company: Example Works 26
+skills:
+- Redis
+- Rust
+- Go
+- Kubernetes
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Works 26
+schools:
+- Example Technical College 12
+synced_at: '2026-11-13T01:33:25+00:00'
+applications:
+- id: 4503
+  job_id: 101
+  created_at: '2026-11-07T01:44:25+00:00'
+  updated_at: '2026-11-13T01:33:25+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

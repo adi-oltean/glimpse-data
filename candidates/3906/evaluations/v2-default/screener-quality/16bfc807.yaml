@@ -1,0 +1,18 @@
+candidate_id: 3906
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-16T13:22:53+00:00'
+justifications:
+  specificity: Generated example. Added a diagnostic port to a motor controller. I
+    compared timing against a reference board and documented 25 test cases.
+input_hash: 16bfc807
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/16bfc807.yaml
+at: '2026-12-16T13:22:53+00:00'
+model: simulated
+scores:
+  specificity: 6.4
+overall_score: 6.4
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I compared timing against a reference board and documented 25 test cases.

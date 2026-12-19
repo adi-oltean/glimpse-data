@@ -1,0 +1,18 @@
+candidate_id: 2228
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-01-14T14:28:08+00:00'
+justifications:
+  role_fit: Generated example. Wrote a collector for out-of-order sensor readings.
+    I replayed traffic from a test harness and documented 50 test cases.
+input_hash: a679b4eb
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/a679b4eb.yaml
+at: '2026-01-14T14:28:08+00:00'
+model: simulated
+scores:
+  role_fit: 4.3
+overall_score: 4.3
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I replayed traffic from a test harness and documented 50 test cases.

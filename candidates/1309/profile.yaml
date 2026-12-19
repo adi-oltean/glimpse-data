@@ -1,0 +1,27 @@
+id: 1309
+first_name: Sage Demo
+last_name: Example-0309
+title: Power Electronics Engineer
+email: sample-0309@example.invalid
+company: Example Lab 25
+skills:
+- GaN
+- PCB
+- SPICE
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 25
+schools:
+- Example Technical College 1
+synced_at: '2025-03-28T03:25:12+00:00'
+applications:
+- id: 2309
+  job_id: 103
+  created_at: '2025-03-21T15:05:12+00:00'
+  updated_at: '2025-03-28T03:25:12+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-03-28T03:25:12+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

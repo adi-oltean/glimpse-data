@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-08-24T22:25:55+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-08-24T22:25:55+00:00'
+  hash: 4d0097ed
+md:
+  ok: true
+  at: '2026-08-24T22:25:55+00:00'
+  hash: 808c1fb0
+enrich:
+  ok: true
+  at: '2026-08-24T22:25:55+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-08-24T22:25:55+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: a402a963
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a402a963.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.3
+        overall_score: 7.3
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      screener-quality:
+        input_hash: e8561fb8
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/e8561fb8.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          specificity: 6.1
+        overall_score: 6.1
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      advocate-work-history:
+        input_hash: 47151f4b
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/47151f4b.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          delivery: 7.9
+        overall_score: 7.9
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      advocate-education:
+        input_hash: 23bc2b46
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/23bc2b46.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          learning: 6.2
+        overall_score: 6.2
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      advocate-projects:
+        input_hash: 7348536f
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/7348536f.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          ownership: 5.7
+        overall_score: 5.7
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      composite-weighted-mean:
+        input_hash: 27dd15e6
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/27dd15e6.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          mean: 6.64
+        overall_score: 6.64
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+      composite-llm-judge:
+        input_hash: d650b0b3
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/d650b0b3.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores:
+          fit: 8.2
+          smart: 6.5
+          hardworking: 8.0
+          trust: 8.5
+        overall_score: 8.2
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+        confidences:
+          fit: 0.56
+          smart: 0.74
+          hardworking: 0.88
+          trust: 0.58
+    score: 8.2
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-08-24T22:25:55+00:00'
+    score: 7.3
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a402a963
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a402a963.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.3
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-08-24T22:25:55+00:00'
+    score: 7.3
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a402a963
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a402a963.yaml
+        at: '2026-08-24T22:25:55+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.3
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I added regression tests for edge cases and documented
+          63 test cases.
+index_hash: b0c4a3c00a6b

@@ -1,0 +1,25 @@
+id: 1305
+first_name: Parker Demo
+last_name: Example-0305
+title: Electrical Engineer
+email: sample-0305@example.invalid
+company: Example Works 26
+skills:
+- VHDL
+- Verilog
+- SystemVerilog
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 26
+schools:
+- Example Technical College 6
+synced_at: '2025-03-20T00:35:20+00:00'
+applications:
+- id: 2305
+  job_id: 102
+  created_at: '2025-03-19T16:12:20+00:00'
+  updated_at: '2025-03-20T00:35:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

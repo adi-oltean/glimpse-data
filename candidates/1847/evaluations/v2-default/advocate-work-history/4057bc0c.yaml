@@ -1,0 +1,18 @@
+candidate_id: 1847
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-09-10T06:23:39+00:00'
+justifications:
+  delivery: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I added regression tests for edge cases and documented 46 test cases.
+input_hash: 4057bc0c
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/4057bc0c.yaml
+at: '2025-09-10T06:23:39+00:00'
+model: simulated
+scores:
+  delivery: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 46 test cases.

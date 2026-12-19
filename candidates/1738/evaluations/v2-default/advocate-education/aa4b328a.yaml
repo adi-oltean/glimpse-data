@@ -1,0 +1,19 @@
+candidate_id: 1738
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-07T00:17:46+00:00'
+justifications:
+  learning: Generated example. Measured efficiency across the input range of a buck
+    converter. I checked startup under load and documented 29 test cases.
+input_hash: aa4b328a
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/aa4b328a.yaml
+at: '2025-08-07T00:17:46+00:00'
+model: simulated
+scores:
+  learning: 7.1
+overall_score: 7.1
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I checked startup under load and documented
+  29 test cases.

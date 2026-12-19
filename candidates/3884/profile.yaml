@@ -1,0 +1,27 @@
+id: 3884
+first_name: Drew Demo
+last_name: Example-2884
+title: Software Engineer
+email: sample-2884@example.invalid
+company: Example Lab 11
+skills:
+- SQL
+- Redis
+- Python
+- TypeScript
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 11
+schools:
+- Example Technical College 19
+synced_at: '2026-12-11T11:15:06+00:00'
+applications:
+- id: 4884
+  job_id: 101
+  created_at: '2026-12-08T10:51:06+00:00'
+  updated_at: '2026-12-11T11:15:06+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,33 @@
+candidate_id: 3871
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-13T00:02:20+00:00'
+justifications:
+  fit: Generated example. Rerouted the high-current loop of a battery charger. I recorded
+    thermal images at full load and documented 42 test cases.
+  smart: Generated example. Rerouted the high-current loop of a battery charger. I
+    recorded thermal images at full load and documented 42 test cases.
+  hardworking: Generated example. Rerouted the high-current loop of a battery charger.
+    I recorded thermal images at full load and documented 42 test cases.
+  trust: Generated example. Rerouted the high-current loop of a battery charger. I
+    recorded thermal images at full load and documented 42 test cases.
+input_hash: 3fc26b58
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/3fc26b58.yaml
+at: '2026-12-13T00:02:20+00:00'
+model: simulated
+scores:
+  fit: 9.8
+  smart: 7.3
+  hardworking: 10
+  trust: 6.4
+overall_score: 9.8
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I recorded thermal images at full load and documented 42 test
+  cases.
+confidences:
+  fit: 0.58
+  smart: 0.84
+  hardworking: 0.88
+  trust: 0.55

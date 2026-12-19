@@ -1,0 +1,29 @@
+id: 1352
+first_name: Riley Demo
+last_name: Example-0352
+title: Software Engineer Intern
+email: sample-0352@example.invalid
+company: Example Works 3
+skills:
+- TypeScript
+- Kubernetes
+- Rust
+- Redis
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 3
+schools:
+- Example Technical College 18
+synced_at: '2025-04-08T00:10:39+00:00'
+applications:
+- id: 2352
+  job_id: 101
+  created_at: '2025-04-04T08:57:39+00:00'
+  updated_at: '2025-04-08T00:10:39+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-04-08T00:10:39+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

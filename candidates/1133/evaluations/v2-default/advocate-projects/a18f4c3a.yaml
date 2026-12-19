@@ -1,0 +1,19 @@
+candidate_id: 1133
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-02-03T14:03:15+00:00'
+justifications:
+  ownership: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 29 test cases.
+input_hash: a18f4c3a
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/a18f4c3a.yaml
+at: '2025-02-03T14:03:15+00:00'
+model: simulated
+scores:
+  ownership: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I added regression tests for edge cases and documented 29 test
+  cases.

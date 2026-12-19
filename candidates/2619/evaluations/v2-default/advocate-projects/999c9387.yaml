@@ -1,0 +1,18 @@
+candidate_id: 2619
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-06-05T09:49:15+00:00'
+justifications:
+  ownership: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 20 test cases.
+input_hash: 999c9387
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/999c9387.yaml
+at: '2026-06-05T09:49:15+00:00'
+model: simulated
+scores:
+  ownership: 8.8
+overall_score: 8.8
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I tested the interface at multiple clock rates and documented 20 test cases.

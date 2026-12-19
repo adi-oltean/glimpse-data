@@ -1,0 +1,28 @@
+id: 1553
+first_name: Eden Demo
+last_name: Example-0553
+title: Software Engineer
+email: sample-0553@example.invalid
+company: Example Workshop 27
+skills:
+- Go
+- Kubernetes
+- Redis
+- TypeScript
+- PostgreSQL
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 27
+schools:
+- Example Technical College 16
+synced_at: '2025-06-13T01:29:51+00:00'
+applications:
+- id: 2553
+  job_id: 101
+  created_at: '2025-06-10T13:36:51+00:00'
+  updated_at: '2025-06-13T01:29:51+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2309
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-02-16T22:19:16+00:00'
+justifications:
+  ownership: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I added regression tests for edge cases and documented 17 test cases.
+input_hash: efb7c2e4
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/efb7c2e4.yaml
+at: '2026-02-16T22:19:16+00:00'
+model: simulated
+scores:
+  ownership: 3.3
+overall_score: 3.3
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 17 test cases.

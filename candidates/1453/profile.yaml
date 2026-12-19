@@ -1,0 +1,26 @@
+id: 1453
+first_name: Lee Demo
+last_name: Example-0453
+title: Power Electronics Engineer
+email: sample-0453@example.invalid
+company: Example Workshop 19
+skills:
+- EMI
+- Magnetics
+- SPICE
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 1
+synced_at: '2025-05-11T20:16:13+00:00'
+applications:
+- id: 2453
+  job_id: 103
+  created_at: '2025-05-05T08:49:13+00:00'
+  updated_at: '2025-05-11T20:16:13+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

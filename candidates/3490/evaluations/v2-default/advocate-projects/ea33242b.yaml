@@ -1,0 +1,19 @@
+candidate_id: 3490
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-07T12:37:54+00:00'
+justifications:
+  ownership: Generated example. Characterized core heating in a transformer prototype.
+    I recorded thermal images at full load and documented 13 test cases.
+input_hash: ea33242b
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/ea33242b.yaml
+at: '2026-11-07T12:37:54+00:00'
+model: simulated
+scores:
+  ownership: 6.0
+overall_score: 6.0
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I recorded thermal images at full load and documented
+  13 test cases.

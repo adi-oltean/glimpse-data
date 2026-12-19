@@ -1,0 +1,18 @@
+candidate_id: 2903
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-17T04:36:28+00:00'
+justifications:
+  specificity: Generated example. Built a replay tool for delayed queue messages.
+    I profiled memory use at peak load and documented 25 test cases.
+input_hash: 3c431d2b
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/3c431d2b.yaml
+at: '2026-09-17T04:36:28+00:00'
+model: simulated
+scores:
+  specificity: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I profiled memory use at peak load and documented 25 test cases.

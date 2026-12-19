@@ -1,0 +1,26 @@
+id: 2906
+first_name: Taylor Demo
+last_name: Example-1906
+title: Software Engineer
+email: sample-1906@example.invalid
+company: Example Lab 10
+skills:
+- Go
+- PostgreSQL
+- TypeScript
+- SQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 10
+schools:
+- Example Technical College 5
+synced_at: '2026-09-21T04:18:37+00:00'
+applications:
+- id: 3906
+  job_id: 101
+  created_at: '2026-09-17T01:09:37+00:00'
+  updated_at: '2026-09-21T04:18:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

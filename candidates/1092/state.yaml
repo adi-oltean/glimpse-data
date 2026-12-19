@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-01-17T16:23:06+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-01-17T16:23:06+00:00'
+  hash: 1aaa7023
+md:
+  ok: true
+  at: '2025-01-17T16:23:06+00:00'
+  hash: 48418b74
+enrich:
+  ok: true
+  at: '2025-01-17T16:23:06+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-01-17T16:23:06+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 2f82f436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2f82f436.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 8.0
+        overall_score: 8.0
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      screener-quality:
+        input_hash: 65ee3951
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/65ee3951.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          specificity: 5.1
+        overall_score: 5.1
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      advocate-work-history:
+        input_hash: e66f1a58
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/e66f1a58.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          delivery: 6.4
+        overall_score: 6.4
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      advocate-education:
+        input_hash: 85c6ebf2
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/85c6ebf2.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          learning: 6.5
+        overall_score: 6.5
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      advocate-projects:
+        input_hash: 35fbffd7
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/35fbffd7.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          ownership: 5.1
+        overall_score: 5.1
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      composite-weighted-mean:
+        input_hash: 661101c6
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/661101c6.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          mean: 6.22
+        overall_score: 6.22
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+      composite-llm-judge:
+        input_hash: bb19f143
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/bb19f143.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores:
+          fit: 6.5
+          smart: 1.9
+          hardworking: 7.4
+          trust: 5.7
+        overall_score: 6.5
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+        confidences:
+          fit: 0.55
+          smart: 0.68
+          hardworking: 0.73
+          trust: 0.57
+    score: 6.5
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-01-17T16:23:06+00:00'
+    score: 8.0
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 2f82f436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2f82f436.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.0
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-01-17T16:23:06+00:00'
+    score: 8.0
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 2f82f436
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2f82f436.yaml
+        at: '2025-01-17T16:23:06+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.0
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I tested the interface at multiple clock rates and documented
+          24 test cases.
+index_hash: 18b0e0421b0e

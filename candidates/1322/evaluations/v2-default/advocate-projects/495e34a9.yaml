@@ -1,0 +1,18 @@
+candidate_id: 1322
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-03-25T12:41:44+00:00'
+justifications:
+  ownership: Generated example. Built a keyboard-accessible incident dashboard. I
+    replayed traffic from a test harness and documented 29 test cases.
+input_hash: 495e34a9
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/495e34a9.yaml
+at: '2025-03-25T12:41:44+00:00'
+model: simulated
+scores:
+  ownership: 1.5
+overall_score: 1.5
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I replayed traffic from a test harness and documented 29 test cases.

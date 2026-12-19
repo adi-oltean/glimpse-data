@@ -1,0 +1,27 @@
+id: 1450
+first_name: Max Demo
+last_name: Example-0450
+title: Power Electronics Engineer
+email: sample-0450@example.invalid
+company: Example Studio 5
+skills:
+- EMI
+- Magnetics
+- PWM
+- GaN
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 5
+synced_at: '2025-05-11T11:48:53+00:00'
+applications:
+- id: 2450
+  job_id: 103
+  created_at: '2025-05-04T20:15:53+00:00'
+  updated_at: '2025-05-11T11:48:53+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

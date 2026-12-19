@@ -1,0 +1,27 @@
+id: 3894
+first_name: Brooke Demo
+last_name: Example-2894
+title: Electrical Engineer Intern
+email: sample-2894@example.invalid
+company: Example Lab 1
+skills:
+- SPI
+- UART
+- VHDL
+- SystemVerilog
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 23
+synced_at: '2026-12-13T09:06:45+00:00'
+applications:
+- id: 4894
+  job_id: 102
+  created_at: '2026-12-09T02:58:45+00:00'
+  updated_at: '2026-12-13T09:06:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

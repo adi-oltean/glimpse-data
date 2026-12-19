@@ -1,0 +1,27 @@
+id: 3044
+first_name: Ash Demo
+last_name: Example-2044
+title: Software Engineer
+email: sample-2044@example.invalid
+company: Example Lab 23
+skills:
+- TypeScript
+- Rust
+- PostgreSQL
+- Python
+- Go
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 9
+synced_at: '2026-10-01T02:10:53+00:00'
+applications:
+- id: 4044
+  job_id: 101
+  created_at: '2026-09-28T22:02:53+00:00'
+  updated_at: '2026-10-01T02:10:53+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

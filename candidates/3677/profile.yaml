@@ -1,0 +1,28 @@
+id: 3677
+first_name: Sam Demo
+last_name: Example-2677
+title: Software Engineer
+email: sample-2677@example.invalid
+company: Example Studio 17
+skills:
+- Rust
+- Kubernetes
+- TypeScript
+- SQL
+- Redis
+- Python
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 3
+synced_at: '2026-11-26T14:10:09+00:00'
+applications:
+- id: 4677
+  job_id: 101
+  created_at: '2026-11-20T17:11:09+00:00'
+  updated_at: '2026-11-26T14:10:09+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

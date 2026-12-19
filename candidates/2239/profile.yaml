@@ -1,0 +1,27 @@
+id: 2239
+first_name: Casey Demo
+last_name: Example-1239
+title: Power Electronics Engineer
+email: sample-1239@example.invalid
+company: Example Workshop 6
+skills:
+- Thermal analysis
+- Magnetics
+- EMI
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 22
+synced_at: '2026-01-20T08:47:57+00:00'
+applications:
+- id: 3239
+  job_id: 103
+  created_at: '2026-01-16T03:53:57+00:00'
+  updated_at: '2026-01-20T08:47:57+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-01-20T08:47:57+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

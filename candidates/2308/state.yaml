@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-02-19T05:06:53+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-02-19T05:06:53+00:00'
+  hash: 64c51486
+md:
+  ok: true
+  at: '2026-02-19T05:06:53+00:00'
+  hash: 51e14c7b
+enrich:
+  ok: true
+  at: '2026-02-19T05:06:53+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-02-19T05:06:53+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: d93e866f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d93e866f.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      screener-quality:
+        input_hash: 654c1a8f
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/654c1a8f.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          specificity: 8.0
+        overall_score: 8.0
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      advocate-work-history:
+        input_hash: 05326b1b
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/05326b1b.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          delivery: 6.5
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      advocate-education:
+        input_hash: c3a832db
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/c3a832db.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          learning: 7.4
+        overall_score: 7.4
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      advocate-projects:
+        input_hash: b10877dd
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/b10877dd.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          ownership: 8.6
+        overall_score: 8.6
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      composite-weighted-mean:
+        input_hash: 02846a13
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/02846a13.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          mean: 8.1
+        overall_score: 8.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+      composite-llm-judge:
+        input_hash: 3fe93207
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/3fe93207.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores:
+          fit: 10
+          smart: 9.8
+          hardworking: 5.0
+          trust: 9.0
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+        confidences:
+          fit: 0.57
+          smart: 0.62
+          hardworking: 0.57
+          trust: 0.64
+    score: 10
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-02-19T05:06:53+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: d93e866f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d93e866f.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-02-19T05:06:53+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: d93e866f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d93e866f.yaml
+        at: '2026-02-19T05:06:53+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I checked startup under load and documented 57 test
+          cases.
+index_hash: 734d3199776d

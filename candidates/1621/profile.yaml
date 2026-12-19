@@ -1,0 +1,29 @@
+id: 1621
+first_name: Cedar Demo
+last_name: Example-0621
+title: Power Electronics Engineer Intern
+email: sample-0621@example.invalid
+company: Example Lab 6
+skills:
+- PWM
+- EMI
+- PCB
+- SPICE
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 9
+synced_at: '2025-07-05T15:55:10+00:00'
+applications:
+- id: 2621
+  job_id: 103
+  created_at: '2025-06-30T04:09:10+00:00'
+  updated_at: '2025-07-05T15:55:10+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-07-05T15:55:10+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 2617
+first_name: Max Demo
+last_name: Example-1617
+title: Power Electronics Engineer
+email: sample-1617@example.invalid
+company: Example Works 32
+skills:
+- Magnetics
+- PCB
+- EMI
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 32
+schools:
+- Example Technical College 6
+synced_at: '2026-06-02T12:20:57+00:00'
+applications:
+- id: 3617
+  job_id: 103
+  created_at: '2026-05-30T18:00:57+00:00'
+  updated_at: '2026-06-02T12:20:57+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-06-02T12:20:57+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 3933
+first_name: Alex Demo
+last_name: Example-2933
+title: Electrical Engineer
+email: sample-2933@example.invalid
+company: Example Lab 30
+skills:
+- Verilog
+- I2C
+- KiCad
+- VHDL
+- SPI
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 13
+synced_at: '2026-12-13T18:29:10+00:00'
+applications:
+- id: 4933
+  job_id: 102
+  created_at: '2026-12-11T17:31:10+00:00'
+  updated_at: '2026-12-13T18:29:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

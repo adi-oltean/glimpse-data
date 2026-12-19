@@ -1,0 +1,19 @@
+candidate_id: 3698
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-23T07:50:31+00:00'
+justifications:
+  specificity: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 40 test cases.
+input_hash: '15578735'
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/15578735.yaml
+at: '2026-11-23T07:50:31+00:00'
+model: simulated
+scores:
+  specificity: 7.9
+overall_score: 7.9
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I replayed traffic from a test harness and documented 40 test
+  cases.

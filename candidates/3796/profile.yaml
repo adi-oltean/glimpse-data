@@ -1,0 +1,25 @@
+id: 3796
+first_name: Sage Demo
+last_name: Example-2796
+title: Power Electronics Engineer
+email: sample-2796@example.invalid
+company: Example Workshop 28
+skills:
+- PCB
+- GaN
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 14
+synced_at: '2026-12-01T13:11:29+00:00'
+applications:
+- id: 4796
+  job_id: 103
+  created_at: '2026-12-01T06:45:29+00:00'
+  updated_at: '2026-12-01T13:11:29+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

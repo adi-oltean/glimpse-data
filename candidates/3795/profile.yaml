@@ -1,0 +1,25 @@
+id: 3795
+first_name: Remy Demo
+last_name: Example-2795
+title: Electrical Engineer
+email: sample-2795@example.invalid
+company: Example Works 13
+skills:
+- I2C
+- KiCad
+- SPI
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Works 13
+schools:
+- Example Technical College 5
+synced_at: '2026-12-04T14:26:27+00:00'
+applications:
+- id: 4795
+  job_id: 102
+  created_at: '2026-12-01T05:49:27+00:00'
+  updated_at: '2026-12-04T14:26:27+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

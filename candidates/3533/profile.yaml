@@ -1,0 +1,28 @@
+id: 3533
+first_name: Linden Demo
+last_name: Example-2533
+title: Software Engineer
+email: sample-2533@example.invalid
+company: Example Lab 6
+skills:
+- TypeScript
+- Rust
+- Python
+- Kubernetes
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 16
+synced_at: '2026-11-11T16:57:50+00:00'
+applications:
+- id: 4533
+  job_id: 101
+  created_at: '2026-11-09T09:24:50+00:00'
+  updated_at: '2026-11-11T16:57:50+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-11T16:57:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

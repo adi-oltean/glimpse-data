@@ -1,0 +1,29 @@
+id: 2198
+first_name: Jamie Demo
+last_name: Example-1198
+title: Software Engineer
+email: sample-1198@example.invalid
+company: Example Works 9
+skills:
+- Go
+- Python
+- TypeScript
+- Kubernetes
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 9
+schools:
+- Example Technical College 16
+synced_at: '2026-01-04T08:29:44+00:00'
+applications:
+- id: 3198
+  job_id: 101
+  created_at: '2026-01-02T06:28:44+00:00'
+  updated_at: '2026-01-04T08:29:44+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-01-04T08:29:44+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 3212
+first_name: Quinn Demo
+last_name: Example-2212
+title: Software Engineer
+email: sample-2212@example.invalid
+company: Example Lab 30
+skills:
+- Go
+- Rust
+- TypeScript
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 22
+synced_at: '2026-10-14T23:31:47+00:00'
+applications:
+- id: 4212
+  job_id: 101
+  created_at: '2026-10-12T07:54:47+00:00'
+  updated_at: '2026-10-14T23:31:47+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-14T23:31:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2771
+first_name: Sam Demo
+last_name: Example-1771
+title: Software Engineer
+email: sample-1771@example.invalid
+company: Example Workshop 18
+skills:
+- PostgreSQL
+- SQL
+- Go
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 19
+synced_at: '2026-07-29T22:25:29+00:00'
+applications:
+- id: 3771
+  job_id: 101
+  created_at: '2026-07-27T11:15:29+00:00'
+  updated_at: '2026-07-29T22:25:29+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-07-29T22:25:29+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

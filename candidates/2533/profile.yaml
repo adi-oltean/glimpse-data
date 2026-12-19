@@ -1,0 +1,27 @@
+id: 2533
+first_name: Jules Demo
+last_name: Example-1533
+title: Power Electronics Engineer
+email: sample-1533@example.invalid
+company: Example Works 13
+skills:
+- Thermal analysis
+- PCB
+- SPICE
+- EMI
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 13
+schools:
+- Example Technical College 4
+synced_at: '2026-05-09T14:26:54+00:00'
+applications:
+- id: 3533
+  job_id: 103
+  created_at: '2026-05-03T04:21:54+00:00'
+  updated_at: '2026-05-09T14:26:54+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

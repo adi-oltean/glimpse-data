@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-05-08T01:08:42+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2025-05-08T01:08:42+00:00'
+  hash: 3f670aa3
+md:
+  ok: true
+  at: '2025-05-08T01:08:42+00:00'
+  hash: 373b14d3
+enrich:
+  ok: true
+  at: '2025-05-08T01:08:42+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-05-08T01:08:42+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 3bda0c46
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3bda0c46.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 8.7
+        overall_score: 8.7
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      screener-quality:
+        input_hash: 5d1c9c2e
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/5d1c9c2e.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          specificity: 10
+        overall_score: 10
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      advocate-work-history:
+        input_hash: 7993f797
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/7993f797.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          delivery: 10
+        overall_score: 10
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      advocate-education:
+        input_hash: 617dbe7c
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/617dbe7c.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          learning: 7.4
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      advocate-projects:
+        input_hash: 5b96ac1d
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/5b96ac1d.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          ownership: 8.1
+        overall_score: 8.1
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      composite-weighted-mean:
+        input_hash: a6963e64
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/a6963e64.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          mean: 8.84
+        overall_score: 8.84
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+      composite-llm-judge:
+        input_hash: 1007df87
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/1007df87.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores:
+          fit: 8.0
+          smart: 6.4
+          hardworking: 8.8
+          trust: 10
+        overall_score: 8.0
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+        confidences:
+          fit: 0.84
+          smart: 0.81
+          hardworking: 0.52
+          trust: 0.66
+    score: 8.0
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-05-08T01:08:42+00:00'
+    score: 8.7
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 3bda0c46
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3bda0c46.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.7
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-05-08T01:08:42+00:00'
+    score: 8.7
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 3bda0c46
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3bda0c46.yaml
+        at: '2025-05-08T01:08:42+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.7
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I profiled memory use at peak load and documented 58 test
+          cases.
+index_hash: d17db6d1afba

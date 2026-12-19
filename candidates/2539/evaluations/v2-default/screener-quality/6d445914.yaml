@@ -1,0 +1,18 @@
+candidate_id: 2539
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-05-10T06:18:17+00:00'
+justifications:
+  specificity: Generated example. Located a conducted noise peak in a motor drive.
+    I checked startup under load and documented 23 test cases.
+input_hash: 6d445914
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/6d445914.yaml
+at: '2026-05-10T06:18:17+00:00'
+model: simulated
+scores:
+  specificity: 10
+overall_score: 10
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I checked startup under load and documented 23 test cases.

@@ -1,0 +1,26 @@
+id: 3577
+first_name: Lee Demo
+last_name: Example-2577
+title: Power Electronics Engineer Intern
+email: sample-2577@example.invalid
+company: Example Studio 21
+skills:
+- Magnetics
+- DC-DC
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 15
+synced_at: '2026-11-15T17:09:05+00:00'
+applications:
+- id: 4577
+  job_id: 103
+  created_at: '2026-11-12T08:40:05+00:00'
+  updated_at: '2026-11-15T17:09:05+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

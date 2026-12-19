@@ -1,0 +1,26 @@
+id: 3266
+first_name: Quinn Demo
+last_name: Example-2266
+title: Software Engineer
+email: sample-2266@example.invalid
+company: Example Works 12
+skills:
+- SQL
+- Rust
+- Python
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 12
+schools:
+- Example Technical College 15
+synced_at: '2026-10-19T21:05:16+00:00'
+applications:
+- id: 4266
+  job_id: 101
+  created_at: '2026-10-18T14:13:16+00:00'
+  updated_at: '2026-10-19T21:05:16+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

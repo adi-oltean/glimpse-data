@@ -1,0 +1,29 @@
+id: 1202
+first_name: Cedar Demo
+last_name: Example-0202
+title: Software Engineer
+email: sample-0202@example.invalid
+company: Example Studio 16
+skills:
+- Python
+- Rust
+- Redis
+- Kubernetes
+- TypeScript
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 5
+synced_at: '2025-02-20T15:41:50+00:00'
+applications:
+- id: 2202
+  job_id: 101
+  created_at: '2025-02-18T16:03:50+00:00'
+  updated_at: '2025-02-20T15:41:50+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-02-20T15:41:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1760
+first_name: Kai Demo
+last_name: Example-0760
+title: Software Engineer
+email: sample-0760@example.invalid
+company: Example Studio 17
+skills:
+- Go
+- TypeScript
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 24
+synced_at: '2025-08-15T23:26:26+00:00'
+applications:
+- id: 2760
+  job_id: 101
+  created_at: '2025-08-10T11:39:26+00:00'
+  updated_at: '2025-08-15T23:26:26+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

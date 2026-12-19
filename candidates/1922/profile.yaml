@@ -1,0 +1,27 @@
+id: 1922
+first_name: Reese Demo
+last_name: Example-0922
+title: Software Engineer
+email: sample-0922@example.invalid
+company: Example Works 27
+skills:
+- SQL
+- Rust
+- Kubernetes
+- Redis
+- TypeScript
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 27
+schools:
+- Example Technical College 13
+synced_at: '2025-10-03T22:33:38+00:00'
+applications:
+- id: 2922
+  job_id: 101
+  created_at: '2025-10-03T04:06:38+00:00'
+  updated_at: '2025-10-03T22:33:38+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,19 @@
+candidate_id: 3546
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-15T19:19:09+00:00'
+justifications:
+  role_fit: Generated example. Traced intermittent reads to a chip-select timing error.
+    I compared timing against a reference board and documented 14 test cases.
+input_hash: 98c4dbf2
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/98c4dbf2.yaml
+at: '2026-11-15T19:19:09+00:00'
+model: simulated
+scores:
+  role_fit: 9.6
+overall_score: 9.6
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I compared timing against a reference board and documented 14 test
+  cases.

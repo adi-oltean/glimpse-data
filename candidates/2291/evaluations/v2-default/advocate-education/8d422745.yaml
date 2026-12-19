@@ -1,0 +1,18 @@
+candidate_id: 2291
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-02-11T16:38:12+00:00'
+justifications:
+  learning: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 61 test cases.
+input_hash: 8d422745
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/8d422745.yaml
+at: '2026-02-11T16:38:12+00:00'
+model: simulated
+scores:
+  learning: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 61 test cases.

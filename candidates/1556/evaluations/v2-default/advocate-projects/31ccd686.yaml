@@ -1,0 +1,18 @@
+candidate_id: 1556
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-16T21:39:30+00:00'
+justifications:
+  ownership: Generated example. Built a keyboard-accessible incident dashboard. I
+    checked recovery after a restart and documented 49 test cases.
+input_hash: 31ccd686
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/31ccd686.yaml
+at: '2025-06-16T21:39:30+00:00'
+model: simulated
+scores:
+  ownership: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 49 test cases.

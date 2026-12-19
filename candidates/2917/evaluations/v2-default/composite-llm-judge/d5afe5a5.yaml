@@ -1,0 +1,32 @@
+candidate_id: 2917
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-09-25T02:25:22+00:00'
+justifications:
+  fit: Generated example. Simulated load changes on a converter prototype. I swept
+    the input voltage and documented 18 test cases.
+  smart: Generated example. Simulated load changes on a converter prototype. I swept
+    the input voltage and documented 18 test cases.
+  hardworking: Generated example. Simulated load changes on a converter prototype.
+    I swept the input voltage and documented 18 test cases.
+  trust: Generated example. Simulated load changes on a converter prototype. I swept
+    the input voltage and documented 18 test cases.
+input_hash: d5afe5a5
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/d5afe5a5.yaml
+at: '2026-09-25T02:25:22+00:00'
+model: simulated
+scores:
+  fit: 9.0
+  smart: 6.2
+  hardworking: 1.1
+  trust: 5.4
+overall_score: 9.0
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I swept the input voltage and documented 18 test cases.
+confidences:
+  fit: 0.62
+  smart: 0.67
+  hardworking: 0.56
+  trust: 0.57

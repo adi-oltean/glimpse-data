@@ -1,0 +1,19 @@
+candidate_id: 1538
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-08T18:47:44+00:00'
+justifications:
+  delivery: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 4 test cases.
+input_hash: dd4e4248
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/dd4e4248.yaml
+at: '2025-06-08T18:47:44+00:00'
+model: simulated
+scores:
+  delivery: 4.8
+overall_score: 4.8
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 4 test
+  cases.

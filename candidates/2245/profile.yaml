@@ -1,0 +1,25 @@
+id: 2245
+first_name: Cedar Demo
+last_name: Example-1245
+title: Power Electronics Engineer
+email: sample-1245@example.invalid
+company: Example Studio 7
+skills:
+- Thermal analysis
+- SPICE
+- PCB
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 7
+schools:
+- Example Technical College 5
+synced_at: '2026-01-19T16:34:47+00:00'
+applications:
+- id: 3245
+  job_id: 103
+  created_at: '2026-01-19T06:00:47+00:00'
+  updated_at: '2026-01-19T16:34:47+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

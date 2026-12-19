@@ -1,0 +1,29 @@
+id: 1632
+first_name: Jamie Demo
+last_name: Example-0632
+title: Electrical Engineer
+email: sample-0632@example.invalid
+company: Example Studio 15
+skills:
+- FPGA
+- VHDL
+- SystemVerilog
+- SPI
+- UART
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Studio 15
+schools:
+- Example Technical College 22
+synced_at: '2025-07-09T10:50:50+00:00'
+applications:
+- id: 2632
+  job_id: 102
+  created_at: '2025-07-03T09:35:50+00:00'
+  updated_at: '2025-07-09T10:50:50+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-07-09T10:50:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

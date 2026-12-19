@@ -1,0 +1,28 @@
+id: 2012
+first_name: Mika Demo
+last_name: Example-1012
+title: Software Engineer
+email: sample-1012@example.invalid
+company: Example Studio 30
+skills:
+- Python
+- Kubernetes
+- PostgreSQL
+- TypeScript
+- Redis
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 30
+schools:
+- Example Technical College 18
+synced_at: '2025-11-05T19:20:20+00:00'
+applications:
+- id: 3012
+  job_id: 101
+  created_at: '2025-10-30T14:30:20+00:00'
+  updated_at: '2025-11-05T19:20:20+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

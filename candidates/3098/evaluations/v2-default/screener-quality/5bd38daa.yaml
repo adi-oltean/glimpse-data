@@ -1,0 +1,19 @@
+candidate_id: 3098
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-05T07:28:16+00:00'
+justifications:
+  specificity: Generated example. Wrote a collector for out-of-order sensor readings.
+    I added regression tests for edge cases and documented 50 test cases.
+input_hash: 5bd38daa
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/5bd38daa.yaml
+at: '2026-10-05T07:28:16+00:00'
+model: simulated
+scores:
+  specificity: 8.2
+overall_score: 8.2
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I added regression tests for edge cases and documented 50 test
+  cases.

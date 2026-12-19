@@ -1,0 +1,18 @@
+candidate_id: 2581
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-05-22T18:59:40+00:00'
+justifications:
+  ownership: Generated example. Compared switching losses in two gate driver designs.
+    I checked startup under load and documented 21 test cases.
+input_hash: c840c145
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/c840c145.yaml
+at: '2026-05-22T18:59:40+00:00'
+model: simulated
+scores:
+  ownership: 4.0
+overall_score: 4.0
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I checked startup under load and documented 21 test cases.

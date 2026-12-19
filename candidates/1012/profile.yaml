@@ -1,24 +1,27 @@
 id: 1012
-first_name: River
-last_name: Example-12
+first_name: Mika Demo
+last_name: Example-0012
 title: Power Electronics Engineer
-email: sample-12@example.invalid
-company: Example Workshop 3
+email: sample-0012@example.invalid
+company: Example Lab 26
 skills:
-- SPICE
-- PCB
+- PWM
+- EMI
+- GaN
+- Thermal analysis
 - DC-DC
-headline: Simulated load changes on a converter prototype
+headline: Tuned dead time for a three-phase inverter
 companies:
-- Example Workshop 3
+- Example Lab 26
 schools:
-- Example Technical College 1
-synced_at: '2026-09-25T00:00:00+00:00'
+- Example Technical College 14
+synced_at: '2024-12-28T08:17:53+00:00'
 applications:
 - id: 2012
   job_id: 103
-  created_at: '2026-09-25T00:00:00+00:00'
-  updated_at: '2026-09-25T00:00:00+00:00'
-  stage_name: Review
+  created_at: '2024-12-22T18:37:53+00:00'
+  updated_at: '2024-12-28T08:17:53+00:00'
+  stage_name: Technical interview
   status: in_process
-tags: []
+tags:
+- synthetic

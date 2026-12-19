@@ -1,0 +1,27 @@
+id: 3035
+first_name: Quinn Demo
+last_name: Example-2035
+title: Software Engineer
+email: sample-2035@example.invalid
+company: Example Works 5
+skills:
+- Go
+- Rust
+- Kubernetes
+- PostgreSQL
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 5
+schools:
+- Example Technical College 20
+synced_at: '2026-09-29T02:11:06+00:00'
+applications:
+- id: 4035
+  job_id: 101
+  created_at: '2026-09-28T05:20:06+00:00'
+  updated_at: '2026-09-29T02:11:06+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

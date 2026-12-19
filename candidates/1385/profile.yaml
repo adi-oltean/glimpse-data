@@ -1,0 +1,26 @@
+id: 1385
+first_name: Jules Demo
+last_name: Example-0385
+title: Software Engineer
+email: sample-0385@example.invalid
+company: Example Lab 26
+skills:
+- Kubernetes
+- Python
+- PostgreSQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 26
+schools:
+- Example Technical College 5
+synced_at: '2025-04-16T17:30:00+00:00'
+applications:
+- id: 2385
+  job_id: 101
+  created_at: '2025-04-12T13:07:00+00:00'
+  updated_at: '2025-04-16T17:30:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

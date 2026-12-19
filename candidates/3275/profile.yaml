@@ -1,0 +1,28 @@
+id: 3275
+first_name: Reese Demo
+last_name: Example-2275
+title: Software Engineer
+email: sample-2275@example.invalid
+company: Example Lab 10
+skills:
+- Kubernetes
+- Rust
+- Go
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 10
+schools:
+- Example Technical College 18
+synced_at: '2026-10-20T12:38:32+00:00'
+applications:
+- id: 4275
+  job_id: 101
+  created_at: '2026-10-19T05:36:32+00:00'
+  updated_at: '2026-10-20T12:38:32+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-20T12:38:32+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

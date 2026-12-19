@@ -1,0 +1,18 @@
+candidate_id: 3557
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-12T08:09:00+00:00'
+justifications:
+  role_fit: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 49 test cases.
+input_hash: 9f0fb488
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/9f0fb488.yaml
+at: '2026-11-12T08:09:00+00:00'
+model: simulated
+scores:
+  role_fit: 1.3
+overall_score: 1.3
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I added regression tests for edge cases and documented 49 test cases.

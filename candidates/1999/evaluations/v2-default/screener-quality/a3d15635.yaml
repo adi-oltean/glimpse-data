@@ -1,0 +1,18 @@
+candidate_id: 1999
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-30T07:52:52+00:00'
+justifications:
+  specificity: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 61 test cases.
+input_hash: a3d15635
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/a3d15635.yaml
+at: '2025-10-30T07:52:52+00:00'
+model: simulated
+scores:
+  specificity: 4.8
+overall_score: 4.8
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I recorded thermal images at full load and documented 61 test cases.

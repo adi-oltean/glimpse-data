@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-11T13:05:48+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-11T13:05:48+00:00'
+  hash: 5c856197
+md:
+  ok: true
+  at: '2026-10-11T13:05:48+00:00'
+  hash: f9ca249d
+enrich:
+  ok: true
+  at: '2026-10-11T13:05:48+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-11T13:05:48+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 27e5c6f2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/27e5c6f2.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.7
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      screener-quality:
+        input_hash: ad733787
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/ad733787.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          specificity: 6.9
+        overall_score: 6.9
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      advocate-work-history:
+        input_hash: 0d84a393
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/0d84a393.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          delivery: 7.8
+        overall_score: 7.8
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      advocate-education:
+        input_hash: d15045ca
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/d15045ca.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          learning: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      advocate-projects:
+        input_hash: 6195385e
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/6195385e.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          ownership: 9.4
+        overall_score: 9.4
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      composite-weighted-mean:
+        input_hash: 3a946764
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/3a946764.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          mean: 7.76
+        overall_score: 7.76
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+      composite-llm-judge:
+        input_hash: d8f92557
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/d8f92557.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores:
+          fit: 6.5
+          smart: 5.0
+          hardworking: 7.5
+          trust: 7.6
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+        confidences:
+          fit: 0.86
+          smart: 0.63
+          hardworking: 0.58
+          trust: 0.89
+    score: 6.5
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-11T13:05:48+00:00'
+    score: 4.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 27e5c6f2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/27e5c6f2.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-11T13:05:48+00:00'
+    score: 4.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 27e5c6f2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/27e5c6f2.yaml
+        at: '2026-10-11T13:05:48+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.7
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I recorded thermal images at
+          full load and documented 22 test cases.
+index_hash: c1bc7232d377

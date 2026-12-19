@@ -1,0 +1,33 @@
+candidate_id: 2423
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-31T01:04:46+00:00'
+justifications:
+  fit: Generated example. Implemented a rolling upgrade check for batch workers. I
+    replayed traffic from a test harness and documented 17 test cases.
+  smart: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 17 test cases.
+  hardworking: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 17 test cases.
+  trust: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 17 test cases.
+input_hash: a7d29eb5
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/a7d29eb5.yaml
+at: '2026-03-31T01:04:46+00:00'
+model: simulated
+scores:
+  fit: 1
+  smart: 1
+  hardworking: 1
+  trust: 1.5
+overall_score: 1
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I replayed traffic from a test harness and documented 17 test
+  cases.
+confidences:
+  fit: 0.63
+  smart: 0.57
+  hardworking: 0.77
+  trust: 0.89

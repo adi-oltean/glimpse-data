@@ -1,0 +1,18 @@
+candidate_id: 2783
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-09T05:59:35+00:00'
+justifications:
+  ownership: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 56 test cases.
+input_hash: bf3c0d1c
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/bf3c0d1c.yaml
+at: '2026-08-09T05:59:35+00:00'
+model: simulated
+scores:
+  ownership: 6.2
+overall_score: 6.2
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 56 test cases.

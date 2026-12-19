@@ -1,0 +1,26 @@
+id: 3098
+first_name: River Demo
+last_name: Example-2098
+title: Software Engineer Intern
+email: sample-2098@example.invalid
+company: Example Studio 1
+skills:
+- Go
+- Redis
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 1
+schools:
+- Example Technical College 24
+synced_at: '2026-10-05T07:28:16+00:00'
+applications:
+- id: 4098
+  job_id: 101
+  created_at: '2026-10-03T13:52:16+00:00'
+  updated_at: '2026-10-05T07:28:16+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

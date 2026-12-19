@@ -1,0 +1,25 @@
+id: 3703
+first_name: Taylor Demo
+last_name: Example-2703
+title: Power Electronics Engineer
+email: sample-2703@example.invalid
+company: Example Workshop 6
+skills:
+- DC-DC
+- GaN
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 5
+synced_at: '2026-11-28T16:16:02+00:00'
+applications:
+- id: 4703
+  job_id: 103
+  created_at: '2026-11-22T23:13:02+00:00'
+  updated_at: '2026-11-28T16:16:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

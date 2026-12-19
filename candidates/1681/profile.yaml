@@ -1,0 +1,27 @@
+id: 1681
+first_name: Avery Demo
+last_name: Example-0681
+title: Power Electronics Engineer
+email: sample-0681@example.invalid
+company: Example Workshop 15
+skills:
+- EMI
+- Thermal analysis
+- PWM
+- DC-DC
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 12
+synced_at: '2025-07-17T23:20:58+00:00'
+applications:
+- id: 2681
+  job_id: 103
+  created_at: '2025-07-17T18:05:58+00:00'
+  updated_at: '2025-07-17T23:20:58+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,19 @@
+candidate_id: 1933
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-11T03:39:14+00:00'
+justifications:
+  specificity: Generated example. Simulated load changes on a converter prototype.
+    I compared measurements with the circuit model and documented 50 test cases.
+input_hash: bd9fbb07
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/bd9fbb07.yaml
+at: '2025-10-11T03:39:14+00:00'
+model: simulated
+scores:
+  specificity: 8.1
+overall_score: 8.1
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I compared measurements with the circuit model and documented
+  50 test cases.

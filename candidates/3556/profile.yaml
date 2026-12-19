@@ -1,0 +1,28 @@
+id: 3556
+first_name: Max Demo
+last_name: Example-2556
+title: Power Electronics Engineer
+email: sample-2556@example.invalid
+company: Example Workshop 21
+skills:
+- Magnetics
+- Thermal analysis
+- SPICE
+- DC-DC
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 11
+synced_at: '2026-11-17T12:28:54+00:00'
+applications:
+- id: 4556
+  job_id: 103
+  created_at: '2026-11-11T06:47:54+00:00'
+  updated_at: '2026-11-17T12:28:54+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-17T12:28:54+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

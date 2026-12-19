@@ -1,0 +1,18 @@
+candidate_id: 1559
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-12T13:15:30+00:00'
+justifications:
+  ownership: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 23 test cases.
+input_hash: e2217f08
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/e2217f08.yaml
+at: '2025-06-12T13:15:30+00:00'
+model: simulated
+scores:
+  ownership: 8.3
+overall_score: 8.3
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 23 test cases.

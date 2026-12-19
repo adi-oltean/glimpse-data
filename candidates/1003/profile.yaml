@@ -1,24 +1,26 @@
 id: 1003
-first_name: Robin
-last_name: Example-03
+first_name: Morgan Demo
+last_name: Example-0003
 title: Power Electronics Engineer
-email: sample-03@example.invalid
-company: Example Workshop 4
+email: sample-0003@example.invalid
+company: Example Workshop 30
 skills:
+- GaN
 - SPICE
+- EMI
 - PCB
-- DC-DC
-headline: Simulated load changes on a converter prototype
+headline: Compared switching losses in two gate driver designs
 companies:
-- Example Workshop 4
+- Example Workshop 30
 schools:
-- Example Technical College 4
-synced_at: '2026-11-27T00:00:00+00:00'
+- Example Technical College 9
+synced_at: '2024-12-22T17:40:31+00:00'
 applications:
 - id: 2003
   job_id: 103
-  created_at: '2026-11-27T00:00:00+00:00'
-  updated_at: '2026-11-27T00:00:00+00:00'
-  stage_name: Review
+  created_at: '2024-12-19T08:12:31+00:00'
+  updated_at: '2024-12-22T17:40:31+00:00'
+  stage_name: Phone screen
   status: in_process
-tags: []
+tags:
+- synthetic

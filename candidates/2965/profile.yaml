@@ -1,0 +1,25 @@
+id: 2965
+first_name: Sam Demo
+last_name: Example-1965
+title: Power Electronics Engineer
+email: sample-1965@example.invalid
+company: Example Workshop 29
+skills:
+- GaN
+- DC-DC
+- PWM
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 29
+schools:
+- Example Technical College 8
+synced_at: '2026-09-27T01:05:31+00:00'
+applications:
+- id: 3965
+  job_id: 103
+  created_at: '2026-09-22T04:53:31+00:00'
+  updated_at: '2026-09-27T01:05:31+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 2436
+first_name: Remy Demo
+last_name: Example-1436
+title: Electrical Engineer
+email: sample-1436@example.invalid
+company: Example Works 28
+skills:
+- UART
+- SPI
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 28
+schools:
+- Example Technical College 22
+synced_at: '2026-04-03T07:51:58+00:00'
+applications:
+- id: 3436
+  job_id: 102
+  created_at: '2026-03-30T12:12:58+00:00'
+  updated_at: '2026-04-03T07:51:58+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

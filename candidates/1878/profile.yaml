@@ -1,0 +1,26 @@
+id: 1878
+first_name: Rowan Demo
+last_name: Example-0878
+title: Electrical Engineer
+email: sample-0878@example.invalid
+company: Example Studio 14
+skills:
+- UART
+- I2C
+- SystemVerilog
+- SPI
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 17
+synced_at: '2025-09-18T03:59:14+00:00'
+applications:
+- id: 2878
+  job_id: 102
+  created_at: '2025-09-16T12:46:14+00:00'
+  updated_at: '2025-09-18T03:59:14+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

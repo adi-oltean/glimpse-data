@@ -1,0 +1,27 @@
+id: 3710
+first_name: Taylor Demo
+last_name: Example-2710
+title: Software Engineer
+email: sample-2710@example.invalid
+company: Example Works 16
+skills:
+- PostgreSQL
+- Redis
+- SQL
+- Rust
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 16
+schools:
+- Example Technical College 8
+synced_at: '2026-11-27T18:35:41+00:00'
+applications:
+- id: 4710
+  job_id: 101
+  created_at: '2026-11-23T15:45:41+00:00'
+  updated_at: '2026-11-27T18:35:41+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

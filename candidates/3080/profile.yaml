@@ -1,0 +1,27 @@
+id: 3080
+first_name: Sky Demo
+last_name: Example-2080
+title: Software Engineer
+email: sample-2080@example.invalid
+company: Example Workshop 1
+skills:
+- Redis
+- PostgreSQL
+- Go
+- Python
+- Kubernetes
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 13
+synced_at: '2026-10-06T12:15:47+00:00'
+applications:
+- id: 4080
+  job_id: 101
+  created_at: '2026-10-02T02:39:47+00:00'
+  updated_at: '2026-10-06T12:15:47+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 1229
+first_name: Kai Demo
+last_name: Example-0229
+title: Software Engineer
+email: sample-0229@example.invalid
+company: Example Workshop 25
+skills:
+- Go
+- PostgreSQL
+- Rust
+- Kubernetes
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 25
+schools:
+- Example Technical College 12
+synced_at: '2025-02-26T09:28:00+00:00'
+applications:
+- id: 2229
+  job_id: 101
+  created_at: '2025-02-24T08:53:00+00:00'
+  updated_at: '2025-02-26T09:28:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-09-22T02:31:24+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-09-22T02:31:24+00:00'
+  hash: d417b1f3
+md:
+  ok: true
+  at: '2025-09-22T02:31:24+00:00'
+  hash: b4f0e6ab
+enrich:
+  ok: true
+  at: '2025-09-22T02:31:24+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-09-22T02:31:24+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 382daa0f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/382daa0f.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.8
+        overall_score: 3.8
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      screener-quality:
+        input_hash: 64c54570
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/64c54570.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          specificity: 1.0
+        overall_score: 1.0
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      advocate-work-history:
+        input_hash: 8bf101b5
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/8bf101b5.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          delivery: 4.2
+        overall_score: 4.2
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      advocate-education:
+        input_hash: 580ed2f1
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/580ed2f1.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          learning: 4.9
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      advocate-projects:
+        input_hash: 0585a940
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/0585a940.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          ownership: 3.5
+        overall_score: 3.5
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      composite-weighted-mean:
+        input_hash: b12962ee
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/b12962ee.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          mean: 3.48
+        overall_score: 3.48
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+      composite-llm-judge:
+        input_hash: b03f1acd
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/b03f1acd.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores:
+          fit: 3.2
+          smart: 2.8
+          hardworking: 3.2
+          trust: 2.5
+        overall_score: 3.2
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+        confidences:
+          fit: 0.65
+          smart: 0.64
+          hardworking: 0.74
+          trust: 0.73
+    score: 3.2
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-09-22T02:31:24+00:00'
+    score: 3.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 382daa0f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/382daa0f.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.8
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-09-22T02:31:24+00:00'
+    score: 3.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 382daa0f
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/382daa0f.yaml
+        at: '2025-09-22T02:31:24+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.8
+        brief: Simulated review for software-engineer. Implemented a rolling upgrade
+          check for batch workers. I profiled memory use at peak load and documented
+          32 test cases.
+index_hash: a037f3e1a9e6

@@ -1,0 +1,18 @@
+candidate_id: 2282
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-02-08T17:56:25+00:00'
+justifications:
+  role_fit: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 43 test cases.
+input_hash: 7af53196
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/7af53196.yaml
+at: '2026-02-08T17:56:25+00:00'
+model: simulated
+scores:
+  role_fit: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 43 test cases.

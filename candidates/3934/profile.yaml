@@ -1,0 +1,28 @@
+id: 3934
+first_name: Reese Demo
+last_name: Example-2934
+title: Power Electronics Engineer
+email: sample-2934@example.invalid
+company: Example Workshop 18
+skills:
+- PCB
+- EMI
+- Magnetics
+- GaN
+- DC-DC
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 24
+synced_at: '2026-12-13T10:52:37+00:00'
+applications:
+- id: 4934
+  job_id: 103
+  created_at: '2026-12-11T18:30:37+00:00'
+  updated_at: '2026-12-13T10:52:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

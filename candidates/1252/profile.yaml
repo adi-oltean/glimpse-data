@@ -1,0 +1,27 @@
+id: 1252
+first_name: Kai Demo
+last_name: Example-0252
+title: Power Electronics Engineer
+email: sample-0252@example.invalid
+company: Example Lab 22
+skills:
+- DC-DC
+- GaN
+- PWM
+- PCB
+- EMI
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 22
+schools:
+- Example Technical College 1
+synced_at: '2025-03-05T18:42:40+00:00'
+applications:
+- id: 2252
+  job_id: 103
+  created_at: '2025-03-03T14:30:40+00:00'
+  updated_at: '2025-03-05T18:42:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

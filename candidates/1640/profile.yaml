@@ -1,0 +1,28 @@
+id: 1640
+first_name: Casey Demo
+last_name: Example-0640
+title: Software Engineer
+email: sample-0640@example.invalid
+company: Example Studio 30
+skills:
+- Kubernetes
+- SQL
+- Go
+- Rust
+- Python
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 30
+schools:
+- Example Technical College 17
+synced_at: '2025-07-05T22:50:23+00:00'
+applications:
+- id: 2640
+  job_id: 101
+  created_at: '2025-07-05T17:28:23+00:00'
+  updated_at: '2025-07-05T22:50:23+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

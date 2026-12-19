@@ -1,0 +1,25 @@
+id: 1636
+first_name: Riley Demo
+last_name: Example-0636
+title: Power Electronics Engineer
+email: sample-0636@example.invalid
+company: Example Lab 9
+skills:
+- EMI
+- Thermal analysis
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 15
+synced_at: '2025-07-06T08:44:34+00:00'
+applications:
+- id: 2636
+  job_id: 103
+  created_at: '2025-07-04T04:59:34+00:00'
+  updated_at: '2025-07-06T08:44:34+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

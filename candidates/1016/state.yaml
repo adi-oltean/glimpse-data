@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-12-12T00:00:00+00:00'
+  at: '2024-12-29T14:28:59+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-12-12T00:00:00+00:00'
-  hash: 80bbcdd3
+  at: '2024-12-29T14:28:59+00:00'
+  hash: 9d2f539b
 md:
   ok: true
-  at: '2026-12-12T00:00:00+00:00'
-  hash: 0718066a
+  at: '2024-12-29T14:28:59+00:00'
+  hash: 88b90993
 enrich:
   ok: true
-  at: '2026-12-12T00:00:00+00:00'
+  at: '2024-12-29T14:28:59+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-12-12T00:00:00+00:00'
+    at: '2024-12-29T14:28:59+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 1a9fbb51
+        input_hash: 7e991690
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1a9fbb51.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7e991690.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores: &id001
-          role_fit: 6.8
-        overall_score: 6.8
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          role_fit: 7.8
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       screener-quality:
-        input_hash: 9641487a
+        input_hash: 5d3d8e0e
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/9641487a.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/5d3d8e0e.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          specificity: 5.7
-        overall_score: 5.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          specificity: 9.1
+        overall_score: 9.1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       advocate-work-history:
-        input_hash: 11ebfd00
+        input_hash: b528e829
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/11ebfd00.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/b528e829.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          delivery: 5.6
-        overall_score: 5.6
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          delivery: 6.8
+        overall_score: 6.8
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       advocate-education:
-        input_hash: a11236cf
+        input_hash: 842065cd
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/a11236cf.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/842065cd.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          learning: 6.2
-        overall_score: 6.2
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          learning: 9.9
+        overall_score: 9.9
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       advocate-projects:
-        input_hash: c4f27be1
+        input_hash: a3eea04e
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/c4f27be1.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/a3eea04e.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          ownership: 4.2
-        overall_score: 4.2
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          ownership: 4.9
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       composite-weighted-mean:
-        input_hash: b5edc4b0
+        input_hash: f2c9a146
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/b5edc4b0.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/f2c9a146.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          mean: 5.7
-        overall_score: 5.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          mean: 7.7
+        overall_score: 7.7
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
       composite-llm-judge:
-        input_hash: 6017a903
+        input_hash: 429c571b
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/6017a903.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/429c571b.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores:
-          fit: 5.7
-          smart: 5.5
-          hardworking: 6.5
-          trust: 4.5
-        overall_score: 5.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+          fit: 7.2
+          smart: 8.1
+          hardworking: 3.9
+          trust: 7.2
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
         confidences:
-          fit: 0.93
-          smart: 0.54
-          hardworking: 0.58
-          trust: 0.77
-    score: 5.7
-    tier: average
+          fit: 0.5
+          smart: 0.79
+          hardworking: 0.92
+          trust: 0.64
+    score: 7.2
+    tier: above_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-12-12T00:00:00+00:00'
-    score: 6.8
-    tier: average
+    at: '2024-12-29T14:28:59+00:00'
+    score: 7.8
+    tier: above_average
     agents:
       screener-fit:
-        input_hash: 1a9fbb51
+        input_hash: 7e991690
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1a9fbb51.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7e991690.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.8
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-12-12T00:00:00+00:00'
-    score: 6.8
-    tier: average
+    at: '2024-12-29T14:28:59+00:00'
+    score: 7.8
+    tier: above_average
     agents:
       screener-fit:
-        input_hash: 1a9fbb51
+        input_hash: 7e991690
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1a9fbb51.yaml
-        at: '2026-12-12T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7e991690.yaml
+        at: '2024-12-29T14:28:59+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.8
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 10 test cases.
-index_hash: ef04c31ec16d
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          16 test cases.
+index_hash: a39dcfcfb424

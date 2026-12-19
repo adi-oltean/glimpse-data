@@ -1,0 +1,18 @@
+candidate_id: 1394
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-04-18T20:30:49+00:00'
+justifications:
+  role_fit: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I profiled memory use at peak load and documented 17 test cases.
+input_hash: 7bef78bd
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/7bef78bd.yaml
+at: '2025-04-18T20:30:49+00:00'
+model: simulated
+scores:
+  role_fit: 6.9
+overall_score: 6.9
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 17 test cases.

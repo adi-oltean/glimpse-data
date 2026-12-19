@@ -1,0 +1,26 @@
+id: 3870
+first_name: Robin Demo
+last_name: Example-2870
+title: Electrical Engineer Intern
+email: sample-2870@example.invalid
+company: Example Workshop 3
+skills:
+- Verilog
+- SystemVerilog
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 15
+synced_at: '2026-12-13T21:26:21+00:00'
+applications:
+- id: 4870
+  job_id: 102
+  created_at: '2026-12-07T11:23:21+00:00'
+  updated_at: '2026-12-13T21:26:21+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,32 @@
+candidate_id: 3303
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-22T04:01:38+00:00'
+justifications:
+  fit: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 12 test cases.
+  smart: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 12 test cases.
+  hardworking: Generated example. Added a diagnostic port to a motor controller. I
+    captured traces on a logic analyzer and documented 12 test cases.
+  trust: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 12 test cases.
+input_hash: ef1971a0
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/ef1971a0.yaml
+at: '2026-10-22T04:01:38+00:00'
+model: simulated
+scores:
+  fit: 10
+  smart: 10
+  hardworking: 7.4
+  trust: 9.5
+overall_score: 10
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I captured traces on a logic analyzer and documented 12 test cases.
+confidences:
+  fit: 0.93
+  smart: 0.87
+  hardworking: 0.61
+  trust: 0.74

@@ -1,0 +1,19 @@
+candidate_id: 1976
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-22T16:03:17+00:00'
+justifications:
+  specificity: Generated example. Added expiry jitter to a cache for transit timetables.
+    I replayed traffic from a test harness and documented 57 test cases.
+input_hash: 8349c598
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/8349c598.yaml
+at: '2025-10-22T16:03:17+00:00'
+model: simulated
+scores:
+  specificity: 2.0
+overall_score: 2.0
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I replayed traffic from a test harness and documented 57 test
+  cases.

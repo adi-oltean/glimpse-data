@@ -1,0 +1,28 @@
+id: 2480
+first_name: Sam Demo
+last_name: Example-1480
+title: Software Engineer
+email: sample-1480@example.invalid
+company: Example Workshop 29
+skills:
+- PostgreSQL
+- TypeScript
+- Python
+- Redis
+- Rust
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 29
+schools:
+- Example Technical College 18
+synced_at: '2026-04-19T21:48:35+00:00'
+applications:
+- id: 3480
+  job_id: 101
+  created_at: '2026-04-14T05:56:35+00:00'
+  updated_at: '2026-04-19T21:48:35+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

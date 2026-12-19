@@ -1,0 +1,27 @@
+id: 3482
+first_name: Robin Demo
+last_name: Example-2482
+title: Software Engineer
+email: sample-2482@example.invalid
+company: Example Lab 24
+skills:
+- Rust
+- Go
+- TypeScript
+- Python
+- Kubernetes
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 24
+schools:
+- Example Technical College 2
+synced_at: '2026-11-11T19:48:43+00:00'
+applications:
+- id: 4482
+  job_id: 101
+  created_at: '2026-11-04T20:16:43+00:00'
+  updated_at: '2026-11-11T19:48:43+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

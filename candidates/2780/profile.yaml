@@ -1,0 +1,27 @@
+id: 2780
+first_name: Robin Demo
+last_name: Example-1780
+title: Software Engineer Intern
+email: sample-1780@example.invalid
+company: Example Works 8
+skills:
+- Python
+- PostgreSQL
+- Go
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 8
+schools:
+- Example Technical College 11
+synced_at: '2026-08-01T02:55:35+00:00'
+applications:
+- id: 3780
+  job_id: 101
+  created_at: '2026-07-31T22:09:35+00:00'
+  updated_at: '2026-08-01T02:55:35+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

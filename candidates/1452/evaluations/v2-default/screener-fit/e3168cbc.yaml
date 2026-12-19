@@ -1,0 +1,18 @@
+candidate_id: 1452
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-05-11T12:26:54+00:00'
+justifications:
+  role_fit: Generated example. Verified a packet arbiter under burst traffic. I captured
+    traces on a logic analyzer and documented 43 test cases.
+input_hash: e3168cbc
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/e3168cbc.yaml
+at: '2025-05-11T12:26:54+00:00'
+model: simulated
+scores:
+  role_fit: 8.2
+overall_score: 8.2
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I captured traces on a logic analyzer and documented 43 test cases.

@@ -1,0 +1,29 @@
+id: 2625
+first_name: Remy Demo
+last_name: Example-1625
+title: Electrical Engineer Intern
+email: sample-1625@example.invalid
+company: Example Works 5
+skills:
+- UART
+- FPGA
+- Verilog
+- SPI
+- I2C
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 5
+schools:
+- Example Technical College 10
+synced_at: '2026-06-04T13:40:50+00:00'
+applications:
+- id: 3625
+  job_id: 102
+  created_at: '2026-06-02T13:26:50+00:00'
+  updated_at: '2026-06-04T13:40:50+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 2225
+first_name: Jamie Demo
+last_name: Example-1225
+title: Software Engineer Intern
+email: sample-1225@example.invalid
+company: Example Works 15
+skills:
+- Kubernetes
+- SQL
+- Rust
+- Python
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 15
+schools:
+- Example Technical College 13
+synced_at: '2026-01-12T13:23:48+00:00'
+applications:
+- id: 3225
+  job_id: 101
+  created_at: '2026-01-10T18:28:48+00:00'
+  updated_at: '2026-01-12T13:23:48+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

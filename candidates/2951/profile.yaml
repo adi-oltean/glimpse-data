@@ -1,0 +1,26 @@
+id: 2951
+first_name: Drew Demo
+last_name: Example-1951
+title: Software Engineer
+email: sample-1951@example.invalid
+company: Example Studio 10
+skills:
+- Redis
+- Go
+- Rust
+- Kubernetes
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 13
+synced_at: '2026-09-27T01:47:06+00:00'
+applications:
+- id: 3951
+  job_id: 101
+  created_at: '2026-09-21T11:39:06+00:00'
+  updated_at: '2026-09-27T01:47:06+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

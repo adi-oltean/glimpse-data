@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-10-31T00:00:00+00:00'
+  at: '2024-12-27T03:54:43+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-10-31T00:00:00+00:00'
-  hash: c969f765
+  at: '2024-12-27T03:54:43+00:00'
+  hash: e0836bfa
 md:
   ok: true
-  at: '2026-10-31T00:00:00+00:00'
-  hash: 76ad667f
+  at: '2024-12-27T03:54:43+00:00'
+  hash: add6a935
 enrich:
   ok: true
-  at: '2026-10-31T00:00:00+00:00'
+  at: '2024-12-27T03:54:43+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-10-31T00:00:00+00:00'
+    at: '2024-12-27T03:54:43+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 114b509e
+        input_hash: 9ff107e5
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/114b509e.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/9ff107e5.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores: &id001
-          role_fit: 6.7
-        overall_score: 6.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          role_fit: 5.2
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       screener-quality:
-        input_hash: cd698501
+        input_hash: 9809847e
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/cd698501.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/9809847e.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          specificity: 6.4
-        overall_score: 6.4
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          specificity: 5.7
+        overall_score: 5.7
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       advocate-work-history:
-        input_hash: 83501b92
+        input_hash: 3e9f9f38
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/83501b92.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/3e9f9f38.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          delivery: 6.6
-        overall_score: 6.6
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          delivery: 8.3
+        overall_score: 8.3
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       advocate-education:
-        input_hash: 090cabda
+        input_hash: 7f454089
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/090cabda.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/7f454089.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          learning: 6.7
-        overall_score: 6.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          learning: 7.6
+        overall_score: 7.6
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       advocate-projects:
-        input_hash: a3513671
+        input_hash: e680c929
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/a3513671.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/e680c929.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          ownership: 4.7
-        overall_score: 4.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          ownership: 6.6
+        overall_score: 6.6
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       composite-weighted-mean:
-        input_hash: 73c17f4b
+        input_hash: 0fe6bd2c
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/73c17f4b.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/0fe6bd2c.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          mean: 6.22
-        overall_score: 6.22
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          mean: 6.68
+        overall_score: 6.68
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
       composite-llm-judge:
-        input_hash: cc7aa562
+        input_hash: f11a0346
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/cc7aa562.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/f11a0346.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores:
-          fit: 4.8
-          smart: 4.4
-          hardworking: 6.3
-          trust: 6.6
-        overall_score: 4.8
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          fit: 6.2
+          smart: 6.7
+          hardworking: 5.9
+          trust: 7.2
+        overall_score: 6.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
         confidences:
-          fit: 0.68
-          smart: 0.78
-          hardworking: 0.57
-          trust: 0.92
-    score: 4.8
-    tier: below_average
+          fit: 0.77
+          smart: 0.58
+          hardworking: 0.84
+          trust: 0.85
+    score: 6.2
+    tier: average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-10-31T00:00:00+00:00'
-    score: 6.7
+    at: '2024-12-27T03:54:43+00:00'
+    score: 5.2
     tier: average
     agents:
       screener-fit:
-        input_hash: 114b509e
+        input_hash: 9ff107e5
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/114b509e.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/9ff107e5.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-10-31T00:00:00+00:00'
-    score: 6.7
+    at: '2024-12-27T03:54:43+00:00'
+    score: 5.2
     tier: average
     agents:
       screener-fit:
-        input_hash: 114b509e
+        input_hash: 9ff107e5
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/114b509e.yaml
-        at: '2026-10-31T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/9ff107e5.yaml
+        at: '2024-12-27T03:54:43+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.7
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
-index_hash: 9fc631ee1c7d
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 48 test cases.
+index_hash: 6a3d298dd7c4

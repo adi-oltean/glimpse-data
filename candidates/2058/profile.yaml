@@ -1,0 +1,28 @@
+id: 2058
+first_name: Indigo Demo
+last_name: Example-1058
+title: Electrical Engineer
+email: sample-1058@example.invalid
+company: Example Lab 23
+skills:
+- FPGA
+- SystemVerilog
+- I2C
+- KiCad
+- VHDL
+- Verilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 4
+synced_at: '2025-11-15T02:15:46+00:00'
+applications:
+- id: 3058
+  job_id: 102
+  created_at: '2025-11-13T01:43:46+00:00'
+  updated_at: '2025-11-15T02:15:46+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

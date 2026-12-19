@@ -1,0 +1,26 @@
+id: 1973
+first_name: Casey Demo
+last_name: Example-0973
+title: Software Engineer
+email: sample-0973@example.invalid
+company: Example Works 6
+skills:
+- Rust
+- Go
+- TypeScript
+- Kubernetes
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 6
+schools:
+- Example Technical College 20
+synced_at: '2025-10-22T09:21:12+00:00'
+applications:
+- id: 2973
+  job_id: 101
+  created_at: '2025-10-16T22:24:12+00:00'
+  updated_at: '2025-10-22T09:21:12+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

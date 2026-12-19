@@ -1,0 +1,27 @@
+id: 1180
+first_name: Blair Demo
+last_name: Example-0180
+title: Power Electronics Engineer
+email: sample-0180@example.invalid
+company: Example Lab 10
+skills:
+- EMI
+- GaN
+- PWM
+- Thermal analysis
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 10
+schools:
+- Example Technical College 9
+synced_at: '2025-02-11T11:10:30+00:00'
+applications:
+- id: 2180
+  job_id: 103
+  created_at: '2025-02-11T07:57:30+00:00'
+  updated_at: '2025-02-11T11:10:30+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

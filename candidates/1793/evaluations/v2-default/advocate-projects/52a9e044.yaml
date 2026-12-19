@@ -1,0 +1,18 @@
+candidate_id: 1793
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-26T05:01:00+00:00'
+justifications:
+  ownership: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 50 test cases.
+input_hash: 52a9e044
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/52a9e044.yaml
+at: '2025-08-26T05:01:00+00:00'
+model: simulated
+scores:
+  ownership: 4.9
+overall_score: 4.9
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 50 test cases.

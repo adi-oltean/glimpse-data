@@ -1,0 +1,25 @@
+id: 3388
+first_name: Casey Demo
+last_name: Example-2388
+title: Power Electronics Engineer
+email: sample-2388@example.invalid
+company: Example Studio 24
+skills:
+- EMI
+- GaN
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 21
+synced_at: '2026-11-01T21:52:13+00:00'
+applications:
+- id: 4388
+  job_id: 103
+  created_at: '2026-10-27T05:42:13+00:00'
+  updated_at: '2026-11-01T21:52:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

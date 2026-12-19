@@ -1,0 +1,25 @@
+id: 2057
+first_name: Sky Demo
+last_name: Example-1057
+title: Software Engineer
+email: sample-1057@example.invalid
+company: Example Studio 10
+skills:
+- Kubernetes
+- Go
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 1
+synced_at: '2025-11-13T07:12:25+00:00'
+applications:
+- id: 3057
+  job_id: 101
+  created_at: '2025-11-12T18:01:25+00:00'
+  updated_at: '2025-11-13T07:12:25+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

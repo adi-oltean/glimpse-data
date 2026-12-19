@@ -1,0 +1,29 @@
+id: 3555
+first_name: Alex Demo
+last_name: Example-2555
+title: Electrical Engineer Intern
+email: sample-2555@example.invalid
+company: Example Workshop 20
+skills:
+- I2C
+- VHDL
+- SystemVerilog
+- FPGA
+- UART
+- Verilog
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Workshop 20
+schools:
+- Example Technical College 9
+synced_at: '2026-11-13T05:15:53+00:00'
+applications:
+- id: 4555
+  job_id: 102
+  created_at: '2026-11-11T03:05:53+00:00'
+  updated_at: '2026-11-13T05:15:53+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

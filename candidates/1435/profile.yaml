@@ -1,0 +1,27 @@
+id: 1435
+first_name: Alex Demo
+last_name: Example-0435
+title: Power Electronics Engineer
+email: sample-0435@example.invalid
+company: Example Works 28
+skills:
+- DC-DC
+- PCB
+- EMI
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 28
+schools:
+- Example Technical College 10
+synced_at: '2025-05-05T04:02:11+00:00'
+applications:
+- id: 2435
+  job_id: 103
+  created_at: '2025-05-02T18:53:11+00:00'
+  updated_at: '2025-05-05T04:02:11+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-05-05T04:02:11+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

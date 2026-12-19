@@ -1,0 +1,19 @@
+candidate_id: 3660
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-21T02:08:06+00:00'
+justifications:
+  specificity: Generated example. Traced intermittent reads to a chip-select timing
+    error. I compared timing against a reference board and documented 13 test cases.
+input_hash: 2d807c78
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/2d807c78.yaml
+at: '2026-11-21T02:08:06+00:00'
+model: simulated
+scores:
+  specificity: 7.8
+overall_score: 7.8
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I compared timing against a reference board and documented 13 test
+  cases.

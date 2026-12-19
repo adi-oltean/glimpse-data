@@ -1,0 +1,25 @@
+id: 1529
+first_name: Avery Demo
+last_name: Example-0529
+title: Software Engineer
+email: sample-0529@example.invalid
+company: Example Lab 21
+skills:
+- TypeScript
+- PostgreSQL
+- SQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 21
+schools:
+- Example Technical College 13
+synced_at: '2025-06-04T14:21:31+00:00'
+applications:
+- id: 2529
+  job_id: 101
+  created_at: '2025-06-01T15:49:31+00:00'
+  updated_at: '2025-06-04T14:21:31+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

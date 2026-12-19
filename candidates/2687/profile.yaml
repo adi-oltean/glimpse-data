@@ -1,0 +1,26 @@
+id: 2687
+first_name: Alex Demo
+last_name: Example-1687
+title: Software Engineer
+email: sample-1687@example.invalid
+company: Example Works 9
+skills:
+- SQL
+- PostgreSQL
+- Kubernetes
+- Go
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 9
+schools:
+- Example Technical College 7
+synced_at: '2026-06-29T05:59:07+00:00'
+applications:
+- id: 3687
+  job_id: 101
+  created_at: '2026-06-28T23:46:07+00:00'
+  updated_at: '2026-06-29T05:59:07+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

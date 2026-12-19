@@ -1,0 +1,27 @@
+id: 3690
+first_name: Ash Demo
+last_name: Example-2690
+title: Electrical Engineer
+email: sample-2690@example.invalid
+company: Example Studio 29
+skills:
+- SPI
+- SystemVerilog
+- KiCad
+- FPGA
+- VHDL
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Studio 29
+schools:
+- Example Technical College 24
+synced_at: '2026-11-25T01:46:03+00:00'
+applications:
+- id: 4690
+  job_id: 102
+  created_at: '2026-11-21T18:04:03+00:00'
+  updated_at: '2026-11-25T01:46:03+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

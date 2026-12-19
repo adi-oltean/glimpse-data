@@ -1,0 +1,26 @@
+id: 3337
+first_name: Alex Demo
+last_name: Example-2337
+title: Power Electronics Engineer
+email: sample-2337@example.invalid
+company: Example Studio 24
+skills:
+- SPICE
+- PCB
+- EMI
+- Magnetics
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 14
+synced_at: '2026-10-30T20:06:47+00:00'
+applications:
+- id: 4337
+  job_id: 103
+  created_at: '2026-10-24T00:39:47+00:00'
+  updated_at: '2026-10-30T20:06:47+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

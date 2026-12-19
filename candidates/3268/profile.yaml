@@ -1,0 +1,29 @@
+id: 3268
+first_name: Eden Demo
+last_name: Example-2268
+title: Power Electronics Engineer
+email: sample-2268@example.invalid
+company: Example Workshop 28
+skills:
+- EMI
+- GaN
+- DC-DC
+- PWM
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 8
+synced_at: '2026-10-20T16:13:17+00:00'
+applications:
+- id: 4268
+  job_id: 103
+  created_at: '2026-10-18T15:19:17+00:00'
+  updated_at: '2026-10-20T16:13:17+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-20T16:13:17+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

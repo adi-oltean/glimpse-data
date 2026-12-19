@@ -1,0 +1,18 @@
+candidate_id: 2889
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-13T10:05:44+00:00'
+justifications:
+  specificity: Generated example. Verified a packet arbiter under burst traffic. I
+    tested the interface at multiple clock rates and documented 59 test cases.
+input_hash: 5115141d
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/5115141d.yaml
+at: '2026-09-13T10:05:44+00:00'
+model: simulated
+scores:
+  specificity: 6.0
+overall_score: 6.0
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I tested the interface at multiple clock rates and documented 59 test cases.

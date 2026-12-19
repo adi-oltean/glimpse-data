@@ -1,0 +1,19 @@
+candidate_id: 3421
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-05T20:54:32+00:00'
+justifications:
+  mean: Generated example. Compared switching losses in two gate driver designs. I
+    recorded thermal images at full load and documented 32 test cases.
+input_hash: ca987566
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/ca987566.yaml
+at: '2026-11-05T20:54:32+00:00'
+model: simulated
+scores:
+  mean: 5.32
+overall_score: 5.32
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I recorded thermal images at full load and documented 32
+  test cases.

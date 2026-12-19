@@ -1,0 +1,18 @@
+candidate_id: 3200
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-11T17:30:42+00:00'
+justifications:
+  delivery: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 11 test cases.
+input_hash: eadbbb16
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/eadbbb16.yaml
+at: '2026-10-11T17:30:42+00:00'
+model: simulated
+scores:
+  delivery: 5.6
+overall_score: 5.6
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 11 test cases.

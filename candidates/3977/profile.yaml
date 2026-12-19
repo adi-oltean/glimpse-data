@@ -1,0 +1,26 @@
+id: 3977
+first_name: Sam Demo
+last_name: Example-2977
+title: Software Engineer
+email: sample-2977@example.invalid
+company: Example Workshop 32
+skills:
+- Kubernetes
+- PostgreSQL
+- Redis
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 1
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4977
+  job_id: 101
+  created_at: '2026-12-15T17:08:49+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2426
+first_name: Drew Demo
+last_name: Example-1426
+title: Software Engineer
+email: sample-1426@example.invalid
+company: Example Lab 29
+skills:
+- Kubernetes
+- Python
+- PostgreSQL
+- Rust
+- Go
+- SQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 29
+schools:
+- Example Technical College 22
+synced_at: '2026-04-01T11:42:03+00:00'
+applications:
+- id: 3426
+  job_id: 101
+  created_at: '2026-03-26T06:51:03+00:00'
+  updated_at: '2026-04-01T11:42:03+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

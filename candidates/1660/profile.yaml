@@ -1,0 +1,26 @@
+id: 1660
+first_name: Jamie Demo
+last_name: Example-0660
+title: Power Electronics Engineer
+email: sample-0660@example.invalid
+company: Example Studio 21
+skills:
+- DC-DC
+- PWM
+- Magnetics
+- GaN
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 16
+synced_at: '2025-07-17T05:19:24+00:00'
+applications:
+- id: 2660
+  job_id: 103
+  created_at: '2025-07-12T02:15:24+00:00'
+  updated_at: '2025-07-17T05:19:24+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

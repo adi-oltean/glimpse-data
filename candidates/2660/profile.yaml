@@ -1,0 +1,27 @@
+id: 2660
+first_name: Taylor Demo
+last_name: Example-1660
+title: Software Engineer
+email: sample-1660@example.invalid
+company: Example Lab 18
+skills:
+- PostgreSQL
+- Rust
+- TypeScript
+- Python
+- Redis
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 2
+synced_at: '2026-06-16T06:59:13+00:00'
+applications:
+- id: 3660
+  job_id: 101
+  created_at: '2026-06-15T13:17:13+00:00'
+  updated_at: '2026-06-16T06:59:13+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

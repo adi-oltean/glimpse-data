@@ -1,0 +1,28 @@
+id: 3566
+first_name: Quinn Demo
+last_name: Example-2566
+title: Software Engineer
+email: sample-2566@example.invalid
+company: Example Lab 32
+skills:
+- TypeScript
+- SQL
+- PostgreSQL
+- Kubernetes
+- Python
+- Go
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 16
+synced_at: '2026-11-12T10:35:52+00:00'
+applications:
+- id: 4566
+  job_id: 101
+  created_at: '2026-11-11T22:51:52+00:00'
+  updated_at: '2026-11-12T10:35:52+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

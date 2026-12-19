@@ -1,0 +1,19 @@
+candidate_id: 3131
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-09T15:42:47+00:00'
+justifications:
+  mean: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 18 test cases.
+input_hash: cef1a14f
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/cef1a14f.yaml
+at: '2026-10-09T15:42:47+00:00'
+model: simulated
+scores:
+  mean: 5.0
+overall_score: 5.0
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I replayed traffic from a test harness and documented 18 test
+  cases.

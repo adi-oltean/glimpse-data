@@ -1,0 +1,18 @@
+candidate_id: 2651
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-06-14T01:17:16+00:00'
+justifications:
+  mean: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I added regression tests for edge cases and documented 29 test cases.
+input_hash: 28dcd329
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/28dcd329.yaml
+at: '2026-06-14T01:17:16+00:00'
+model: simulated
+scores:
+  mean: 4.62
+overall_score: 4.62
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 29 test cases.

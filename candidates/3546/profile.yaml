@@ -1,0 +1,29 @@
+id: 3546
+first_name: Riley Demo
+last_name: Example-2546
+title: Electrical Engineer Intern
+email: sample-2546@example.invalid
+company: Example Workshop 4
+skills:
+- SPI
+- KiCad
+- Verilog
+- I2C
+- VHDL
+- SystemVerilog
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 15
+synced_at: '2026-11-15T19:19:09+00:00'
+applications:
+- id: 4546
+  job_id: 102
+  created_at: '2026-11-10T05:50:09+00:00'
+  updated_at: '2026-11-15T19:19:09+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 2860
+first_name: Sage Demo
+last_name: Example-1860
+title: Power Electronics Engineer
+email: sample-1860@example.invalid
+company: Example Studio 12
+skills:
+- PCB
+- SPICE
+- Magnetics
+- EMI
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Studio 12
+schools:
+- Example Technical College 8
+synced_at: '2026-08-29T09:47:57+00:00'
+applications:
+- id: 3860
+  job_id: 103
+  created_at: '2026-08-29T04:49:57+00:00'
+  updated_at: '2026-08-29T09:47:57+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3979
+first_name: Max Demo
+last_name: Example-2979
+title: Power Electronics Engineer
+email: sample-2979@example.invalid
+company: Example Workshop 28
+skills:
+- EMI
+- GaN
+- Magnetics
+- SPICE
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 1
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4979
+  job_id: 103
+  created_at: '2026-12-16T05:48:10+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-18T00:00:00+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

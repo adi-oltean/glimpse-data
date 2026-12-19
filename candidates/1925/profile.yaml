@@ -1,0 +1,27 @@
+id: 1925
+first_name: Alex Demo
+last_name: Example-0925
+title: Software Engineer
+email: sample-0925@example.invalid
+company: Example Lab 8
+skills:
+- Kubernetes
+- PostgreSQL
+- Python
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 11
+synced_at: '2025-10-09T09:26:48+00:00'
+applications:
+- id: 2925
+  job_id: 101
+  created_at: '2025-10-03T17:43:48+00:00'
+  updated_at: '2025-10-09T09:26:48+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-10-09T09:26:48+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

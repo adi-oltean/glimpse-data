@@ -1,0 +1,27 @@
+id: 3743
+first_name: Sky Demo
+last_name: Example-2743
+title: Software Engineer
+email: sample-2743@example.invalid
+company: Example Studio 19
+skills:
+- Go
+- SQL
+- Rust
+- TypeScript
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Studio 19
+schools:
+- Example Technical College 20
+synced_at: '2026-11-29T17:15:20+00:00'
+applications:
+- id: 4743
+  job_id: 101
+  created_at: '2026-11-27T05:46:20+00:00'
+  updated_at: '2026-11-29T17:15:20+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

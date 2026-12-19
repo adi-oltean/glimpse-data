@@ -1,0 +1,32 @@
+candidate_id: 1802
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-08-30T07:03:50+00:00'
+justifications:
+  fit: Generated example. Built a keyboard-accessible incident dashboard. I replayed
+    traffic from a test harness and documented 41 test cases.
+  smart: Generated example. Built a keyboard-accessible incident dashboard. I replayed
+    traffic from a test harness and documented 41 test cases.
+  hardworking: Generated example. Built a keyboard-accessible incident dashboard.
+    I replayed traffic from a test harness and documented 41 test cases.
+  trust: Generated example. Built a keyboard-accessible incident dashboard. I replayed
+    traffic from a test harness and documented 41 test cases.
+input_hash: 552df8f8
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/552df8f8.yaml
+at: '2025-08-30T07:03:50+00:00'
+model: simulated
+scores:
+  fit: 9.2
+  smart: 7.8
+  hardworking: 10
+  trust: 8.8
+overall_score: 9.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I replayed traffic from a test harness and documented 41 test cases.
+confidences:
+  fit: 0.5
+  smart: 0.71
+  hardworking: 0.53
+  trust: 0.53

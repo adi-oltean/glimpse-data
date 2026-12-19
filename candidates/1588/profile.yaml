@@ -1,0 +1,27 @@
+id: 1588
+first_name: Parker Demo
+last_name: Example-0588
+title: Power Electronics Engineer
+email: sample-0588@example.invalid
+company: Example Lab 17
+skills:
+- EMI
+- Magnetics
+- Thermal analysis
+- DC-DC
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 16
+synced_at: '2025-06-25T18:18:44+00:00'
+applications:
+- id: 2588
+  job_id: 103
+  created_at: '2025-06-20T10:53:44+00:00'
+  updated_at: '2025-06-25T18:18:44+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

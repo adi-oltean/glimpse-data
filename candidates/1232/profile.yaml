@@ -1,0 +1,26 @@
+id: 1232
+first_name: Casey Demo
+last_name: Example-0232
+title: Software Engineer
+email: sample-0232@example.invalid
+company: Example Studio 31
+skills:
+- TypeScript
+- Go
+- Rust
+- PostgreSQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 31
+schools:
+- Example Technical College 8
+synced_at: '2025-02-27T11:25:14+00:00'
+applications:
+- id: 2232
+  job_id: 101
+  created_at: '2025-02-24T22:54:14+00:00'
+  updated_at: '2025-02-27T11:25:14+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

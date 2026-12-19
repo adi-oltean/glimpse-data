@@ -1,0 +1,31 @@
+id: 1764
+first_name: Quinn Demo
+last_name: Example-0764
+title: Electrical Engineer Intern
+email: sample-0764@example.invalid
+company: Example Workshop 1
+skills:
+- Verilog
+- FPGA
+- SPI
+- I2C
+- UART
+- VHDL
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 21
+synced_at: '2025-08-15T05:38:59+00:00'
+applications:
+- id: 2764
+  job_id: 102
+  created_at: '2025-08-11T02:26:59+00:00'
+  updated_at: '2025-08-15T05:38:59+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-08-15T05:38:59+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

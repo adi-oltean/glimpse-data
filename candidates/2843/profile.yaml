@@ -1,0 +1,26 @@
+id: 2843
+first_name: Cedar Demo
+last_name: Example-1843
+title: Software Engineer
+email: sample-1843@example.invalid
+company: Example Workshop 9
+skills:
+- PostgreSQL
+- Redis
+- SQL
+- Rust
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 9
+schools:
+- Example Technical College 7
+synced_at: '2026-08-27T23:10:34+00:00'
+applications:
+- id: 3843
+  job_id: 101
+  created_at: '2026-08-23T17:13:34+00:00'
+  updated_at: '2026-08-27T23:10:34+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3376
+first_name: Avery Demo
+last_name: Example-2376
+title: Power Electronics Engineer
+email: sample-2376@example.invalid
+company: Example Lab 7
+skills:
+- Thermal analysis
+- Magnetics
+- PWM
+- PCB
+- GaN
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 23
+synced_at: '2026-10-31T05:18:10+00:00'
+applications:
+- id: 4376
+  job_id: 103
+  created_at: '2026-10-26T11:57:10+00:00'
+  updated_at: '2026-10-31T05:18:10+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-31T05:18:10+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

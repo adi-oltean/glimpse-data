@@ -1,0 +1,27 @@
+id: 1753
+first_name: Jamie Demo
+last_name: Example-0753
+title: Power Electronics Engineer Intern
+email: sample-0753@example.invalid
+company: Example Lab 7
+skills:
+- DC-DC
+- GaN
+- Thermal analysis
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 3
+synced_at: '2025-08-15T12:18:02+00:00'
+applications:
+- id: 2753
+  job_id: 103
+  created_at: '2025-08-09T08:03:02+00:00'
+  updated_at: '2025-08-15T12:18:02+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

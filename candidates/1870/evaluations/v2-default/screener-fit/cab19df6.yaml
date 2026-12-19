@@ -1,0 +1,18 @@
+candidate_id: 1870
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-09-17T01:42:02+00:00'
+justifications:
+  role_fit: Generated example. Rerouted the high-current loop of a battery charger.
+    I swept the input voltage and documented 7 test cases.
+input_hash: cab19df6
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/cab19df6.yaml
+at: '2025-09-17T01:42:02+00:00'
+model: simulated
+scores:
+  role_fit: 8.7
+overall_score: 8.7
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I swept the input voltage and documented 7 test cases.

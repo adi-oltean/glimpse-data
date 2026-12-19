@@ -1,0 +1,29 @@
+id: 1191
+first_name: Kai Demo
+last_name: Example-0191
+title: Electrical Engineer Intern
+email: sample-0191@example.invalid
+company: Example Workshop 1
+skills:
+- Verilog
+- VHDL
+- FPGA
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 17
+synced_at: '2025-02-17T07:32:15+00:00'
+applications:
+- id: 2191
+  job_id: 102
+  created_at: '2025-02-15T22:49:15+00:00'
+  updated_at: '2025-02-17T07:32:15+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-02-17T07:32:15+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

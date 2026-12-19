@@ -1,0 +1,31 @@
+id: 2733
+first_name: River Demo
+last_name: Example-1733
+title: Electrical Engineer Intern
+email: sample-1733@example.invalid
+company: Example Lab 22
+skills:
+- FPGA
+- UART
+- I2C
+- SPI
+- KiCad
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 22
+schools:
+- Example Technical College 8
+synced_at: '2026-07-11T14:51:48+00:00'
+applications:
+- id: 3733
+  job_id: 102
+  created_at: '2026-07-11T04:50:48+00:00'
+  updated_at: '2026-07-11T14:51:48+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-07-11T14:51:48+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

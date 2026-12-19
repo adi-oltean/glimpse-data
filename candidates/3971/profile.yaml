@@ -1,0 +1,27 @@
+id: 3971
+first_name: Reese Demo
+last_name: Example-2971
+title: Software Engineer
+email: sample-2971@example.invalid
+company: Example Works 2
+skills:
+- Redis
+- Rust
+- Go
+- TypeScript
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Works 2
+schools:
+- Example Technical College 9
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4971
+  job_id: 101
+  created_at: '2026-12-15T02:31:47+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

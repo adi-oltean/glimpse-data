@@ -1,0 +1,27 @@
+id: 2811
+first_name: Morgan Demo
+last_name: Example-1811
+title: Electrical Engineer
+email: sample-1811@example.invalid
+company: Example Works 11
+skills:
+- KiCad
+- FPGA
+- Verilog
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 11
+schools:
+- Example Technical College 6
+synced_at: '2026-08-19T09:49:44+00:00'
+applications:
+- id: 3811
+  job_id: 102
+  created_at: '2026-08-12T16:38:44+00:00'
+  updated_at: '2026-08-19T09:49:44+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-08-19T09:49:44+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

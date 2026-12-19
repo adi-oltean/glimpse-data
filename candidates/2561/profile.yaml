@@ -1,0 +1,29 @@
+id: 2561
+first_name: Rowan Demo
+last_name: Example-1561
+title: Software Engineer
+email: sample-1561@example.invalid
+company: Example Lab 9
+skills:
+- Kubernetes
+- PostgreSQL
+- TypeScript
+- Redis
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 1
+synced_at: '2026-05-14T05:35:00+00:00'
+applications:
+- id: 3561
+  job_id: 101
+  created_at: '2026-05-12T05:03:00+00:00'
+  updated_at: '2026-05-14T05:35:00+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-05-14T05:35:00+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

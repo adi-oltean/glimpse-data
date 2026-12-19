@@ -1,0 +1,26 @@
+id: 1355
+first_name: Sunny Demo
+last_name: Example-0355
+title: Software Engineer
+email: sample-0355@example.invalid
+company: Example Works 30
+skills:
+- Redis
+- SQL
+- Rust
+- Python
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Works 30
+schools:
+- Example Technical College 23
+synced_at: '2025-04-08T06:55:02+00:00'
+applications:
+- id: 2355
+  job_id: 101
+  created_at: '2025-04-04T14:59:02+00:00'
+  updated_at: '2025-04-08T06:55:02+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

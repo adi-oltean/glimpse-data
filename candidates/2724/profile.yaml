@@ -1,0 +1,29 @@
+id: 2724
+first_name: Kai Demo
+last_name: Example-1724
+title: Electrical Engineer Intern
+email: sample-1724@example.invalid
+company: Example Lab 1
+skills:
+- Verilog
+- I2C
+- KiCad
+- SystemVerilog
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 3
+synced_at: '2026-07-15T00:25:04+00:00'
+applications:
+- id: 3724
+  job_id: 102
+  created_at: '2026-07-09T18:50:04+00:00'
+  updated_at: '2026-07-15T00:25:04+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-07-15T00:25:04+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

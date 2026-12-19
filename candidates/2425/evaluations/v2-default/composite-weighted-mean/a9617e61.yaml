@@ -1,0 +1,18 @@
+candidate_id: 2425
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-28T18:39:18+00:00'
+justifications:
+  mean: Generated example. Simulated load changes on a converter prototype. I swept
+    the input voltage and documented 12 test cases.
+input_hash: a9617e61
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/a9617e61.yaml
+at: '2026-03-28T18:39:18+00:00'
+model: simulated
+scores:
+  mean: 6.96
+overall_score: 6.96
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I swept the input voltage and documented 12 test cases.

@@ -1,0 +1,27 @@
+id: 1480
+first_name: Robin Demo
+last_name: Example-0480
+title: Power Electronics Engineer
+email: sample-0480@example.invalid
+company: Example Workshop 28
+skills:
+- DC-DC
+- EMI
+- GaN
+- PCB
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 1
+synced_at: '2025-05-19T20:14:10+00:00'
+applications:
+- id: 2480
+  job_id: 103
+  created_at: '2025-05-13T10:07:10+00:00'
+  updated_at: '2025-05-19T20:14:10+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

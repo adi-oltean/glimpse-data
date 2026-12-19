@@ -1,0 +1,27 @@
+id: 3431
+first_name: Eden Demo
+last_name: Example-2431
+title: Software Engineer
+email: sample-2431@example.invalid
+company: Example Works 29
+skills:
+- Kubernetes
+- TypeScript
+- Python
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 29
+schools:
+- Example Technical College 18
+synced_at: '2026-11-04T04:27:17+00:00'
+applications:
+- id: 4431
+  job_id: 101
+  created_at: '2026-10-30T14:10:17+00:00'
+  updated_at: '2026-11-04T04:27:17+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-04T04:27:17+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

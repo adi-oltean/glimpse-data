@@ -1,0 +1,28 @@
+id: 3738
+first_name: Casey Demo
+last_name: Example-2738
+title: Electrical Engineer Intern
+email: sample-2738@example.invalid
+company: Example Workshop 26
+skills:
+- KiCad
+- I2C
+- SPI
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 7
+synced_at: '2026-12-01T13:05:00+00:00'
+applications:
+- id: 4738
+  job_id: 102
+  created_at: '2026-11-26T12:48:00+00:00'
+  updated_at: '2026-12-01T13:05:00+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-12-01T13:05:00+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

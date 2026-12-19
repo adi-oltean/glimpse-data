@@ -1,0 +1,18 @@
+candidate_id: 1812
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-28T17:44:50+00:00'
+justifications:
+  learning: Generated example. Added a diagnostic port to a motor controller. I compared
+    timing against a reference board and documented 55 test cases.
+input_hash: a4386331
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/a4386331.yaml
+at: '2025-08-28T17:44:50+00:00'
+model: simulated
+scores:
+  learning: 4.4
+overall_score: 4.4
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I compared timing against a reference board and documented 55 test cases.

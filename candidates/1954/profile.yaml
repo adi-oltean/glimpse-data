@@ -1,0 +1,29 @@
+id: 1954
+first_name: Remy Demo
+last_name: Example-0954
+title: Power Electronics Engineer Intern
+email: sample-0954@example.invalid
+company: Example Works 4
+skills:
+- EMI
+- PCB
+- GaN
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 4
+schools:
+- Example Technical College 23
+synced_at: '2025-10-12T17:20:15+00:00'
+applications:
+- id: 2954
+  job_id: 103
+  created_at: '2025-10-10T22:00:15+00:00'
+  updated_at: '2025-10-12T17:20:15+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-10-12T17:20:15+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

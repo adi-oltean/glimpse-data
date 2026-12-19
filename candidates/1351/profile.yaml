@@ -1,0 +1,28 @@
+id: 1351
+first_name: Morgan Demo
+last_name: Example-0351
+title: Power Electronics Engineer
+email: sample-0351@example.invalid
+company: Example Workshop 17
+skills:
+- EMI
+- GaN
+- PCB
+- SPICE
+- PWM
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 17
+schools:
+- Example Technical College 23
+synced_at: '2025-04-07T06:42:47+00:00'
+applications:
+- id: 2351
+  job_id: 103
+  created_at: '2025-04-04T06:04:47+00:00'
+  updated_at: '2025-04-07T06:42:47+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 1163
+first_name: Riley Demo
+last_name: Example-0163
+title: Software Engineer
+email: sample-0163@example.invalid
+company: Example Works 29
+skills:
+- Go
+- Python
+- SQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 29
+schools:
+- Example Technical College 5
+synced_at: '2025-02-09T14:51:36+00:00'
+applications:
+- id: 2163
+  job_id: 101
+  created_at: '2025-02-08T06:00:36+00:00'
+  updated_at: '2025-02-09T14:51:36+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-02-09T14:51:36+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

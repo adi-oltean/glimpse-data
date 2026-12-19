@@ -1,0 +1,29 @@
+id: 2429
+first_name: Sam Demo
+last_name: Example-1429
+title: Software Engineer
+email: sample-1429@example.invalid
+company: Example Workshop 4
+skills:
+- Python
+- SQL
+- Rust
+- Kubernetes
+- PostgreSQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 17
+synced_at: '2026-04-01T21:01:50+00:00'
+applications:
+- id: 3429
+  job_id: 101
+  created_at: '2026-03-28T02:28:50+00:00'
+  updated_at: '2026-04-01T21:01:50+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-04-01T21:01:50+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

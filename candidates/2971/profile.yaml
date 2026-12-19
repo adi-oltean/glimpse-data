@@ -1,0 +1,29 @@
+id: 2971
+first_name: Sunny Demo
+last_name: Example-1971
+title: Power Electronics Engineer Intern
+email: sample-1971@example.invalid
+company: Example Lab 15
+skills:
+- DC-DC
+- GaN
+- Magnetics
+- EMI
+- Thermal analysis
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 15
+schools:
+- Example Technical College 12
+synced_at: '2026-09-27T20:57:07+00:00'
+applications:
+- id: 3971
+  job_id: 103
+  created_at: '2026-09-22T21:58:07+00:00'
+  updated_at: '2026-09-27T20:57:07+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

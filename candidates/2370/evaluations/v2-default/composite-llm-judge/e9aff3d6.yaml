@@ -1,0 +1,32 @@
+candidate_id: 2370
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-09T06:44:46+00:00'
+justifications:
+  fit: Generated example. Implemented a clock-domain crossing monitor. I tested the
+    interface at multiple clock rates and documented 26 test cases.
+  smart: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 26 test cases.
+  hardworking: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 26 test cases.
+  trust: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 26 test cases.
+input_hash: e9aff3d6
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e9aff3d6.yaml
+at: '2026-03-09T06:44:46+00:00'
+model: simulated
+scores:
+  fit: 4.6
+  smart: 6.8
+  hardworking: 8.6
+  trust: 3.4
+overall_score: 4.6
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I tested the interface at multiple clock rates and documented 26 test cases.
+confidences:
+  fit: 0.92
+  smart: 0.65
+  hardworking: 0.6
+  trust: 0.56

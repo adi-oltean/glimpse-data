@@ -1,0 +1,18 @@
+candidate_id: 1316
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-03-28T04:21:03+00:00'
+justifications:
+  learning: Generated example. Built a replay tool for delayed queue messages. I added
+    regression tests for edge cases and documented 48 test cases.
+input_hash: 01fec09e
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/01fec09e.yaml
+at: '2025-03-28T04:21:03+00:00'
+model: simulated
+scores:
+  learning: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I added regression tests for edge cases and documented 48 test cases.

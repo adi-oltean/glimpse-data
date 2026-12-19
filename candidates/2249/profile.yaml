@@ -1,0 +1,25 @@
+id: 2249
+first_name: Kai Demo
+last_name: Example-1249
+title: Software Engineer
+email: sample-1249@example.invalid
+company: Example Works 30
+skills:
+- PostgreSQL
+- Redis
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 30
+schools:
+- Example Technical College 6
+synced_at: '2026-01-24T03:24:43+00:00'
+applications:
+- id: 3249
+  job_id: 101
+  created_at: '2026-01-19T21:20:43+00:00'
+  updated_at: '2026-01-24T03:24:43+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

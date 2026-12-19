@@ -1,0 +1,25 @@
+id: 3403
+first_name: Remy Demo
+last_name: Example-2403
+title: Power Electronics Engineer
+email: sample-2403@example.invalid
+company: Example Lab 27
+skills:
+- EMI
+- Thermal analysis
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 27
+schools:
+- Example Technical College 22
+synced_at: '2026-11-01T11:20:15+00:00'
+applications:
+- id: 4403
+  job_id: 103
+  created_at: '2026-10-28T11:54:15+00:00'
+  updated_at: '2026-11-01T11:20:15+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

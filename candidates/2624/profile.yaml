@@ -1,0 +1,28 @@
+id: 2624
+first_name: Sunny Demo
+last_name: Example-1624
+title: Software Engineer
+email: sample-1624@example.invalid
+company: Example Studio 16
+skills:
+- Redis
+- Rust
+- PostgreSQL
+- TypeScript
+- Kubernetes
+- SQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 3
+synced_at: '2026-06-07T03:36:52+00:00'
+applications:
+- id: 3624
+  job_id: 101
+  created_at: '2026-06-02T12:22:52+00:00'
+  updated_at: '2026-06-07T03:36:52+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

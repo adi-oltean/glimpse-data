@@ -1,0 +1,29 @@
+id: 3395
+first_name: Lee Demo
+last_name: Example-2395
+title: Software Engineer
+email: sample-2395@example.invalid
+company: Example Lab 1
+skills:
+- Rust
+- TypeScript
+- SQL
+- PostgreSQL
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 6
+synced_at: '2026-10-29T12:10:49+00:00'
+applications:
+- id: 4395
+  job_id: 101
+  created_at: '2026-10-27T19:31:49+00:00'
+  updated_at: '2026-10-29T12:10:49+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-29T12:10:49+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

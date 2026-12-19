@@ -1,0 +1,18 @@
+candidate_id: 1583
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-23T22:34:27+00:00'
+justifications:
+  ownership: Generated example. Created a streaming parser for compressed trace files.
+    I replayed traffic from a test harness and documented 35 test cases.
+input_hash: d583e4bf
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/d583e4bf.yaml
+at: '2025-06-23T22:34:27+00:00'
+model: simulated
+scores:
+  ownership: 8.4
+overall_score: 8.4
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I replayed traffic from a test harness and documented 35 test cases.

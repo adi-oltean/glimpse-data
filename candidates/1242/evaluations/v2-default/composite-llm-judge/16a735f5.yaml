@@ -1,0 +1,32 @@
+candidate_id: 1242
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-03-01T11:33:48+00:00'
+justifications:
+  fit: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 9 test cases.
+  smart: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 9 test cases.
+  hardworking: Generated example. Debugged a bus lockup on a temperature logger. I
+    captured traces on a logic analyzer and documented 9 test cases.
+  trust: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 9 test cases.
+input_hash: 16a735f5
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/16a735f5.yaml
+at: '2025-03-01T11:33:48+00:00'
+model: simulated
+scores:
+  fit: 6.0
+  smart: 7.3
+  hardworking: 6.6
+  trust: 8.3
+overall_score: 6.0
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I captured traces on a logic analyzer and documented 9 test cases.
+confidences:
+  fit: 0.71
+  smart: 0.64
+  hardworking: 0.86
+  trust: 0.89

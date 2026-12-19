@@ -1,0 +1,18 @@
+candidate_id: 3001
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-26T04:48:37+00:00'
+justifications:
+  ownership: Generated example. Rerouted the high-current loop of a battery charger.
+    I swept the input voltage and documented 13 test cases.
+input_hash: 390a9516
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/390a9516.yaml
+at: '2026-09-26T04:48:37+00:00'
+model: simulated
+scores:
+  ownership: 5.0
+overall_score: 5.0
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I swept the input voltage and documented 13 test cases.

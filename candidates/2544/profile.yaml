@@ -1,0 +1,26 @@
+id: 2544
+first_name: Lee Demo
+last_name: Example-1544
+title: Electrical Engineer Intern
+email: sample-1544@example.invalid
+company: Example Studio 4
+skills:
+- SPI
+- Verilog
+- I2C
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Studio 4
+schools:
+- Example Technical College 3
+synced_at: '2026-05-07T03:58:32+00:00'
+applications:
+- id: 3544
+  job_id: 102
+  created_at: '2026-05-05T14:30:32+00:00'
+  updated_at: '2026-05-07T03:58:32+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

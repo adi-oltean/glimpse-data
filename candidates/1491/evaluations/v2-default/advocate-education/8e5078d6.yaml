@@ -1,0 +1,18 @@
+candidate_id: 1491
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-05-21T07:32:16+00:00'
+justifications:
+  learning: Generated example. Verified a packet arbiter under burst traffic. I documented
+    the bench setup and documented 60 test cases.
+input_hash: 8e5078d6
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/8e5078d6.yaml
+at: '2025-05-21T07:32:16+00:00'
+model: simulated
+scores:
+  learning: 2.1
+overall_score: 2.1
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I documented the bench setup and documented 60 test cases.

@@ -1,0 +1,28 @@
+id: 2179
+first_name: Mika Demo
+last_name: Example-1179
+title: Power Electronics Engineer
+email: sample-1179@example.invalid
+company: Example Workshop 2
+skills:
+- DC-DC
+- Magnetics
+- SPICE
+- GaN
+- Thermal analysis
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 23
+synced_at: '2025-12-27T06:00:00+00:00'
+applications:
+- id: 3179
+  job_id: 103
+  created_at: '2025-12-24T02:43:00+00:00'
+  updated_at: '2025-12-27T06:00:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

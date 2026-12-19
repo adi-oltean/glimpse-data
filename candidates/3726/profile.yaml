@@ -1,0 +1,30 @@
+id: 3726
+first_name: Riley Demo
+last_name: Example-2726
+title: Electrical Engineer
+email: sample-2726@example.invalid
+company: Example Workshop 12
+skills:
+- SPI
+- Verilog
+- VHDL
+- SystemVerilog
+- UART
+- KiCad
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Workshop 12
+schools:
+- Example Technical College 20
+synced_at: '2026-12-01T01:08:09+00:00'
+applications:
+- id: 4726
+  job_id: 102
+  created_at: '2026-11-25T03:54:09+00:00'
+  updated_at: '2026-12-01T01:08:09+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-01T01:08:09+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

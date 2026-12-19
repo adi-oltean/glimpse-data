@@ -1,0 +1,26 @@
+id: 1936
+first_name: Ash Demo
+last_name: Example-0936
+title: Power Electronics Engineer
+email: sample-0936@example.invalid
+company: Example Lab 28
+skills:
+- DC-DC
+- SPICE
+- GaN
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 28
+schools:
+- Example Technical College 21
+synced_at: '2025-10-08T06:56:27+00:00'
+applications:
+- id: 2936
+  job_id: 103
+  created_at: '2025-10-06T06:57:27+00:00'
+  updated_at: '2025-10-08T06:56:27+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

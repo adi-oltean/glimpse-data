@@ -1,0 +1,32 @@
+candidate_id: 1193
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-23T09:26:22+00:00'
+justifications:
+  fit: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 61 test cases.
+  smart: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 61 test cases.
+  hardworking: Generated example. Built a keyboard-accessible incident dashboard.
+    I added regression tests for edge cases and documented 61 test cases.
+  trust: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 61 test cases.
+input_hash: dd4bde97
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/dd4bde97.yaml
+at: '2025-02-23T09:26:22+00:00'
+model: simulated
+scores:
+  fit: 4.2
+  smart: 2.3
+  hardworking: 1
+  trust: 4.2
+overall_score: 4.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 61 test cases.
+confidences:
+  fit: 0.7
+  smart: 0.88
+  hardworking: 0.52
+  trust: 0.77

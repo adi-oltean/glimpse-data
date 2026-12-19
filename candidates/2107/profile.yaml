@@ -1,0 +1,27 @@
+id: 2107
+first_name: Kai Demo
+last_name: Example-1107
+title: Power Electronics Engineer
+email: sample-1107@example.invalid
+company: Example Works 14
+skills:
+- PWM
+- Thermal analysis
+- EMI
+- DC-DC
+- PCB
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Works 14
+schools:
+- Example Technical College 9
+synced_at: '2025-12-05T19:15:59+00:00'
+applications:
+- id: 3107
+  job_id: 103
+  created_at: '2025-11-28T23:29:59+00:00'
+  updated_at: '2025-12-05T19:15:59+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

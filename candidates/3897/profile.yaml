@@ -1,0 +1,25 @@
+id: 3897
+first_name: Riley Demo
+last_name: Example-2897
+title: Electrical Engineer
+email: sample-2897@example.invalid
+company: Example Workshop 18
+skills:
+- FPGA
+- UART
+- Verilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 17
+synced_at: '2026-12-10T20:35:02+00:00'
+applications:
+- id: 4897
+  job_id: 102
+  created_at: '2026-12-09T10:04:02+00:00'
+  updated_at: '2026-12-10T20:35:02+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

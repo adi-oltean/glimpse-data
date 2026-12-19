@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-15T15:43:49+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-15T15:43:49+00:00'
+  hash: 8396c624
+md:
+  ok: true
+  at: '2026-12-15T15:43:49+00:00'
+  hash: e84d07de
+enrich:
+  ok: true
+  at: '2026-12-15T15:43:49+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-15T15:43:49+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: edc6bb64
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/edc6bb64.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.4
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      screener-quality:
+        input_hash: fe6b2a5c
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/fe6b2a5c.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          specificity: 1.9
+        overall_score: 1.9
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      advocate-work-history:
+        input_hash: 963eb635
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/963eb635.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          delivery: 3.4
+        overall_score: 3.4
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      advocate-education:
+        input_hash: 49991d46
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/49991d46.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          learning: 7.1
+        overall_score: 7.1
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      advocate-projects:
+        input_hash: 4f3f68b7
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/4f3f68b7.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          ownership: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      composite-weighted-mean:
+        input_hash: 6e670ea5
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/6e670ea5.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          mean: 4.82
+        overall_score: 4.82
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+      composite-llm-judge:
+        input_hash: ca09bbdd
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/ca09bbdd.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores:
+          fit: 4.9
+          smart: 5.2
+          hardworking: 4.1
+          trust: 5.3
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+        confidences:
+          fit: 0.8
+          smart: 0.6
+          hardworking: 0.83
+          trust: 0.88
+    score: 4.9
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-15T15:43:49+00:00'
+    score: 6.4
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: edc6bb64
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/edc6bb64.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-15T15:43:49+00:00'
+    score: 6.4
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: edc6bb64
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/edc6bb64.yaml
+        at: '2026-12-15T15:43:49+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I profiled memory use at peak load and documented
+          61 test cases.
+index_hash: 4ba11f6fa480

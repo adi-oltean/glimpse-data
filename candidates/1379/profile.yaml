@@ -1,0 +1,27 @@
+id: 1379
+first_name: Remy Demo
+last_name: Example-0379
+title: Software Engineer
+email: sample-0379@example.invalid
+company: Example Workshop 19
+skills:
+- PostgreSQL
+- Go
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 9
+synced_at: '2025-04-15T18:11:58+00:00'
+applications:
+- id: 2379
+  job_id: 101
+  created_at: '2025-04-10T20:31:58+00:00'
+  updated_at: '2025-04-15T18:11:58+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-04-15T18:11:58+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

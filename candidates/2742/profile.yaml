@@ -1,0 +1,27 @@
+id: 2742
+first_name: Sky Demo
+last_name: Example-1742
+title: Electrical Engineer
+email: sample-1742@example.invalid
+company: Example Works 18
+skills:
+- VHDL
+- UART
+- SystemVerilog
+- KiCad
+- I2C
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 18
+schools:
+- Example Technical College 8
+synced_at: '2026-07-19T07:42:08+00:00'
+applications:
+- id: 3742
+  job_id: 102
+  created_at: '2026-07-14T02:35:08+00:00'
+  updated_at: '2026-07-19T07:42:08+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

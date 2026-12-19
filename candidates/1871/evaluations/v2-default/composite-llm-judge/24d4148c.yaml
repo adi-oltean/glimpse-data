@@ -1,0 +1,32 @@
+candidate_id: 1871
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-09-20T10:50:06+00:00'
+justifications:
+  fit: Generated example. Implemented a rolling upgrade check for batch workers. I
+    profiled memory use at peak load and documented 9 test cases.
+  smart: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 9 test cases.
+  hardworking: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 9 test cases.
+  trust: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 9 test cases.
+input_hash: 24d4148c
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/24d4148c.yaml
+at: '2025-09-20T10:50:06+00:00'
+model: simulated
+scores:
+  fit: 3.7
+  smart: 6.0
+  hardworking: 2.1
+  trust: 3.9
+overall_score: 3.7
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 9 test cases.
+confidences:
+  fit: 0.86
+  smart: 0.54
+  hardworking: 0.92
+  trust: 0.58

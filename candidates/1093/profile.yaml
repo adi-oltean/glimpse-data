@@ -1,0 +1,25 @@
+id: 1093
+first_name: Parker Demo
+last_name: Example-0093
+title: Power Electronics Engineer
+email: sample-0093@example.invalid
+company: Example Workshop 12
+skills:
+- SPICE
+- PCB
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 12
+schools:
+- Example Technical College 15
+synced_at: '2025-01-20T03:29:49+00:00'
+applications:
+- id: 2093
+  job_id: 103
+  created_at: '2025-01-16T02:29:49+00:00'
+  updated_at: '2025-01-20T03:29:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

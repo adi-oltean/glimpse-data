@@ -1,0 +1,25 @@
+id: 3110
+first_name: Max Demo
+last_name: Example-2110
+title: Software Engineer
+email: sample-2110@example.invalid
+company: Example Works 21
+skills:
+- Kubernetes
+- TypeScript
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 21
+schools:
+- Example Technical College 12
+synced_at: '2026-10-09T05:04:47+00:00'
+applications:
+- id: 4110
+  job_id: 101
+  created_at: '2026-10-04T06:21:47+00:00'
+  updated_at: '2026-10-09T05:04:47+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 2735
+first_name: Avery Demo
+last_name: Example-1735
+title: Software Engineer
+email: sample-1735@example.invalid
+company: Example Studio 6
+skills:
+- PostgreSQL
+- SQL
+- TypeScript
+- Python
+- Redis
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 6
+schools:
+- Example Technical College 23
+synced_at: '2026-07-18T22:55:42+00:00'
+applications:
+- id: 3735
+  job_id: 101
+  created_at: '2026-07-12T02:11:42+00:00'
+  updated_at: '2026-07-18T22:55:42+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

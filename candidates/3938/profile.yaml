@@ -1,0 +1,25 @@
+id: 3938
+first_name: Taylor Demo
+last_name: Example-2938
+title: Software Engineer
+email: sample-2938@example.invalid
+company: Example Workshop 10
+skills:
+- SQL
+- PostgreSQL
+- TypeScript
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 21
+synced_at: '2026-12-17T14:23:45+00:00'
+applications:
+- id: 4938
+  job_id: 101
+  created_at: '2026-12-12T02:21:45+00:00'
+  updated_at: '2026-12-17T14:23:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

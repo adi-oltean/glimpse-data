@@ -1,0 +1,27 @@
+id: 2200
+first_name: Sunny Demo
+last_name: Example-1200
+title: Power Electronics Engineer
+email: sample-1200@example.invalid
+company: Example Workshop 15
+skills:
+- EMI
+- SPICE
+- Magnetics
+- DC-DC
+- PWM
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 23
+synced_at: '2026-01-09T14:51:19+00:00'
+applications:
+- id: 3200
+  job_id: 103
+  created_at: '2026-01-02T23:33:19+00:00'
+  updated_at: '2026-01-09T14:51:19+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

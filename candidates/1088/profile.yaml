@@ -1,0 +1,31 @@
+id: 1088
+first_name: Cedar Demo
+last_name: Example-0088
+title: Software Engineer Intern
+email: sample-0088@example.invalid
+company: Example Studio 6
+skills:
+- Rust
+- Redis
+- Python
+- PostgreSQL
+- Go
+- SQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 6
+schools:
+- Example Technical College 8
+synced_at: '2025-01-19T00:32:34+00:00'
+applications:
+- id: 2088
+  job_id: 101
+  created_at: '2025-01-14T22:20:34+00:00'
+  updated_at: '2025-01-19T00:32:34+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-01-19T00:32:34+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

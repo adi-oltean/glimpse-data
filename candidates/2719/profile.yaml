@@ -1,0 +1,27 @@
+id: 2719
+first_name: Ash Demo
+last_name: Example-1719
+title: Power Electronics Engineer
+email: sample-1719@example.invalid
+company: Example Studio 22
+skills:
+- EMI
+- PCB
+- Thermal analysis
+- SPICE
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 22
+schools:
+- Example Technical College 21
+synced_at: '2026-07-09T09:36:00+00:00'
+applications:
+- id: 3719
+  job_id: 103
+  created_at: '2026-07-08T13:00:00+00:00'
+  updated_at: '2026-07-09T09:36:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

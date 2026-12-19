@@ -1,0 +1,28 @@
+id: 1751
+first_name: Alex Demo
+last_name: Example-0751
+title: Software Engineer Intern
+email: sample-0751@example.invalid
+company: Example Works 13
+skills:
+- TypeScript
+- Python
+- Go
+- SQL
+- PostgreSQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 13
+schools:
+- Example Technical College 13
+synced_at: '2025-08-10T17:08:40+00:00'
+applications:
+- id: 2751
+  job_id: 101
+  created_at: '2025-08-09T00:35:40+00:00'
+  updated_at: '2025-08-10T17:08:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

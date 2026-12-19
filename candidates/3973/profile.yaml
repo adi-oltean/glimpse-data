@@ -1,0 +1,27 @@
+id: 3973
+first_name: Indigo Demo
+last_name: Example-2973
+title: Power Electronics Engineer
+email: sample-2973@example.invalid
+company: Example Workshop 20
+skills:
+- GaN
+- SPICE
+- Thermal analysis
+- Magnetics
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 20
+schools:
+- Example Technical College 12
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4973
+  job_id: 103
+  created_at: '2026-12-15T10:56:13+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 1628
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-07-05T11:38:27+00:00'
+justifications:
+  learning: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I replayed traffic from a test harness and documented 42 test cases.
+input_hash: bf818b5d
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/bf818b5d.yaml
+at: '2025-07-05T11:38:27+00:00'
+model: simulated
+scores:
+  learning: 8.7
+overall_score: 8.7
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I replayed traffic from a test harness and documented 42 test cases.

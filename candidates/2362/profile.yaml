@@ -1,0 +1,27 @@
+id: 2362
+first_name: Taylor Demo
+last_name: Example-1362
+title: Power Electronics Engineer
+email: sample-1362@example.invalid
+company: Example Studio 1
+skills:
+- Magnetics
+- PWM
+- DC-DC
+- GaN
+- PCB
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 1
+schools:
+- Example Technical College 19
+synced_at: '2026-03-04T19:35:47+00:00'
+applications:
+- id: 3362
+  job_id: 103
+  created_at: '2026-03-04T03:07:47+00:00'
+  updated_at: '2026-03-04T19:35:47+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

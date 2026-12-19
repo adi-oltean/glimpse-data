@@ -1,0 +1,29 @@
+id: 3286
+first_name: Sky Demo
+last_name: Example-2286
+title: Power Electronics Engineer
+email: sample-2286@example.invalid
+company: Example Studio 10
+skills:
+- DC-DC
+- PCB
+- GaN
+- PWM
+- Thermal analysis
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 18
+synced_at: '2026-10-26T10:52:26+00:00'
+applications:
+- id: 4286
+  job_id: 103
+  created_at: '2026-10-20T02:30:26+00:00'
+  updated_at: '2026-10-26T10:52:26+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-26T10:52:26+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

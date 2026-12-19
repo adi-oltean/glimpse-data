@@ -1,0 +1,27 @@
+id: 3856
+first_name: Jules Demo
+last_name: Example-2856
+title: Power Electronics Engineer
+email: sample-2856@example.invalid
+company: Example Lab 31
+skills:
+- PWM
+- DC-DC
+- PCB
+- EMI
+- SPICE
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 31
+schools:
+- Example Technical College 20
+synced_at: '2026-12-13T01:52:51+00:00'
+applications:
+- id: 4856
+  job_id: 103
+  created_at: '2026-12-06T11:06:51+00:00'
+  updated_at: '2026-12-13T01:52:51+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

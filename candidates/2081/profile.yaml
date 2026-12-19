@@ -1,0 +1,29 @@
+id: 2081
+first_name: Casey Demo
+last_name: Example-1081
+title: Software Engineer
+email: sample-1081@example.invalid
+company: Example Studio 32
+skills:
+- Redis
+- Python
+- Kubernetes
+- SQL
+- Rust
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 32
+schools:
+- Example Technical College 11
+synced_at: '2025-11-23T13:36:39+00:00'
+applications:
+- id: 3081
+  job_id: 101
+  created_at: '2025-11-20T18:09:39+00:00'
+  updated_at: '2025-11-23T13:36:39+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-11-23T13:36:39+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

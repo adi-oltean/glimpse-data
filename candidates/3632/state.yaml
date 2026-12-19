@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-11-21T00:58:05+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-11-21T00:58:05+00:00'
+  hash: cd833131
+md:
+  ok: true
+  at: '2026-11-21T00:58:05+00:00'
+  hash: 65ecde72
+enrich:
+  ok: true
+  at: '2026-11-21T00:58:05+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-11-21T00:58:05+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 0440f8be
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0440f8be.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      screener-quality:
+        input_hash: 287a9cfe
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/287a9cfe.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          specificity: 7.7
+        overall_score: 7.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      advocate-work-history:
+        input_hash: 01b3a2ca
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/01b3a2ca.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          delivery: 8.8
+        overall_score: 8.8
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      advocate-education:
+        input_hash: 4cd144c5
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/4cd144c5.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          learning: 6.5
+        overall_score: 6.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      advocate-projects:
+        input_hash: 3f3def24
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/3f3def24.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          ownership: 7.4
+        overall_score: 7.4
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      composite-weighted-mean:
+        input_hash: 66bb41f5
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/66bb41f5.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          mean: 7.14
+        overall_score: 7.14
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+      composite-llm-judge:
+        input_hash: a729e9d0
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/a729e9d0.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores:
+          fit: 4.2
+          smart: 5.8
+          hardworking: 9.0
+          trust: 5.9
+        overall_score: 4.2
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+        confidences:
+          fit: 0.89
+          smart: 0.85
+          hardworking: 0.58
+          trust: 0.59
+    score: 4.2
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-11-21T00:58:05+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 0440f8be
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0440f8be.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-11-21T00:58:05+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 0440f8be
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/0440f8be.yaml
+        at: '2026-11-21T00:58:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I profiled memory use at peak load and documented 11
+          test cases.
+index_hash: 4b9ca3bac463

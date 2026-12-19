@@ -1,0 +1,27 @@
+id: 3352
+first_name: Drew Demo
+last_name: Example-2352
+title: Power Electronics Engineer Intern
+email: sample-2352@example.invalid
+company: Example Workshop 15
+skills:
+- DC-DC
+- EMI
+- GaN
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 14
+synced_at: '2026-10-25T06:07:55+00:00'
+applications:
+- id: 4352
+  job_id: 103
+  created_at: '2026-10-25T04:36:55+00:00'
+  updated_at: '2026-10-25T06:07:55+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

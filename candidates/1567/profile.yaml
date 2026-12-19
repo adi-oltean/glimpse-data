@@ -1,0 +1,28 @@
+id: 1567
+first_name: Taylor Demo
+last_name: Example-0567
+title: Power Electronics Engineer
+email: sample-0567@example.invalid
+company: Example Studio 26
+skills:
+- DC-DC
+- EMI
+- Magnetics
+- Thermal analysis
+- PCB
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 4
+synced_at: '2025-06-15T21:09:30+00:00'
+applications:
+- id: 2567
+  job_id: 103
+  created_at: '2025-06-12T14:05:30+00:00'
+  updated_at: '2025-06-15T21:09:30+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

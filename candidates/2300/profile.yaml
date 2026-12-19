@@ -1,0 +1,27 @@
+id: 2300
+first_name: Avery Demo
+last_name: Example-1300
+title: Software Engineer
+email: sample-1300@example.invalid
+company: Example Lab 8
+skills:
+- PostgreSQL
+- Rust
+- TypeScript
+- Python
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 12
+synced_at: '2026-02-15T18:48:40+00:00'
+applications:
+- id: 3300
+  job_id: 101
+  created_at: '2026-02-09T02:27:40+00:00'
+  updated_at: '2026-02-15T18:48:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

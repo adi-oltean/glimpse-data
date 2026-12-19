@@ -1,0 +1,19 @@
+candidate_id: 1669
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-07-14T10:48:09+00:00'
+justifications:
+  ownership: Generated example. Compared switching losses in two gate driver designs.
+    I recorded thermal images at full load and documented 16 test cases.
+input_hash: f910f476
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/f910f476.yaml
+at: '2025-07-14T10:48:09+00:00'
+model: simulated
+scores:
+  ownership: 6.2
+overall_score: 6.2
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I recorded thermal images at full load and documented 16
+  test cases.

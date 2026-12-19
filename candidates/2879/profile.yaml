@@ -1,0 +1,26 @@
+id: 2879
+first_name: Sam Demo
+last_name: Example-1879
+title: Software Engineer
+email: sample-1879@example.invalid
+company: Example Workshop 5
+skills:
+- Kubernetes
+- TypeScript
+- Go
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 5
+schools:
+- Example Technical College 19
+synced_at: '2026-09-12T00:35:07+00:00'
+applications:
+- id: 3879
+  job_id: 101
+  created_at: '2026-09-06T13:29:07+00:00'
+  updated_at: '2026-09-12T00:35:07+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 1063
+first_name: Cedar Demo
+last_name: Example-0063
+title: Power Electronics Engineer Intern
+email: sample-0063@example.invalid
+company: Example Lab 8
+skills:
+- Thermal analysis
+- PCB
+- EMI
+- Magnetics
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 4
+synced_at: '2025-01-07T15:41:37+00:00'
+applications:
+- id: 2063
+  job_id: 103
+  created_at: '2025-01-06T20:29:37+00:00'
+  updated_at: '2025-01-07T15:41:37+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

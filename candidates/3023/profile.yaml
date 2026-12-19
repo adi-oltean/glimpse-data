@@ -1,0 +1,26 @@
+id: 3023
+first_name: Morgan Demo
+last_name: Example-2023
+title: Software Engineer
+email: sample-2023@example.invalid
+company: Example Workshop 13
+skills:
+- Rust
+- SQL
+- Go
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 10
+synced_at: '2026-09-27T22:31:44+00:00'
+applications:
+- id: 4023
+  job_id: 101
+  created_at: '2026-09-27T09:34:44+00:00'
+  updated_at: '2026-09-27T22:31:44+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

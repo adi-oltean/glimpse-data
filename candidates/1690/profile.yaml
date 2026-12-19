@@ -1,0 +1,28 @@
+id: 1690
+first_name: Jules Demo
+last_name: Example-0690
+title: Power Electronics Engineer
+email: sample-0690@example.invalid
+company: Example Studio 28
+skills:
+- Thermal analysis
+- GaN
+- EMI
+- PWM
+- DC-DC
+- SPICE
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 28
+schools:
+- Example Technical College 1
+synced_at: '2025-07-24T17:45:45+00:00'
+applications:
+- id: 2690
+  job_id: 103
+  created_at: '2025-07-20T10:33:45+00:00'
+  updated_at: '2025-07-24T17:45:45+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

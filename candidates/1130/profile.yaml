@@ -1,0 +1,29 @@
+id: 1130
+first_name: Indigo Demo
+last_name: Example-0130
+title: Software Engineer
+email: sample-0130@example.invalid
+company: Example Works 29
+skills:
+- Go
+- SQL
+- Kubernetes
+- Redis
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 29
+schools:
+- Example Technical College 19
+synced_at: '2025-01-31T22:01:21+00:00'
+applications:
+- id: 2130
+  job_id: 101
+  created_at: '2025-01-29T03:10:21+00:00'
+  updated_at: '2025-01-31T22:01:21+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-01-31T22:01:21+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

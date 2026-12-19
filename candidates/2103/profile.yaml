@@ -1,0 +1,29 @@
+id: 2103
+first_name: Brooke Demo
+last_name: Example-1103
+title: Electrical Engineer
+email: sample-1103@example.invalid
+company: Example Workshop 21
+skills:
+- VHDL
+- Verilog
+- SPI
+- I2C
+- SystemVerilog
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 5
+synced_at: '2025-12-01T07:25:05+00:00'
+applications:
+- id: 3103
+  job_id: 102
+  created_at: '2025-11-28T08:27:05+00:00'
+  updated_at: '2025-12-01T07:25:05+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-12-01T07:25:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

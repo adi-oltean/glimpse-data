@@ -1,0 +1,26 @@
+id: 1880
+first_name: Lee Demo
+last_name: Example-0880
+title: Software Engineer
+email: sample-0880@example.invalid
+company: Example Studio 17
+skills:
+- Rust
+- Python
+- Kubernetes
+- PostgreSQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 20
+synced_at: '2025-09-23T14:50:07+00:00'
+applications:
+- id: 2880
+  job_id: 101
+  created_at: '2025-09-17T09:55:07+00:00'
+  updated_at: '2025-09-23T14:50:07+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

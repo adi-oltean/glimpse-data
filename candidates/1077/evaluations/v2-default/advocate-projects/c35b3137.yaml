@@ -1,0 +1,18 @@
+candidate_id: 1077
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-01-14T18:27:48+00:00'
+justifications:
+  ownership: Generated example. Debugged a bus lockup on a temperature logger. I compared
+    timing against a reference board and documented 60 test cases.
+input_hash: c35b3137
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/c35b3137.yaml
+at: '2025-01-14T18:27:48+00:00'
+model: simulated
+scores:
+  ownership: 6.8
+overall_score: 6.8
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I compared timing against a reference board and documented 60 test cases.

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-19T21:50:03+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-19T21:50:03+00:00'
+  hash: 31120b0d
+md:
+  ok: true
+  at: '2026-10-19T21:50:03+00:00'
+  hash: 0ad0ad8a
+enrich:
+  ok: true
+  at: '2026-10-19T21:50:03+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-19T21:50:03+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 3533a411
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3533a411.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.8
+        overall_score: 6.8
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      screener-quality:
+        input_hash: 41df9a42
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/41df9a42.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          specificity: 8.3
+        overall_score: 8.3
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      advocate-work-history:
+        input_hash: 19ac24b2
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/19ac24b2.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          delivery: 6.6
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      advocate-education:
+        input_hash: e8695b23
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/e8695b23.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          learning: 6.5
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      advocate-projects:
+        input_hash: 02c09d77
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/02c09d77.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          ownership: 6.5
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      composite-weighted-mean:
+        input_hash: 15aae1f1
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/15aae1f1.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          mean: 6.94
+        overall_score: 6.94
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+      composite-llm-judge:
+        input_hash: 9ce150cf
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/9ce150cf.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores:
+          fit: 8.2
+          smart: 1.8
+          hardworking: 7.8
+          trust: 6.3
+        overall_score: 8.2
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+        confidences:
+          fit: 0.64
+          smart: 0.51
+          hardworking: 0.69
+          trust: 0.56
+    score: 8.2
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-19T21:50:03+00:00'
+    score: 6.8
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 3533a411
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3533a411.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.8
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-19T21:50:03+00:00'
+    score: 6.8
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 3533a411
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/3533a411.yaml
+        at: '2026-10-19T21:50:03+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.8
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I compared measurements with the circuit model
+          and documented 25 test cases.
+index_hash: a2da38e15d8e

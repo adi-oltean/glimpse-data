@@ -1,0 +1,18 @@
+candidate_id: 3385
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-30T01:19:00+00:00'
+justifications:
+  role_fit: Generated example. Compared switching losses in two gate driver designs.
+    I checked startup under load and documented 57 test cases.
+input_hash: bd1dadd7
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/bd1dadd7.yaml
+at: '2026-10-30T01:19:00+00:00'
+model: simulated
+scores:
+  role_fit: 7.7
+overall_score: 7.7
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I checked startup under load and documented 57 test cases.

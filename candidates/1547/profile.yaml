@@ -1,0 +1,26 @@
+id: 1547
+first_name: Parker Demo
+last_name: Example-0547
+title: Software Engineer
+email: sample-0547@example.invalid
+company: Example Lab 26
+skills:
+- Go
+- Kubernetes
+- Rust
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 26
+schools:
+- Example Technical College 5
+synced_at: '2025-06-14T10:01:19+00:00'
+applications:
+- id: 2547
+  job_id: 101
+  created_at: '2025-06-08T13:13:19+00:00'
+  updated_at: '2025-06-14T10:01:19+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2603
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-05-31T16:21:17+00:00'
+justifications:
+  delivery: Generated example. Built a replay tool for delayed queue messages. I checked
+    recovery after a restart and documented 45 test cases.
+input_hash: bc714d1b
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/bc714d1b.yaml
+at: '2026-05-31T16:21:17+00:00'
+model: simulated
+scores:
+  delivery: 5.4
+overall_score: 5.4
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I checked recovery after a restart and documented 45 test cases.

@@ -1,0 +1,19 @@
+candidate_id: 3352
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-25T06:07:55+00:00'
+justifications:
+  specificity: Generated example. Measured efficiency across the input range of a
+    buck converter. I checked startup under load and documented 48 test cases.
+input_hash: cd68555c
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/cd68555c.yaml
+at: '2026-10-25T06:07:55+00:00'
+model: simulated
+scores:
+  specificity: 7.8
+overall_score: 7.8
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I checked startup under load and documented
+  48 test cases.

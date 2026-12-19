@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-09-28T15:16:16+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-09-28T15:16:16+00:00'
+  hash: 8c967601
+md:
+  ok: true
+  at: '2026-09-28T15:16:16+00:00'
+  hash: ceb3fac1
+enrich:
+  ok: true
+  at: '2026-09-28T15:16:16+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-09-28T15:16:16+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: de104761
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/de104761.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.7
+        overall_score: 6.7
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      screener-quality:
+        input_hash: e4295191
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/e4295191.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          specificity: 4.0
+        overall_score: 4.0
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      advocate-work-history:
+        input_hash: 38cdaf78
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/38cdaf78.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          delivery: 5.6
+        overall_score: 5.6
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      advocate-education:
+        input_hash: 6fbe11fa
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/6fbe11fa.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          learning: 4.3
+        overall_score: 4.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      advocate-projects:
+        input_hash: 997ce652
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/997ce652.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          ownership: 4.2
+        overall_score: 4.2
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      composite-weighted-mean:
+        input_hash: 6b0a3e1c
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/6b0a3e1c.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          mean: 4.96
+        overall_score: 4.96
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+      composite-llm-judge:
+        input_hash: f62ca8e3
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/f62ca8e3.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores:
+          fit: 6.9
+          smart: 2.4
+          hardworking: 7.1
+          trust: 4.4
+        overall_score: 6.9
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+        confidences:
+          fit: 0.51
+          smart: 0.94
+          hardworking: 0.7
+          trust: 0.53
+    score: 6.9
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-09-28T15:16:16+00:00'
+    score: 6.7
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: de104761
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/de104761.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.7
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-09-28T15:16:16+00:00'
+    score: 6.7
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: de104761
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/de104761.yaml
+        at: '2026-09-28T15:16:16+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.7
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I added regression tests for edge cases and
+          documented 7 test cases.
+index_hash: 7b22f13037a0

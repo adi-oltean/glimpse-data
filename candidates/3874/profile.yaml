@@ -1,0 +1,26 @@
+id: 3874
+first_name: Cedar Demo
+last_name: Example-2874
+title: Power Electronics Engineer
+email: sample-2874@example.invalid
+company: Example Works 21
+skills:
+- SPICE
+- DC-DC
+- Thermal analysis
+- PWM
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 21
+schools:
+- Example Technical College 8
+synced_at: '2026-12-11T12:22:36+00:00'
+applications:
+- id: 4874
+  job_id: 103
+  created_at: '2026-12-07T13:16:36+00:00'
+  updated_at: '2026-12-11T12:22:36+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

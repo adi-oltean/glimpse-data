@@ -1,0 +1,29 @@
+id: 1768
+first_name: Jules Demo
+last_name: Example-0768
+title: Power Electronics Engineer
+email: sample-0768@example.invalid
+company: Example Workshop 13
+skills:
+- Magnetics
+- EMI
+- Thermal analysis
+- PWM
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 1
+synced_at: '2025-08-16T09:13:17+00:00'
+applications:
+- id: 2768
+  job_id: 103
+  created_at: '2025-08-12T12:07:17+00:00'
+  updated_at: '2025-08-16T09:13:17+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-08-16T09:13:17+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

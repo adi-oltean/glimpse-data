@@ -1,0 +1,28 @@
+id: 1049
+first_name: Casey Demo
+last_name: Example-0049
+title: Software Engineer
+email: sample-0049@example.invalid
+company: Example Lab 9
+skills:
+- Rust
+- Redis
+- Python
+- TypeScript
+- SQL
+- Kubernetes
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 11
+synced_at: '2025-01-07T22:39:12+00:00'
+applications:
+- id: 2049
+  job_id: 101
+  created_at: '2025-01-02T18:13:12+00:00'
+  updated_at: '2025-01-07T22:39:12+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

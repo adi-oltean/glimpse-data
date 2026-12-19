@@ -1,0 +1,18 @@
+candidate_id: 1497
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-05-24T07:06:47+00:00'
+justifications:
+  role_fit: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 23 test cases.
+input_hash: d749ebd5
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/d749ebd5.yaml
+at: '2025-05-24T07:06:47+00:00'
+model: simulated
+scores:
+  role_fit: 7.5
+overall_score: 7.5
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I tested the interface at multiple clock rates and documented 23 test cases.

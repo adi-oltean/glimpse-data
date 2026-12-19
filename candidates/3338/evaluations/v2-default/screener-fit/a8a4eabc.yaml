@@ -1,0 +1,19 @@
+candidate_id: 3338
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-29T12:21:19+00:00'
+justifications:
+  role_fit: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 13 test cases.
+input_hash: a8a4eabc
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/a8a4eabc.yaml
+at: '2026-10-29T12:21:19+00:00'
+model: simulated
+scores:
+  role_fit: 1.4
+overall_score: 1.4
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 13 test
+  cases.

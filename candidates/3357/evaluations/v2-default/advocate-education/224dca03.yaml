@@ -1,0 +1,19 @@
+candidate_id: 3357
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-27T12:46:47+00:00'
+justifications:
+  learning: Generated example. Built a timestamp counter for a logic analyzer. I tested
+    the interface at multiple clock rates and documented 63 test cases.
+input_hash: 224dca03
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/224dca03.yaml
+at: '2026-10-27T12:46:47+00:00'
+model: simulated
+scores:
+  learning: 9.1
+overall_score: 9.1
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I tested the interface at multiple clock rates and documented 63 test
+  cases.

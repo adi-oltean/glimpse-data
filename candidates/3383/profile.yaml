@@ -1,0 +1,28 @@
+id: 3383
+first_name: Reese Demo
+last_name: Example-2383
+title: Software Engineer
+email: sample-2383@example.invalid
+company: Example Lab 9
+skills:
+- Kubernetes
+- Python
+- PostgreSQL
+- Redis
+- Go
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 4
+synced_at: '2026-10-28T10:55:46+00:00'
+applications:
+- id: 4383
+  job_id: 101
+  created_at: '2026-10-26T23:07:46+00:00'
+  updated_at: '2026-10-28T10:55:46+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

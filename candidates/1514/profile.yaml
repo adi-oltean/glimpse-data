@@ -1,0 +1,25 @@
+id: 1514
+first_name: Max Demo
+last_name: Example-0514
+title: Software Engineer
+email: sample-0514@example.invalid
+company: Example Lab 4
+skills:
+- Rust
+- PostgreSQL
+- Go
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 22
+synced_at: '2025-05-28T05:03:07+00:00'
+applications:
+- id: 2514
+  job_id: 101
+  created_at: '2025-05-24T23:17:07+00:00'
+  updated_at: '2025-05-28T05:03:07+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1060
+first_name: Sunny Demo
+last_name: Example-0060
+title: Power Electronics Engineer
+email: sample-0060@example.invalid
+company: Example Workshop 14
+skills:
+- PCB
+- Thermal analysis
+- GaN
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 14
+schools:
+- Example Technical College 12
+synced_at: '2025-01-08T10:11:51+00:00'
+applications:
+- id: 2060
+  job_id: 103
+  created_at: '2025-01-06T05:13:51+00:00'
+  updated_at: '2025-01-08T10:11:51+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

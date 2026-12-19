@@ -1,0 +1,29 @@
+id: 2601
+first_name: Jules Demo
+last_name: Example-1601
+title: Electrical Engineer Intern
+email: sample-1601@example.invalid
+company: Example Workshop 18
+skills:
+- UART
+- SPI
+- KiCad
+- Verilog
+- VHDL
+- FPGA
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 20
+synced_at: '2026-05-31T20:06:39+00:00'
+applications:
+- id: 3601
+  job_id: 102
+  created_at: '2026-05-24T23:10:39+00:00'
+  updated_at: '2026-05-31T20:06:39+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,19 @@
+candidate_id: 2236
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-01-17T16:08:49+00:00'
+justifications:
+  learning: Generated example. Measured efficiency across the input range of a buck
+    converter. I recorded thermal images at full load and documented 42 test cases.
+input_hash: 484cdf6b
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/484cdf6b.yaml
+at: '2026-01-17T16:08:49+00:00'
+model: simulated
+scores:
+  learning: 1.4
+overall_score: 1.4
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I recorded thermal images at full load and
+  documented 42 test cases.

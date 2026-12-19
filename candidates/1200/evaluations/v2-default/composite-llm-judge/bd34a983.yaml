@@ -1,0 +1,32 @@
+candidate_id: 1200
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-23T23:34:46+00:00'
+justifications:
+  fit: Generated example. Routed a low-noise microphone preamplifier. I tested the
+    interface at multiple clock rates and documented 40 test cases.
+  smart: Generated example. Routed a low-noise microphone preamplifier. I tested the
+    interface at multiple clock rates and documented 40 test cases.
+  hardworking: Generated example. Routed a low-noise microphone preamplifier. I tested
+    the interface at multiple clock rates and documented 40 test cases.
+  trust: Generated example. Routed a low-noise microphone preamplifier. I tested the
+    interface at multiple clock rates and documented 40 test cases.
+input_hash: bd34a983
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/bd34a983.yaml
+at: '2025-02-23T23:34:46+00:00'
+model: simulated
+scores:
+  fit: 8.2
+  smart: 8.5
+  hardworking: 6.5
+  trust: 7.4
+overall_score: 8.2
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I tested the interface at multiple clock rates and documented 40 test cases.
+confidences:
+  fit: 0.69
+  smart: 0.62
+  hardworking: 0.94
+  trust: 0.78

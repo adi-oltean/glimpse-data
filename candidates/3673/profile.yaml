@@ -1,0 +1,31 @@
+id: 3673
+first_name: Jamie Demo
+last_name: Example-2673
+title: Power Electronics Engineer Intern
+email: sample-2673@example.invalid
+company: Example Workshop 20
+skills:
+- Magnetics
+- PWM
+- DC-DC
+- GaN
+- PCB
+- EMI
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Workshop 20
+schools:
+- Example Technical College 19
+synced_at: '2026-11-26T13:56:05+00:00'
+applications:
+- id: 4673
+  job_id: 103
+  created_at: '2026-11-20T07:25:05+00:00'
+  updated_at: '2026-11-26T13:56:05+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-26T13:56:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

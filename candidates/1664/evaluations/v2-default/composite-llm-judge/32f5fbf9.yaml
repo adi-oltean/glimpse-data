@@ -1,0 +1,32 @@
+candidate_id: 1664
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-16T07:14:37+00:00'
+justifications:
+  fit: Generated example. Wrote a collector for out-of-order sensor readings. I replayed
+    traffic from a test harness and documented 43 test cases.
+  smart: Generated example. Wrote a collector for out-of-order sensor readings. I
+    replayed traffic from a test harness and documented 43 test cases.
+  hardworking: Generated example. Wrote a collector for out-of-order sensor readings.
+    I replayed traffic from a test harness and documented 43 test cases.
+  trust: Generated example. Wrote a collector for out-of-order sensor readings. I
+    replayed traffic from a test harness and documented 43 test cases.
+input_hash: 32f5fbf9
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/32f5fbf9.yaml
+at: '2025-07-16T07:14:37+00:00'
+model: simulated
+scores:
+  fit: 6.6
+  smart: 8.1
+  hardworking: 8.0
+  trust: 5.2
+overall_score: 6.6
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I replayed traffic from a test harness and documented 43 test cases.
+confidences:
+  fit: 0.71
+  smart: 0.87
+  hardworking: 0.61
+  trust: 0.95

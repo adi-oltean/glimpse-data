@@ -1,0 +1,30 @@
+id: 2825
+first_name: Quinn Demo
+last_name: Example-1825
+title: Software Engineer
+email: sample-1825@example.invalid
+company: Example Lab 28
+skills:
+- TypeScript
+- PostgreSQL
+- Redis
+- Rust
+- Kubernetes
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 28
+schools:
+- Example Technical College 14
+synced_at: '2026-08-19T04:28:33+00:00'
+applications:
+- id: 3825
+  job_id: 101
+  created_at: '2026-08-18T06:44:33+00:00'
+  updated_at: '2026-08-19T04:28:33+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-08-19T04:28:33+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

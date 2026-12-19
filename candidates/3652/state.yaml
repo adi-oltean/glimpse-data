@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-11-20T17:06:29+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-11-20T17:06:29+00:00'
+  hash: f30dcde1
+md:
+  ok: true
+  at: '2026-11-20T17:06:29+00:00'
+  hash: 062eb4a8
+enrich:
+  ok: true
+  at: '2026-11-20T17:06:29+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-11-20T17:06:29+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 097cb835
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/097cb835.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 1.0
+        overall_score: 1.0
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      screener-quality:
+        input_hash: 37e160f8
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/37e160f8.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          specificity: 3.1
+        overall_score: 3.1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      advocate-work-history:
+        input_hash: 2b1882cc
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/2b1882cc.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          delivery: 3.4
+        overall_score: 3.4
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      advocate-education:
+        input_hash: df0e9ee8
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/df0e9ee8.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          learning: 2.1
+        overall_score: 2.1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      advocate-projects:
+        input_hash: 69e2a13f
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/69e2a13f.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          ownership: 6.4
+        overall_score: 6.4
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      composite-weighted-mean:
+        input_hash: 85cc6b91
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/85cc6b91.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          mean: 3.2
+        overall_score: 3.2
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+      composite-llm-judge:
+        input_hash: ac17fe33
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/ac17fe33.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores:
+          fit: 1
+          smart: 4.5
+          hardworking: 1
+          trust: 4.1
+        overall_score: 1
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+        confidences:
+          fit: 0.61
+          smart: 0.6
+          hardworking: 0.66
+          trust: 0.78
+    score: 1
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-11-20T17:06:29+00:00'
+    score: 1.0
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 097cb835
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/097cb835.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.0
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-11-20T17:06:29+00:00'
+    score: 1.0
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 097cb835
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/097cb835.yaml
+        at: '2026-11-20T17:06:29+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.0
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I compared measurements with the circuit model
+          and documented 42 test cases.
+index_hash: afc5214f74f4

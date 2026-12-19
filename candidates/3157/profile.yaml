@@ -1,0 +1,28 @@
+id: 3157
+first_name: Linden Demo
+last_name: Example-2157
+title: Power Electronics Engineer
+email: sample-2157@example.invalid
+company: Example Workshop 24
+skills:
+- DC-DC
+- EMI
+- PWM
+- PCB
+- GaN
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 24
+schools:
+- Example Technical College 1
+synced_at: '2026-10-13T04:15:20+00:00'
+applications:
+- id: 4157
+  job_id: 103
+  created_at: '2026-10-08T00:42:20+00:00'
+  updated_at: '2026-10-13T04:15:20+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

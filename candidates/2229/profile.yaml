@@ -1,0 +1,26 @@
+id: 2229
+first_name: Linden Demo
+last_name: Example-1229
+title: Electrical Engineer
+email: sample-1229@example.invalid
+company: Example Works 18
+skills:
+- KiCad
+- SystemVerilog
+- I2C
+- VHDL
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 18
+schools:
+- Example Technical College 8
+synced_at: '2026-01-18T17:48:59+00:00'
+applications:
+- id: 3229
+  job_id: 102
+  created_at: '2026-01-12T11:37:59+00:00'
+  updated_at: '2026-01-18T17:48:59+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

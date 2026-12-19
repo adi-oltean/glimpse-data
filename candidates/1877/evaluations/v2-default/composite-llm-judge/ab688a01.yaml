@@ -1,0 +1,32 @@
+candidate_id: 1877
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-09-19T17:38:06+00:00'
+justifications:
+  fit: Generated example. Created a streaming parser for compressed trace files. I
+    added regression tests for edge cases and documented 42 test cases.
+  smart: Generated example. Created a streaming parser for compressed trace files.
+    I added regression tests for edge cases and documented 42 test cases.
+  hardworking: Generated example. Created a streaming parser for compressed trace
+    files. I added regression tests for edge cases and documented 42 test cases.
+  trust: Generated example. Created a streaming parser for compressed trace files.
+    I added regression tests for edge cases and documented 42 test cases.
+input_hash: ab688a01
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/ab688a01.yaml
+at: '2025-09-19T17:38:06+00:00'
+model: simulated
+scores:
+  fit: 7.7
+  smart: 8.0
+  hardworking: 10
+  trust: 7.1
+overall_score: 7.7
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I added regression tests for edge cases and documented 42 test cases.
+confidences:
+  fit: 0.64
+  smart: 0.75
+  hardworking: 0.69
+  trust: 0.81

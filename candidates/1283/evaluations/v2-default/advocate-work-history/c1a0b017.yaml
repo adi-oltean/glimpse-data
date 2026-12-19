@@ -1,0 +1,18 @@
+candidate_id: 1283
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-03-13T16:04:17+00:00'
+justifications:
+  delivery: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 63 test cases.
+input_hash: c1a0b017
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/c1a0b017.yaml
+at: '2025-03-13T16:04:17+00:00'
+model: simulated
+scores:
+  delivery: 4.1
+overall_score: 4.1
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 63 test cases.

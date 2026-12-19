@@ -1,0 +1,30 @@
+id: 1308
+first_name: Remy Demo
+last_name: Example-0308
+title: Electrical Engineer
+email: sample-0308@example.invalid
+company: Example Works 1
+skills:
+- VHDL
+- SystemVerilog
+- KiCad
+- Verilog
+- SPI
+- I2C
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 1
+schools:
+- Example Technical College 12
+synced_at: '2025-03-27T13:45:13+00:00'
+applications:
+- id: 2308
+  job_id: 102
+  created_at: '2025-03-21T13:01:13+00:00'
+  updated_at: '2025-03-27T13:45:13+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-03-27T13:45:13+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

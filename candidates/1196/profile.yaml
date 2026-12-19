@@ -1,0 +1,28 @@
+id: 1196
+first_name: Robin Demo
+last_name: Example-0196
+title: Software Engineer
+email: sample-0196@example.invalid
+company: Example Workshop 13
+skills:
+- Rust
+- SQL
+- Python
+- Go
+- Kubernetes
+- PostgreSQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 5
+synced_at: '2025-02-18T03:52:21+00:00'
+applications:
+- id: 2196
+  job_id: 101
+  created_at: '2025-02-17T00:35:21+00:00'
+  updated_at: '2025-02-18T03:52:21+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

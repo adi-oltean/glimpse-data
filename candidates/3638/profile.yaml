@@ -1,0 +1,28 @@
+id: 3638
+first_name: Parker Demo
+last_name: Example-2638
+title: Software Engineer
+email: sample-2638@example.invalid
+company: Example Works 19
+skills:
+- TypeScript
+- Redis
+- PostgreSQL
+- SQL
+- Python
+- Go
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 19
+schools:
+- Example Technical College 20
+synced_at: '2026-11-21T04:15:39+00:00'
+applications:
+- id: 4638
+  job_id: 101
+  created_at: '2026-11-17T13:51:39+00:00'
+  updated_at: '2026-11-21T04:15:39+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

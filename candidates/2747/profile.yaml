@@ -1,0 +1,26 @@
+id: 2747
+first_name: Remy Demo
+last_name: Example-1747
+title: Software Engineer Intern
+email: sample-1747@example.invalid
+company: Example Workshop 4
+skills:
+- PostgreSQL
+- Redis
+- Rust
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 8
+synced_at: '2026-07-19T14:18:49+00:00'
+applications:
+- id: 3747
+  job_id: 101
+  created_at: '2026-07-17T07:35:49+00:00'
+  updated_at: '2026-07-19T14:18:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

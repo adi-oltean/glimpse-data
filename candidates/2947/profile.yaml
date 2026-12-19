@@ -1,0 +1,25 @@
+id: 2947
+first_name: Fern Demo
+last_name: Example-1947
+title: Power Electronics Engineer
+email: sample-1947@example.invalid
+company: Example Workshop 4
+skills:
+- PWM
+- Magnetics
+- EMI
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 21
+synced_at: '2026-09-24T06:40:52+00:00'
+applications:
+- id: 3947
+  job_id: 103
+  created_at: '2026-09-21T09:47:52+00:00'
+  updated_at: '2026-09-24T06:40:52+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

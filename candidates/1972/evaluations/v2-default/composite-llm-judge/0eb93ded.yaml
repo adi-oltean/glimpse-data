@@ -1,0 +1,32 @@
+candidate_id: 1972
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-10-19T20:35:23+00:00'
+justifications:
+  fit: Generated example. Tuned dead time for a three-phase inverter. I swept the
+    input voltage and documented 8 test cases.
+  smart: Generated example. Tuned dead time for a three-phase inverter. I swept the
+    input voltage and documented 8 test cases.
+  hardworking: Generated example. Tuned dead time for a three-phase inverter. I swept
+    the input voltage and documented 8 test cases.
+  trust: Generated example. Tuned dead time for a three-phase inverter. I swept the
+    input voltage and documented 8 test cases.
+input_hash: 0eb93ded
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/0eb93ded.yaml
+at: '2025-10-19T20:35:23+00:00'
+model: simulated
+scores:
+  fit: 7.7
+  smart: 10
+  hardworking: 9.3
+  trust: 8.7
+overall_score: 7.7
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I swept the input voltage and documented 8 test cases.
+confidences:
+  fit: 0.55
+  smart: 0.75
+  hardworking: 0.84
+  trust: 0.58

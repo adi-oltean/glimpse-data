@@ -1,0 +1,18 @@
+candidate_id: 3886
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-13T16:42:06+00:00'
+justifications:
+  learning: Generated example. Compared switching losses in two gate driver designs.
+    I swept the input voltage and documented 39 test cases.
+input_hash: ad2b0944
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/ad2b0944.yaml
+at: '2026-12-13T16:42:06+00:00'
+model: simulated
+scores:
+  learning: 3.6
+overall_score: 3.6
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I swept the input voltage and documented 39 test cases.

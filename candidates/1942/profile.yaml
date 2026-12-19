@@ -1,0 +1,30 @@
+id: 1942
+first_name: Fern Demo
+last_name: Example-0942
+title: Power Electronics Engineer
+email: sample-0942@example.invalid
+company: Example Works 23
+skills:
+- PCB
+- PWM
+- Magnetics
+- EMI
+- SPICE
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 23
+schools:
+- Example Technical College 5
+synced_at: '2025-10-14T16:06:24+00:00'
+applications:
+- id: 2942
+  job_id: 103
+  created_at: '2025-10-07T19:48:24+00:00'
+  updated_at: '2025-10-14T16:06:24+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-10-14T16:06:24+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

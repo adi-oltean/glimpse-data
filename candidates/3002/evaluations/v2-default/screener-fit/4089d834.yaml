@@ -1,0 +1,18 @@
+candidate_id: 3002
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-02T11:32:03+00:00'
+justifications:
+  role_fit: Generated example. Created a streaming parser for compressed trace files.
+    I added regression tests for edge cases and documented 57 test cases.
+input_hash: 4089d834
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/4089d834.yaml
+at: '2026-10-02T11:32:03+00:00'
+model: simulated
+scores:
+  role_fit: 7.3
+overall_score: 7.3
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I added regression tests for edge cases and documented 57 test cases.

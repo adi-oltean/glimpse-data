@@ -1,0 +1,27 @@
+id: 1872
+first_name: Fern Demo
+last_name: Example-0872
+title: Electrical Engineer
+email: sample-0872@example.invalid
+company: Example Works 26
+skills:
+- KiCad
+- I2C
+- FPGA
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 26
+schools:
+- Example Technical College 21
+synced_at: '2025-09-16T23:17:11+00:00'
+applications:
+- id: 2872
+  job_id: 102
+  created_at: '2025-09-15T06:48:11+00:00'
+  updated_at: '2025-09-16T23:17:11+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-09-16T23:17:11+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

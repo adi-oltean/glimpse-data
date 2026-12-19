@@ -1,0 +1,19 @@
+candidate_id: 3255
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-21T14:31:15+00:00'
+justifications:
+  mean: Generated example. Traced intermittent reads to a chip-select timing error.
+    I tested the interface at multiple clock rates and documented 29 test cases.
+input_hash: d7be1203
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/d7be1203.yaml
+at: '2026-10-21T14:31:15+00:00'
+model: simulated
+scores:
+  mean: 4.08
+overall_score: 4.08
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I tested the interface at multiple clock rates and documented 29 test
+  cases.

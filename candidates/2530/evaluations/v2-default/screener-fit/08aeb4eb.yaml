@@ -1,0 +1,19 @@
+candidate_id: 2530
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-05-02T14:52:41+00:00'
+justifications:
+  role_fit: Generated example. Measured efficiency across the input range of a buck
+    converter. I recorded thermal images at full load and documented 34 test cases.
+input_hash: 08aeb4eb
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/08aeb4eb.yaml
+at: '2026-05-02T14:52:41+00:00'
+model: simulated
+scores:
+  role_fit: 2.2
+overall_score: 2.2
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I recorded thermal images at full load and
+  documented 34 test cases.

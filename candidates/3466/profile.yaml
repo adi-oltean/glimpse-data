@@ -1,0 +1,28 @@
+id: 3466
+first_name: Robin Demo
+last_name: Example-2466
+title: Power Electronics Engineer
+email: sample-2466@example.invalid
+company: Example Works 26
+skills:
+- EMI
+- Magnetics
+- PCB
+- SPICE
+- PWM
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 26
+schools:
+- Example Technical College 4
+synced_at: '2026-11-04T08:31:03+00:00'
+applications:
+- id: 4466
+  job_id: 103
+  created_at: '2026-11-02T23:39:03+00:00'
+  updated_at: '2026-11-04T08:31:03+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-05-19T21:31:10+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-05-19T21:31:10+00:00'
+  hash: ae0042b8
+md:
+  ok: true
+  at: '2026-05-19T21:31:10+00:00'
+  hash: d6b791ba
+enrich:
+  ok: true
+  at: '2026-05-19T21:31:10+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-05-19T21:31:10+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 44a11c9b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/44a11c9b.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.9
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      screener-quality:
+        input_hash: c2d58b71
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/c2d58b71.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          specificity: 3.1
+        overall_score: 3.1
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      advocate-work-history:
+        input_hash: ce623e0f
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/ce623e0f.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          delivery: 1
+        overall_score: 1
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      advocate-education:
+        input_hash: b0e00aa3
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/b0e00aa3.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          learning: 2.5
+        overall_score: 2.5
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      advocate-projects:
+        input_hash: a00ecef4
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/a00ecef4.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          ownership: 1
+        overall_score: 1
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      composite-weighted-mean:
+        input_hash: e7be94cf
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/e7be94cf.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          mean: 2.5
+        overall_score: 2.5
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+      composite-llm-judge:
+        input_hash: 9c0c8206
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/9c0c8206.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores:
+          fit: 5.8
+          smart: 2.6
+          hardworking: 3.7
+          trust: 1
+        overall_score: 5.8
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+        confidences:
+          fit: 0.7
+          smart: 0.51
+          hardworking: 0.66
+          trust: 0.94
+    score: 5.8
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-05-19T21:31:10+00:00'
+    score: 4.9
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 44a11c9b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/44a11c9b.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-05-19T21:31:10+00:00'
+    score: 4.9
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 44a11c9b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/44a11c9b.yaml
+        at: '2026-05-19T21:31:10+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I checked recovery after a restart and documented 61 test
+          cases.
+index_hash: 9d0a4cced17c

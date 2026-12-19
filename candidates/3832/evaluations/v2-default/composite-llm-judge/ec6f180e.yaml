@@ -1,0 +1,33 @@
+candidate_id: 3832
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-05T07:46:05+00:00'
+justifications:
+  fit: Generated example. Simulated load changes on a converter prototype. I recorded
+    thermal images at full load and documented 30 test cases.
+  smart: Generated example. Simulated load changes on a converter prototype. I recorded
+    thermal images at full load and documented 30 test cases.
+  hardworking: Generated example. Simulated load changes on a converter prototype.
+    I recorded thermal images at full load and documented 30 test cases.
+  trust: Generated example. Simulated load changes on a converter prototype. I recorded
+    thermal images at full load and documented 30 test cases.
+input_hash: ec6f180e
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/ec6f180e.yaml
+at: '2026-12-05T07:46:05+00:00'
+model: simulated
+scores:
+  fit: 4.0
+  smart: 8.9
+  hardworking: 8.4
+  trust: 6.9
+overall_score: 4.0
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I recorded thermal images at full load and documented 30 test
+  cases.
+confidences:
+  fit: 0.83
+  smart: 0.59
+  hardworking: 0.9
+  trust: 0.72

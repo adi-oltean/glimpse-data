@@ -1,0 +1,27 @@
+id: 3806
+first_name: Parker Demo
+last_name: Example-2806
+title: Software Engineer
+email: sample-2806@example.invalid
+company: Example Workshop 10
+skills:
+- Go
+- Python
+- PostgreSQL
+- TypeScript
+- Kubernetes
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 5
+synced_at: '2026-12-05T19:26:02+00:00'
+applications:
+- id: 4806
+  job_id: 101
+  created_at: '2026-12-02T10:36:02+00:00'
+  updated_at: '2026-12-05T19:26:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

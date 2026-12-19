@@ -1,0 +1,27 @@
+id: 2659
+first_name: Sunny Demo
+last_name: Example-1659
+title: Power Electronics Engineer
+email: sample-1659@example.invalid
+company: Example Works 7
+skills:
+- Thermal analysis
+- PCB
+- PWM
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 7
+schools:
+- Example Technical College 21
+synced_at: '2026-06-20T10:26:10+00:00'
+applications:
+- id: 3659
+  job_id: 103
+  created_at: '2026-06-15T13:06:10+00:00'
+  updated_at: '2026-06-20T10:26:10+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-06-20T10:26:10+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

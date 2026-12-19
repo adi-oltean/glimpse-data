@@ -1,0 +1,25 @@
+id: 1447
+first_name: Avery Demo
+last_name: Example-0447
+title: Power Electronics Engineer
+email: sample-0447@example.invalid
+company: Example Works 16
+skills:
+- PCB
+- GaN
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 16
+schools:
+- Example Technical College 20
+synced_at: '2025-05-10T00:58:50+00:00'
+applications:
+- id: 2447
+  job_id: 103
+  created_at: '2025-05-04T12:25:50+00:00'
+  updated_at: '2025-05-10T00:58:50+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

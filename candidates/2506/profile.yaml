@@ -1,0 +1,25 @@
+id: 2506
+first_name: Sunny Demo
+last_name: Example-1506
+title: Power Electronics Engineer
+email: sample-1506@example.invalid
+company: Example Workshop 6
+skills:
+- DC-DC
+- PCB
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 9
+synced_at: '2026-04-29T17:39:01+00:00'
+applications:
+- id: 3506
+  job_id: 103
+  created_at: '2026-04-23T10:47:01+00:00'
+  updated_at: '2026-04-29T17:39:01+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

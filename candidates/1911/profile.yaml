@@ -1,0 +1,30 @@
+id: 1911
+first_name: Jamie Demo
+last_name: Example-0911
+title: Electrical Engineer
+email: sample-0911@example.invalid
+company: Example Lab 3
+skills:
+- VHDL
+- SystemVerilog
+- Verilog
+- SPI
+- FPGA
+- KiCad
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 24
+synced_at: '2025-10-02T20:23:46+00:00'
+applications:
+- id: 2911
+  job_id: 102
+  created_at: '2025-09-30T00:22:46+00:00'
+  updated_at: '2025-10-02T20:23:46+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-10-02T20:23:46+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

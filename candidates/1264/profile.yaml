@@ -1,0 +1,27 @@
+id: 1264
+first_name: Lee Demo
+last_name: Example-0264
+title: Power Electronics Engineer
+email: sample-0264@example.invalid
+company: Example Lab 15
+skills:
+- GaN
+- DC-DC
+- SPICE
+- PCB
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 15
+schools:
+- Example Technical College 23
+synced_at: '2025-03-08T21:45:56+00:00'
+applications:
+- id: 2264
+  job_id: 103
+  created_at: '2025-03-05T22:03:56+00:00'
+  updated_at: '2025-03-08T21:45:56+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

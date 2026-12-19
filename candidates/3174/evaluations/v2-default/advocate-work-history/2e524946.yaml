@@ -1,0 +1,19 @@
+candidate_id: 3174
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-13T18:05:34+00:00'
+justifications:
+  delivery: Generated example. Traced intermittent reads to a chip-select timing error.
+    I tested the interface at multiple clock rates and documented 47 test cases.
+input_hash: 2e524946
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/2e524946.yaml
+at: '2026-10-13T18:05:34+00:00'
+model: simulated
+scores:
+  delivery: 9.0
+overall_score: 9.0
+brief: Simulated review for electrical-engineer. Traced intermittent reads to a chip-select
+  timing error. I tested the interface at multiple clock rates and documented 47 test
+  cases.

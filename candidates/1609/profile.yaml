@@ -1,0 +1,27 @@
+id: 1609
+first_name: Riley Demo
+last_name: Example-0609
+title: Power Electronics Engineer
+email: sample-0609@example.invalid
+company: Example Workshop 32
+skills:
+- SPICE
+- EMI
+- Thermal analysis
+- DC-DC
+- Magnetics
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 5
+synced_at: '2025-06-30T00:07:10+00:00'
+applications:
+- id: 2609
+  job_id: 103
+  created_at: '2025-06-25T20:22:10+00:00'
+  updated_at: '2025-06-30T00:07:10+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

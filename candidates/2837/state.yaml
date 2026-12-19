@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-08-26T10:04:49+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-08-26T10:04:49+00:00'
+  hash: 7af502c6
+md:
+  ok: true
+  at: '2026-08-26T10:04:49+00:00'
+  hash: 9dcc2ffa
+enrich:
+  ok: true
+  at: '2026-08-26T10:04:49+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-08-26T10:04:49+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 42528f7b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/42528f7b.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.2
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      screener-quality:
+        input_hash: a95fb7cf
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/a95fb7cf.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          specificity: 7.8
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      advocate-work-history:
+        input_hash: c1da925a
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/c1da925a.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          delivery: 4.8
+        overall_score: 4.8
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      advocate-education:
+        input_hash: 0b951313
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/0b951313.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          learning: 6.0
+        overall_score: 6.0
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      advocate-projects:
+        input_hash: 84fe76fb
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/84fe76fb.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          ownership: 6.0
+        overall_score: 6.0
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      composite-weighted-mean:
+        input_hash: 85096a67
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/85096a67.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          mean: 6.36
+        overall_score: 6.36
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+      composite-llm-judge:
+        input_hash: dfc42535
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/dfc42535.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores:
+          fit: 6.0
+          smart: 5.4
+          hardworking: 7.7
+          trust: 5.2
+        overall_score: 6.0
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+        confidences:
+          fit: 0.95
+          smart: 0.81
+          hardworking: 0.79
+          trust: 0.69
+    score: 6.0
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-08-26T10:04:49+00:00'
+    score: 7.2
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 42528f7b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/42528f7b.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-08-26T10:04:49+00:00'
+    score: 7.2
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: 42528f7b
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/42528f7b.yaml
+        at: '2026-08-26T10:04:49+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I added regression tests for edge cases and documented
+          59 test cases.
+index_hash: ab5e4220bf6d

@@ -1,0 +1,28 @@
+id: 2007
+first_name: Ash Demo
+last_name: Example-1007
+title: Electrical Engineer Intern
+email: sample-1007@example.invalid
+company: Example Works 7
+skills:
+- UART
+- SPI
+- Verilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 7
+schools:
+- Example Technical College 13
+synced_at: '2025-11-01T05:31:51+00:00'
+applications:
+- id: 3007
+  job_id: 102
+  created_at: '2025-10-29T11:28:51+00:00'
+  updated_at: '2025-11-01T05:31:51+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-11-01T05:31:51+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

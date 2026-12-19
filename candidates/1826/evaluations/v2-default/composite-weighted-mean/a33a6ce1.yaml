@@ -1,0 +1,18 @@
+candidate_id: 1826
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-09-07T01:55:53+00:00'
+justifications:
+  mean: Generated example. Wrote a collector for out-of-order sensor readings. I profiled
+    memory use at peak load and documented 22 test cases.
+input_hash: a33a6ce1
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/a33a6ce1.yaml
+at: '2025-09-07T01:55:53+00:00'
+model: simulated
+scores:
+  mean: 6.04
+overall_score: 6.04
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I profiled memory use at peak load and documented 22 test cases.

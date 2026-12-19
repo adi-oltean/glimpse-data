@@ -1,0 +1,25 @@
+id: 3209
+first_name: Taylor Demo
+last_name: Example-2209
+title: Software Engineer
+email: sample-2209@example.invalid
+company: Example Workshop 32
+skills:
+- TypeScript
+- Python
+- PostgreSQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 7
+synced_at: '2026-10-15T00:54:17+00:00'
+applications:
+- id: 4209
+  job_id: 101
+  created_at: '2026-10-12T06:11:17+00:00'
+  updated_at: '2026-10-15T00:54:17+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

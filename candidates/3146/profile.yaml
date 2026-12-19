@@ -1,0 +1,26 @@
+id: 3146
+first_name: Remy Demo
+last_name: Example-2146
+title: Software Engineer
+email: sample-2146@example.invalid
+company: Example Studio 10
+skills:
+- TypeScript
+- PostgreSQL
+- SQL
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 21
+synced_at: '2026-10-08T09:54:39+00:00'
+applications:
+- id: 4146
+  job_id: 101
+  created_at: '2026-10-07T00:16:39+00:00'
+  updated_at: '2026-10-08T09:54:39+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

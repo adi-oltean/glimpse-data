@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-10-08T20:26:58+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-10-08T20:26:58+00:00'
+  hash: 721c9430
+md:
+  ok: true
+  at: '2025-10-08T20:26:58+00:00'
+  hash: b4c463ef
+enrich:
+  ok: true
+  at: '2025-10-08T20:26:58+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-10-08T20:26:58+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 2dac83c4
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2dac83c4.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 1
+        overall_score: 1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      screener-quality:
+        input_hash: 51160eff
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/51160eff.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          specificity: 3.4
+        overall_score: 3.4
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      advocate-work-history:
+        input_hash: be150090
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/be150090.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          delivery: 2.6
+        overall_score: 2.6
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      advocate-education:
+        input_hash: 512496c3
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/512496c3.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          learning: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      advocate-projects:
+        input_hash: 4562cc43
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/4562cc43.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          ownership: 5.1
+        overall_score: 5.1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      composite-weighted-mean:
+        input_hash: 263173ce
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/263173ce.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          mean: 3.48
+        overall_score: 3.48
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+      composite-llm-judge:
+        input_hash: d1f64a0b
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/d1f64a0b.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores:
+          fit: 1
+          smart: 3.6
+          hardworking: 3.7
+          trust: 6.7
+        overall_score: 1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+        confidences:
+          fit: 0.67
+          smart: 0.8
+          hardworking: 0.84
+          trust: 0.88
+    score: 1
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-10-08T20:26:58+00:00'
+    score: 1
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 2dac83c4
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2dac83c4.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-10-08T20:26:58+00:00'
+    score: 1
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 2dac83c4
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/2dac83c4.yaml
+        at: '2025-10-08T20:26:58+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I added regression tests for edge cases and documented
+          45 test cases.
+index_hash: f005c7d96549

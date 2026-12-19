@@ -1,0 +1,28 @@
+id: 3526
+first_name: Rowan Demo
+last_name: Example-2526
+title: Power Electronics Engineer
+email: sample-2526@example.invalid
+company: Example Lab 23
+skills:
+- Magnetics
+- PWM
+- Thermal analysis
+- PCB
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 2
+synced_at: '2026-11-11T00:05:43+00:00'
+applications:
+- id: 4526
+  job_id: 103
+  created_at: '2026-11-08T13:40:43+00:00'
+  updated_at: '2026-11-11T00:05:43+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-11T00:05:43+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

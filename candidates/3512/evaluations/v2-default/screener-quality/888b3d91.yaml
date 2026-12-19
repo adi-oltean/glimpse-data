@@ -1,0 +1,18 @@
+candidate_id: 3512
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-10T21:30:31+00:00'
+justifications:
+  specificity: Generated example. Built a replay tool for delayed queue messages.
+    I added regression tests for edge cases and documented 34 test cases.
+input_hash: 888b3d91
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/888b3d91.yaml
+at: '2026-11-10T21:30:31+00:00'
+model: simulated
+scores:
+  specificity: 4.8
+overall_score: 4.8
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I added regression tests for edge cases and documented 34 test cases.

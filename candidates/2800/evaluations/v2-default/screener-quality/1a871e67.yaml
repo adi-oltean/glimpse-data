@@ -1,0 +1,18 @@
+candidate_id: 2800
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-08-11T14:59:07+00:00'
+justifications:
+  specificity: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 9 test cases.
+input_hash: 1a871e67
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/1a871e67.yaml
+at: '2026-08-11T14:59:07+00:00'
+model: simulated
+scores:
+  specificity: 6.1
+overall_score: 6.1
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I checked startup under load and documented 9 test cases.

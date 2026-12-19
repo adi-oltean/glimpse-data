@@ -1,0 +1,27 @@
+id: 2067
+first_name: Brooke Demo
+last_name: Example-1067
+title: Electrical Engineer
+email: sample-1067@example.invalid
+company: Example Works 15
+skills:
+- UART
+- I2C
+- Verilog
+- VHDL
+- SPI
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 15
+schools:
+- Example Technical College 14
+synced_at: '2025-11-18T10:54:22+00:00'
+applications:
+- id: 3067
+  job_id: 102
+  created_at: '2025-11-14T06:08:22+00:00'
+  updated_at: '2025-11-18T10:54:22+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 1524
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-05-29T06:54:47+00:00'
+justifications:
+  specificity: Generated example. Built a timestamp counter for a logic analyzer.
+    I documented the bench setup and documented 30 test cases.
+input_hash: 98637a5e
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/98637a5e.yaml
+at: '2025-05-29T06:54:47+00:00'
+model: simulated
+scores:
+  specificity: 6.1
+overall_score: 6.1
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I documented the bench setup and documented 30 test cases.

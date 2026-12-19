@@ -1,0 +1,18 @@
+candidate_id: 2801
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-08-10T18:22:14+00:00'
+justifications:
+  role_fit: Generated example. Built a keyboard-accessible incident dashboard. I replayed
+    traffic from a test harness and documented 56 test cases.
+input_hash: ebd845ee
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/ebd845ee.yaml
+at: '2026-08-10T18:22:14+00:00'
+model: simulated
+scores:
+  role_fit: 5.2
+overall_score: 5.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I replayed traffic from a test harness and documented 56 test cases.

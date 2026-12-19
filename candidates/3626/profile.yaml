@@ -1,0 +1,27 @@
+id: 3626
+first_name: Linden Demo
+last_name: Example-2626
+title: Software Engineer
+email: sample-2626@example.invalid
+company: Example Studio 24
+skills:
+- PostgreSQL
+- Rust
+- Python
+- SQL
+- TypeScript
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 12
+synced_at: '2026-11-18T08:19:19+00:00'
+applications:
+- id: 4626
+  job_id: 101
+  created_at: '2026-11-16T21:15:19+00:00'
+  updated_at: '2026-11-18T08:19:19+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

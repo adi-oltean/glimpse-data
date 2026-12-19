@@ -1,0 +1,27 @@
+id: 2505
+first_name: Rowan Demo
+last_name: Example-1505
+title: Electrical Engineer
+email: sample-1505@example.invalid
+company: Example Lab 32
+skills:
+- KiCad
+- SystemVerilog
+- I2C
+- VHDL
+- Verilog
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 8
+synced_at: '2026-04-26T06:08:23+00:00'
+applications:
+- id: 3505
+  job_id: 102
+  created_at: '2026-04-23T07:19:23+00:00'
+  updated_at: '2026-04-26T06:08:23+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

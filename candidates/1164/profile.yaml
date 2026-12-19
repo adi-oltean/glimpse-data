@@ -1,0 +1,25 @@
+id: 1164
+first_name: Ash Demo
+last_name: Example-0164
+title: Electrical Engineer
+email: sample-0164@example.invalid
+company: Example Works 15
+skills:
+- UART
+- Verilog
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 15
+schools:
+- Example Technical College 2
+synced_at: '2025-02-10T00:13:56+00:00'
+applications:
+- id: 2164
+  job_id: 102
+  created_at: '2025-02-08T06:16:56+00:00'
+  updated_at: '2025-02-10T00:13:56+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

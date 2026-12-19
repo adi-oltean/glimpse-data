@@ -1,0 +1,25 @@
+id: 3476
+first_name: Sunny Demo
+last_name: Example-2476
+title: Software Engineer
+email: sample-2476@example.invalid
+company: Example Works 6
+skills:
+- Go
+- Redis
+- SQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 6
+schools:
+- Example Technical College 10
+synced_at: '2026-11-09T17:44:11+00:00'
+applications:
+- id: 4476
+  job_id: 101
+  created_at: '2026-11-04T04:19:11+00:00'
+  updated_at: '2026-11-09T17:44:11+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

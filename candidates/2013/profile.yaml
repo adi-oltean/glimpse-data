@@ -1,0 +1,26 @@
+id: 2013
+first_name: River Demo
+last_name: Example-1013
+title: Electrical Engineer Intern
+email: sample-1013@example.invalid
+company: Example Workshop 8
+skills:
+- SPI
+- FPGA
+- VHDL
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Workshop 8
+schools:
+- Example Technical College 15
+synced_at: '2025-10-31T04:20:49+00:00'
+applications:
+- id: 3013
+  job_id: 102
+  created_at: '2025-10-30T19:38:49+00:00'
+  updated_at: '2025-10-31T04:20:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

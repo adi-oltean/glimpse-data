@@ -1,0 +1,25 @@
+id: 1623
+first_name: Eden Demo
+last_name: Example-0623
+title: Electrical Engineer
+email: sample-0623@example.invalid
+company: Example Lab 20
+skills:
+- Verilog
+- VHDL
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 4
+synced_at: '2025-07-02T04:34:54+00:00'
+applications:
+- id: 2623
+  job_id: 102
+  created_at: '2025-06-30T16:38:54+00:00'
+  updated_at: '2025-07-02T04:34:54+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

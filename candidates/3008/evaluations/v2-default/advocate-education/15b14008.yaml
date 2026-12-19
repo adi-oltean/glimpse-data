@@ -1,0 +1,19 @@
+candidate_id: 3008
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-30T12:14:07+00:00'
+justifications:
+  learning: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 34 test cases.
+input_hash: 15b14008
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/15b14008.yaml
+at: '2026-09-30T12:14:07+00:00'
+model: simulated
+scores:
+  learning: 3.7
+overall_score: 3.7
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 34 test
+  cases.

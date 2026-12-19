@@ -1,0 +1,30 @@
+id: 2737
+first_name: Sage Demo
+last_name: Example-1737
+title: Power Electronics Engineer
+email: sample-1737@example.invalid
+company: Example Lab 24
+skills:
+- GaN
+- PWM
+- DC-DC
+- PCB
+- Magnetics
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 24
+schools:
+- Example Technical College 2
+synced_at: '2026-07-15T08:37:25+00:00'
+applications:
+- id: 3737
+  job_id: 103
+  created_at: '2026-07-13T12:42:25+00:00'
+  updated_at: '2026-07-15T08:37:25+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-07-15T08:37:25+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 1789
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-21T06:11:16+00:00'
+justifications:
+  delivery: Generated example. Mapped hot spots on an isolated supply. I compared
+    measurements with the circuit model and documented 16 test cases.
+input_hash: 48f6e117
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/48f6e117.yaml
+at: '2025-08-21T06:11:16+00:00'
+model: simulated
+scores:
+  delivery: 7.9
+overall_score: 7.9
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I compared measurements with the circuit model and documented 16 test cases.

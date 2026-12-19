@@ -1,0 +1,30 @@
+id: 1612
+first_name: Morgan Demo
+last_name: Example-0612
+title: Power Electronics Engineer
+email: sample-0612@example.invalid
+company: Example Workshop 28
+skills:
+- Thermal analysis
+- EMI
+- SPICE
+- DC-DC
+- GaN
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 18
+synced_at: '2025-07-01T23:52:27+00:00'
+applications:
+- id: 2612
+  job_id: 103
+  created_at: '2025-06-26T16:58:27+00:00'
+  updated_at: '2025-07-01T23:52:27+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-07-01T23:52:27+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

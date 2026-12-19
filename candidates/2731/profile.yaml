@@ -1,0 +1,27 @@
+id: 2731
+first_name: Blair Demo
+last_name: Example-1731
+title: Power Electronics Engineer
+email: sample-1731@example.invalid
+company: Example Lab 17
+skills:
+- SPICE
+- DC-DC
+- EMI
+- GaN
+- Magnetics
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 12
+synced_at: '2026-07-14T03:33:01+00:00'
+applications:
+- id: 3731
+  job_id: 103
+  created_at: '2026-07-10T20:43:01+00:00'
+  updated_at: '2026-07-14T03:33:01+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

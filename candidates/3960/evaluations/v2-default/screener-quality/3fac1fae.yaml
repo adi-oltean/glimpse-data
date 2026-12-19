@@ -1,0 +1,18 @@
+candidate_id: 3960
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-16T00:12:54+00:00'
+justifications:
+  specificity: Generated example. Implemented a clock-domain crossing monitor. I tested
+    the interface at multiple clock rates and documented 32 test cases.
+input_hash: 3fac1fae
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/3fac1fae.yaml
+at: '2026-12-16T00:12:54+00:00'
+model: simulated
+scores:
+  specificity: 6.8
+overall_score: 6.8
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I tested the interface at multiple clock rates and documented 32 test cases.

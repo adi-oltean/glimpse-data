@@ -1,0 +1,27 @@
+id: 1573
+first_name: Drew Demo
+last_name: Example-0573
+title: Power Electronics Engineer
+email: sample-0573@example.invalid
+company: Example Lab 8
+skills:
+- PCB
+- GaN
+- Magnetics
+- PWM
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 8
+synced_at: '2025-06-16T22:23:15+00:00'
+applications:
+- id: 2573
+  job_id: 103
+  created_at: '2025-06-14T06:08:15+00:00'
+  updated_at: '2025-06-16T22:23:15+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

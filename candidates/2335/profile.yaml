@@ -1,0 +1,26 @@
+id: 2335
+first_name: Remy Demo
+last_name: Example-1335
+title: Power Electronics Engineer
+email: sample-1335@example.invalid
+company: Example Works 18
+skills:
+- Magnetics
+- PWM
+- GaN
+- DC-DC
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 18
+schools:
+- Example Technical College 4
+synced_at: '2026-02-25T00:57:43+00:00'
+applications:
+- id: 3335
+  job_id: 103
+  created_at: '2026-02-24T07:26:43+00:00'
+  updated_at: '2026-02-25T00:57:43+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

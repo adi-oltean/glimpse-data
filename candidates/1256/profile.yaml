@@ -1,0 +1,27 @@
+id: 1256
+first_name: Eden Demo
+last_name: Example-0256
+title: Software Engineer
+email: sample-0256@example.invalid
+company: Example Workshop 21
+skills:
+- Kubernetes
+- Go
+- Rust
+- Python
+- SQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 5
+synced_at: '2025-03-05T08:36:32+00:00'
+applications:
+- id: 2256
+  job_id: 101
+  created_at: '2025-03-04T06:33:32+00:00'
+  updated_at: '2025-03-05T08:36:32+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-07-24T11:09:38+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2025-07-24T11:09:38+00:00'
+  hash: a0771396
+md:
+  ok: true
+  at: '2025-07-24T11:09:38+00:00'
+  hash: 7ad8aadf
+enrich:
+  ok: true
+  at: '2025-07-24T11:09:38+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-07-24T11:09:38+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: '29272093'
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/29272093.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.8
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      screener-quality:
+        input_hash: f0a63f12
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/f0a63f12.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          specificity: 5.2
+        overall_score: 5.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      advocate-work-history:
+        input_hash: 4776c008
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/4776c008.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          delivery: 8.2
+        overall_score: 8.2
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      advocate-education:
+        input_hash: 2135b3cf
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/2135b3cf.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          learning: 6.6
+        overall_score: 6.6
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      advocate-projects:
+        input_hash: a5e4ce1e
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/a5e4ce1e.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          ownership: 4.1
+        overall_score: 4.1
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      composite-weighted-mean:
+        input_hash: 73a52bd8
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/73a52bd8.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          mean: 6.38
+        overall_score: 6.38
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+      composite-llm-judge:
+        input_hash: fda4b85d
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/fda4b85d.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores:
+          fit: 8.6
+          smart: 4.8
+          hardworking: 4.6
+          trust: 5.9
+        overall_score: 8.6
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+        confidences:
+          fit: 0.83
+          smart: 0.8
+          hardworking: 0.7
+          trust: 0.62
+    score: 8.6
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-07-24T11:09:38+00:00'
+    score: 7.8
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: '29272093'
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/29272093.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-07-24T11:09:38+00:00'
+    score: 7.8
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: '29272093'
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/29272093.yaml
+        at: '2025-07-24T11:09:38+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.8
+        brief: Simulated review for software-engineer. Reworked a ledger query to
+          avoid duplicate payment rows. I added regression tests for edge cases and
+          documented 22 test cases.
+index_hash: b57b18f466bd

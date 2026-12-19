@@ -1,0 +1,18 @@
+candidate_id: 2273
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-02-03T03:47:45+00:00'
+justifications:
+  mean: Generated example. Built a replay tool for delayed queue messages. I profiled
+    memory use at peak load and documented 31 test cases.
+input_hash: be00d777
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/be00d777.yaml
+at: '2026-02-03T03:47:45+00:00'
+model: simulated
+scores:
+  mean: 6.58
+overall_score: 6.58
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I profiled memory use at peak load and documented 31 test cases.

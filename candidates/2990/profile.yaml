@@ -1,0 +1,25 @@
+id: 2990
+first_name: Morgan Demo
+last_name: Example-1990
+title: Software Engineer
+email: sample-1990@example.invalid
+company: Example Lab 5
+skills:
+- SQL
+- Redis
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 5
+schools:
+- Example Technical College 5
+synced_at: '2026-09-25T23:28:44+00:00'
+applications:
+- id: 3990
+  job_id: 101
+  created_at: '2026-09-24T06:31:44+00:00'
+  updated_at: '2026-09-25T23:28:44+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 3413
+first_name: Mika Demo
+last_name: Example-2413
+title: Software Engineer
+email: sample-2413@example.invalid
+company: Example Lab 1
+skills:
+- Kubernetes
+- TypeScript
+- PostgreSQL
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 6
+synced_at: '2026-10-29T13:46:41+00:00'
+applications:
+- id: 4413
+  job_id: 101
+  created_at: '2026-10-29T01:35:41+00:00'
+  updated_at: '2026-10-29T13:46:41+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

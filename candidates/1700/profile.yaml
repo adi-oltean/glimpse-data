@@ -1,0 +1,30 @@
+id: 1700
+first_name: Eden Demo
+last_name: Example-0700
+title: Software Engineer
+email: sample-0700@example.invalid
+company: Example Lab 29
+skills:
+- SQL
+- TypeScript
+- Python
+- PostgreSQL
+- Go
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 29
+schools:
+- Example Technical College 13
+synced_at: '2025-07-24T11:09:38+00:00'
+applications:
+- id: 2700
+  job_id: 101
+  created_at: '2025-07-23T18:59:38+00:00'
+  updated_at: '2025-07-24T11:09:38+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-07-24T11:09:38+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

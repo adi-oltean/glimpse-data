@@ -1,0 +1,18 @@
+candidate_id: 2012
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-11-05T19:20:20+00:00'
+justifications:
+  delivery: Generated example. Built a replay tool for delayed queue messages. I added
+    regression tests for edge cases and documented 6 test cases.
+input_hash: f76cc7bc
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/f76cc7bc.yaml
+at: '2025-11-05T19:20:20+00:00'
+model: simulated
+scores:
+  delivery: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I added regression tests for edge cases and documented 6 test cases.

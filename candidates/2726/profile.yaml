@@ -1,0 +1,26 @@
+id: 2726
+first_name: Remy Demo
+last_name: Example-1726
+title: Software Engineer
+email: sample-1726@example.invalid
+company: Example Lab 20
+skills:
+- SQL
+- Redis
+- TypeScript
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 24
+synced_at: '2026-07-10T14:50:07+00:00'
+applications:
+- id: 3726
+  job_id: 101
+  created_at: '2026-07-10T02:20:07+00:00'
+  updated_at: '2026-07-10T14:50:07+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

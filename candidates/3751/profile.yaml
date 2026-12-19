@@ -1,0 +1,27 @@
+id: 3751
+first_name: Drew Demo
+last_name: Example-2751
+title: Power Electronics Engineer
+email: sample-2751@example.invalid
+company: Example Works 23
+skills:
+- Magnetics
+- PWM
+- PCB
+- SPICE
+- DC-DC
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 23
+schools:
+- Example Technical College 1
+synced_at: '2026-11-29T14:58:13+00:00'
+applications:
+- id: 4751
+  job_id: 103
+  created_at: '2026-11-27T14:02:13+00:00'
+  updated_at: '2026-11-29T14:58:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

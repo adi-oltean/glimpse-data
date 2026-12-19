@@ -1,0 +1,28 @@
+id: 2644
+first_name: Sage Demo
+last_name: Example-1644
+title: Power Electronics Engineer
+email: sample-1644@example.invalid
+company: Example Studio 26
+skills:
+- DC-DC
+- Thermal analysis
+- GaN
+- SPICE
+- Magnetics
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 1
+synced_at: '2026-06-12T07:22:56+00:00'
+applications:
+- id: 3644
+  job_id: 103
+  created_at: '2026-06-09T18:22:56+00:00'
+  updated_at: '2026-06-12T07:22:56+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

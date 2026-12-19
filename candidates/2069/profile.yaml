@@ -1,0 +1,29 @@
+id: 2069
+first_name: Jamie Demo
+last_name: Example-1069
+title: Software Engineer Intern
+email: sample-1069@example.invalid
+company: Example Lab 20
+skills:
+- Python
+- PostgreSQL
+- Kubernetes
+- Redis
+- Rust
+- SQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 15
+synced_at: '2025-11-23T00:34:11+00:00'
+applications:
+- id: 3069
+  job_id: 101
+  created_at: '2025-11-17T00:44:11+00:00'
+  updated_at: '2025-11-23T00:34:11+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

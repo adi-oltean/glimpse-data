@@ -1,0 +1,25 @@
+id: 2215
+first_name: Robin Demo
+last_name: Example-1215
+title: Power Electronics Engineer
+email: sample-1215@example.invalid
+company: Example Lab 26
+skills:
+- PCB
+- PWM
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 26
+schools:
+- Example Technical College 3
+synced_at: '2026-01-08T19:15:30+00:00'
+applications:
+- id: 3215
+  job_id: 103
+  created_at: '2026-01-07T10:32:30+00:00'
+  updated_at: '2026-01-08T19:15:30+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

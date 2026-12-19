@@ -1,0 +1,28 @@
+id: 1507
+first_name: Taylor Demo
+last_name: Example-0507
+title: Power Electronics Engineer
+email: sample-0507@example.invalid
+company: Example Studio 3
+skills:
+- GaN
+- PCB
+- Magnetics
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 3
+schools:
+- Example Technical College 3
+synced_at: '2025-05-23T02:22:45+00:00'
+applications:
+- id: 2507
+  job_id: 103
+  created_at: '2025-05-22T09:10:45+00:00'
+  updated_at: '2025-05-23T02:22:45+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-05-23T02:22:45+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

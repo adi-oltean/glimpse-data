@@ -1,0 +1,18 @@
+candidate_id: 1979
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-10-20T00:15:19+00:00'
+justifications:
+  mean: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 17 test cases.
+input_hash: ccf4d21d
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/ccf4d21d.yaml
+at: '2025-10-20T00:15:19+00:00'
+model: simulated
+scores:
+  mean: 7.54
+overall_score: 7.54
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 17 test cases.

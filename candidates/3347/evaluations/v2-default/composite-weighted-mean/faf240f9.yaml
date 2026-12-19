@@ -1,0 +1,18 @@
+candidate_id: 3347
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-30T06:06:39+00:00'
+justifications:
+  mean: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 28 test cases.
+input_hash: faf240f9
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/faf240f9.yaml
+at: '2026-10-30T06:06:39+00:00'
+model: simulated
+scores:
+  mean: 5.76
+overall_score: 5.76
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 28 test cases.

@@ -1,0 +1,25 @@
+id: 1791
+first_name: Morgan Demo
+last_name: Example-0791
+title: Electrical Engineer
+email: sample-0791@example.invalid
+company: Example Works 2
+skills:
+- UART
+- SystemVerilog
+- SPI
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 2
+schools:
+- Example Technical College 17
+synced_at: '2025-08-23T04:35:20+00:00'
+applications:
+- id: 2791
+  job_id: 102
+  created_at: '2025-08-20T10:06:20+00:00'
+  updated_at: '2025-08-23T04:35:20+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

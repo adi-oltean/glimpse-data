@@ -1,0 +1,25 @@
+id: 1775
+first_name: Jamie Demo
+last_name: Example-0775
+title: Software Engineer
+email: sample-0775@example.invalid
+company: Example Lab 17
+skills:
+- Rust
+- Go
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 19
+synced_at: '2025-08-21T03:25:41+00:00'
+applications:
+- id: 2775
+  job_id: 101
+  created_at: '2025-08-14T07:12:41+00:00'
+  updated_at: '2025-08-21T03:25:41+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

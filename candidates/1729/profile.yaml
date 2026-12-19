@@ -1,0 +1,29 @@
+id: 1729
+first_name: Casey Demo
+last_name: Example-0729
+title: Power Electronics Engineer
+email: sample-0729@example.invalid
+company: Example Studio 8
+skills:
+- DC-DC
+- Magnetics
+- GaN
+- Thermal analysis
+- EMI
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 10
+synced_at: '2025-07-31T21:30:27+00:00'
+applications:
+- id: 2729
+  job_id: 103
+  created_at: '2025-07-31T17:59:27+00:00'
+  updated_at: '2025-07-31T21:30:27+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-07-31T21:30:27+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

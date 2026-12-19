@@ -1,0 +1,25 @@
+id: 3904
+first_name: Kai Demo
+last_name: Example-2904
+title: Power Electronics Engineer
+email: sample-2904@example.invalid
+company: Example Works 23
+skills:
+- SPICE
+- Thermal analysis
+- Magnetics
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 23
+schools:
+- Example Technical College 12
+synced_at: '2026-12-12T22:27:37+00:00'
+applications:
+- id: 4904
+  job_id: 103
+  created_at: '2026-12-09T19:21:37+00:00'
+  updated_at: '2026-12-12T22:27:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

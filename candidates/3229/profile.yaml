@@ -1,0 +1,25 @@
+id: 3229
+first_name: Cedar Demo
+last_name: Example-2229
+title: Power Electronics Engineer
+email: sample-2229@example.invalid
+company: Example Workshop 19
+skills:
+- EMI
+- SPICE
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 1
+synced_at: '2026-10-16T19:56:11+00:00'
+applications:
+- id: 4229
+  job_id: 103
+  created_at: '2026-10-14T07:36:11+00:00'
+  updated_at: '2026-10-16T19:56:11+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

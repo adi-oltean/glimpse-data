@@ -1,0 +1,18 @@
+candidate_id: 1757
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-08-14T19:16:16+00:00'
+justifications:
+  learning: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I added regression tests for edge cases and documented 11 test cases.
+input_hash: fcdea52c
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/fcdea52c.yaml
+at: '2025-08-14T19:16:16+00:00'
+model: simulated
+scores:
+  learning: 3.9
+overall_score: 3.9
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 11 test cases.

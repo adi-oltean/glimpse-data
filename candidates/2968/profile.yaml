@@ -1,0 +1,27 @@
+id: 2968
+first_name: Rowan Demo
+last_name: Example-1968
+title: Power Electronics Engineer
+email: sample-1968@example.invalid
+company: Example Works 22
+skills:
+- GaN
+- PCB
+- PWM
+- DC-DC
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 22
+schools:
+- Example Technical College 22
+synced_at: '2026-09-29T08:47:46+00:00'
+applications:
+- id: 3968
+  job_id: 103
+  created_at: '2026-09-22T12:30:46+00:00'
+  updated_at: '2026-09-29T08:47:46+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

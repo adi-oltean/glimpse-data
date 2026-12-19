@@ -1,0 +1,18 @@
+candidate_id: 3626
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-18T08:19:19+00:00'
+justifications:
+  learning: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 12 test cases.
+input_hash: 181c420f
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/181c420f.yaml
+at: '2026-11-18T08:19:19+00:00'
+model: simulated
+scores:
+  learning: 8.1
+overall_score: 8.1
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 12 test cases.

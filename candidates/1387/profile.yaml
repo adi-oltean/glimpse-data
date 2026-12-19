@@ -1,0 +1,27 @@
+id: 1387
+first_name: Robin Demo
+last_name: Example-0387
+title: Power Electronics Engineer
+email: sample-0387@example.invalid
+company: Example Works 30
+skills:
+- GaN
+- DC-DC
+- EMI
+- Magnetics
+- SPICE
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 30
+schools:
+- Example Technical College 11
+synced_at: '2025-04-14T05:55:54+00:00'
+applications:
+- id: 2387
+  job_id: 103
+  created_at: '2025-04-13T01:42:54+00:00'
+  updated_at: '2025-04-14T05:55:54+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

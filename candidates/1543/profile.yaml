@@ -1,0 +1,28 @@
+id: 1543
+first_name: Kai Demo
+last_name: Example-0543
+title: Power Electronics Engineer
+email: sample-0543@example.invalid
+company: Example Studio 26
+skills:
+- EMI
+- DC-DC
+- Thermal analysis
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 18
+synced_at: '2025-06-07T20:36:42+00:00'
+applications:
+- id: 2543
+  job_id: 103
+  created_at: '2025-06-06T20:52:42+00:00'
+  updated_at: '2025-06-07T20:36:42+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-06-07T20:36:42+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

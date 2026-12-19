@@ -1,0 +1,18 @@
+candidate_id: 2752
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-07-26T14:35:04+00:00'
+justifications:
+  specificity: Generated example. Compared switching losses in two gate driver designs.
+    I checked startup under load and documented 30 test cases.
+input_hash: ae0b8061
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/ae0b8061.yaml
+at: '2026-07-26T14:35:04+00:00'
+model: simulated
+scores:
+  specificity: 3.8
+overall_score: 3.8
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I checked startup under load and documented 30 test cases.

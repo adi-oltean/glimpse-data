@@ -1,0 +1,26 @@
+id: 1813
+first_name: Casey Demo
+last_name: Example-0813
+title: Power Electronics Engineer
+email: sample-0813@example.invalid
+company: Example Workshop 28
+skills:
+- DC-DC
+- SPICE
+- PWM
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 23
+synced_at: '2025-08-30T04:46:17+00:00'
+applications:
+- id: 2813
+  job_id: 103
+  created_at: '2025-08-28T07:25:17+00:00'
+  updated_at: '2025-08-30T04:46:17+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

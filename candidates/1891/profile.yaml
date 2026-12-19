@@ -1,0 +1,26 @@
+id: 1891
+first_name: Lee Demo
+last_name: Example-0891
+title: Power Electronics Engineer
+email: sample-0891@example.invalid
+company: Example Lab 30
+skills:
+- DC-DC
+- Thermal analysis
+- PWM
+- PCB
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 22
+synced_at: '2025-09-27T16:07:37+00:00'
+applications:
+- id: 2891
+  job_id: 103
+  created_at: '2025-09-20T17:56:37+00:00'
+  updated_at: '2025-09-27T16:07:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

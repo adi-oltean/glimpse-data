@@ -1,0 +1,26 @@
+id: 3853
+first_name: Taylor Demo
+last_name: Example-2853
+title: Power Electronics Engineer
+email: sample-2853@example.invalid
+company: Example Workshop 24
+skills:
+- PWM
+- DC-DC
+- Magnetics
+- SPICE
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Workshop 24
+schools:
+- Example Technical College 17
+synced_at: '2026-12-11T18:29:31+00:00'
+applications:
+- id: 4853
+  job_id: 103
+  created_at: '2026-12-06T09:28:31+00:00'
+  updated_at: '2026-12-11T18:29:31+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

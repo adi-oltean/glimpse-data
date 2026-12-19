@@ -1,0 +1,28 @@
+id: 2003
+first_name: Morgan Demo
+last_name: Example-1003
+title: Software Engineer
+email: sample-1003@example.invalid
+company: Example Lab 17
+skills:
+- Python
+- PostgreSQL
+- Rust
+- SQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 9
+synced_at: '2025-11-01T12:37:46+00:00'
+applications:
+- id: 3003
+  job_id: 101
+  created_at: '2025-10-28T10:03:46+00:00'
+  updated_at: '2025-11-01T12:37:46+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-11-01T12:37:46+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

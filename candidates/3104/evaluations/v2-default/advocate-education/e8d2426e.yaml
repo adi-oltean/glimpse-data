@@ -1,0 +1,18 @@
+candidate_id: 3104
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-04T22:58:26+00:00'
+justifications:
+  learning: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 38 test cases.
+input_hash: e8d2426e
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/e8d2426e.yaml
+at: '2026-10-04T22:58:26+00:00'
+model: simulated
+scores:
+  learning: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 38 test cases.

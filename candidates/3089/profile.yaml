@@ -1,0 +1,27 @@
+id: 3089
+first_name: Jules Demo
+last_name: Example-2089
+title: Software Engineer
+email: sample-2089@example.invalid
+company: Example Workshop 4
+skills:
+- SQL
+- Kubernetes
+- Redis
+- PostgreSQL
+- Go
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 20
+synced_at: '2026-10-03T04:47:39+00:00'
+applications:
+- id: 4089
+  job_id: 101
+  created_at: '2026-10-02T22:13:39+00:00'
+  updated_at: '2026-10-03T04:47:39+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

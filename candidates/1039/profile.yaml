@@ -1,0 +1,28 @@
+id: 1039
+first_name: Ash Demo
+last_name: Example-0039
+title: Power Electronics Engineer
+email: sample-0039@example.invalid
+company: Example Lab 17
+skills:
+- GaN
+- PWM
+- PCB
+- DC-DC
+- EMI
+- SPICE
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 17
+schools:
+- Example Technical College 21
+synced_at: '2025-01-05T20:25:09+00:00'
+applications:
+- id: 2039
+  job_id: 103
+  created_at: '2024-12-31T06:14:09+00:00'
+  updated_at: '2025-01-05T20:25:09+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 3677
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-26T14:10:09+00:00'
+justifications:
+  ownership: Generated example. Created a streaming parser for compressed trace files.
+    I added regression tests for edge cases and documented 42 test cases.
+input_hash: 9287d1a1
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/9287d1a1.yaml
+at: '2026-11-26T14:10:09+00:00'
+model: simulated
+scores:
+  ownership: 3.4
+overall_score: 3.4
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I added regression tests for edge cases and documented 42 test cases.

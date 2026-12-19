@@ -1,0 +1,27 @@
+id: 2449
+first_name: Blair Demo
+last_name: Example-1449
+title: Power Electronics Engineer
+email: sample-1449@example.invalid
+company: Example Workshop 18
+skills:
+- PWM
+- Magnetics
+- Thermal analysis
+- DC-DC
+- GaN
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 3
+synced_at: '2026-04-03T13:10:45+00:00'
+applications:
+- id: 3449
+  job_id: 103
+  created_at: '2026-04-03T08:11:45+00:00'
+  updated_at: '2026-04-03T13:10:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

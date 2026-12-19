@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-23T12:32:50+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-23T12:32:50+00:00'
+  hash: cba14f04
+md:
+  ok: true
+  at: '2026-10-23T12:32:50+00:00'
+  hash: 6e21ce1b
+enrich:
+  ok: true
+  at: '2026-10-23T12:32:50+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-23T12:32:50+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: bf5c3bf5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/bf5c3bf5.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.5
+        overall_score: 3.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      screener-quality:
+        input_hash: 457fbf45
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/457fbf45.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          specificity: 6.4
+        overall_score: 6.4
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      advocate-work-history:
+        input_hash: 238c977a
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/238c977a.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          delivery: 4.2
+        overall_score: 4.2
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      advocate-education:
+        input_hash: ecb2eef0
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/ecb2eef0.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          learning: 9.5
+        overall_score: 9.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      advocate-projects:
+        input_hash: 64696a94
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/64696a94.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          ownership: 6.5
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      composite-weighted-mean:
+        input_hash: 4b8fe24f
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/4b8fe24f.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          mean: 6.02
+        overall_score: 6.02
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+      composite-llm-judge:
+        input_hash: 3afc2536
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/3afc2536.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores:
+          fit: 3.8
+          smart: 4.8
+          hardworking: 6.7
+          trust: 4.3
+        overall_score: 3.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+        confidences:
+          fit: 0.71
+          smart: 0.56
+          hardworking: 0.55
+          trust: 0.73
+    score: 3.8
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-23T12:32:50+00:00'
+    score: 3.5
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: bf5c3bf5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/bf5c3bf5.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-23T12:32:50+00:00'
+    score: 3.5
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: bf5c3bf5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/bf5c3bf5.yaml
+        at: '2026-10-23T12:32:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I checked startup under load and documented
+          34 test cases.
+index_hash: 83fe86d72df8

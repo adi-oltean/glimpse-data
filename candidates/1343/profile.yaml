@@ -1,0 +1,26 @@
+id: 1343
+first_name: River Demo
+last_name: Example-0343
+title: Software Engineer
+email: sample-0343@example.invalid
+company: Example Lab 1
+skills:
+- Python
+- Redis
+- TypeScript
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 5
+synced_at: '2025-04-05T19:18:00+00:00'
+applications:
+- id: 2343
+  job_id: 101
+  created_at: '2025-03-31T12:42:00+00:00'
+  updated_at: '2025-04-05T19:18:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

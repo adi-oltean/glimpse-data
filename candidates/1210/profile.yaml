@@ -1,0 +1,30 @@
+id: 1210
+first_name: River Demo
+last_name: Example-0210
+title: Power Electronics Engineer
+email: sample-0210@example.invalid
+company: Example Works 14
+skills:
+- EMI
+- SPICE
+- Magnetics
+- GaN
+- Thermal analysis
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 14
+schools:
+- Example Technical College 21
+synced_at: '2025-02-22T03:05:29+00:00'
+applications:
+- id: 2210
+  job_id: 103
+  created_at: '2025-02-20T08:58:29+00:00'
+  updated_at: '2025-02-22T03:05:29+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-02-22T03:05:29+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

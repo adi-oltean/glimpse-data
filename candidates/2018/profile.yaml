@@ -1,0 +1,27 @@
+id: 2018
+first_name: Brooke Demo
+last_name: Example-1018
+title: Software Engineer
+email: sample-1018@example.invalid
+company: Example Works 23
+skills:
+- Python
+- SQL
+- Redis
+- Kubernetes
+- PostgreSQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 23
+schools:
+- Example Technical College 16
+synced_at: '2025-11-07T06:59:40+00:00'
+applications:
+- id: 3018
+  job_id: 101
+  created_at: '2025-11-01T08:06:40+00:00'
+  updated_at: '2025-11-07T06:59:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

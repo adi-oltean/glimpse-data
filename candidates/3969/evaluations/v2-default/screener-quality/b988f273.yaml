@@ -1,0 +1,18 @@
+candidate_id: 3969
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-16T11:54:53+00:00'
+justifications:
+  specificity: Generated example. Added a diagnostic port to a motor controller. I
+    documented the bench setup and documented 51 test cases.
+input_hash: b988f273
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/b988f273.yaml
+at: '2026-12-16T11:54:53+00:00'
+model: simulated
+scores:
+  specificity: 4.4
+overall_score: 4.4
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I documented the bench setup and documented 51 test cases.

@@ -1,0 +1,28 @@
+id: 1580
+first_name: Avery Demo
+last_name: Example-0580
+title: Software Engineer
+email: sample-0580@example.invalid
+company: Example Studio 10
+skills:
+- Python
+- Go
+- Kubernetes
+- Redis
+- PostgreSQL
+- TypeScript
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 10
+synced_at: '2025-06-16T20:30:29+00:00'
+applications:
+- id: 2580
+  job_id: 101
+  created_at: '2025-06-16T10:05:29+00:00'
+  updated_at: '2025-06-16T20:30:29+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

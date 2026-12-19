@@ -1,0 +1,18 @@
+candidate_id: 2687
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-06-29T05:59:07+00:00'
+justifications:
+  specificity: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I added regression tests for edge cases and documented 22 test cases.
+input_hash: 0350e917
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/0350e917.yaml
+at: '2026-06-29T05:59:07+00:00'
+model: simulated
+scores:
+  specificity: 6.8
+overall_score: 6.8
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 22 test cases.

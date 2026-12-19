@@ -1,0 +1,28 @@
+id: 3644
+first_name: Eden Demo
+last_name: Example-2644
+title: Software Engineer
+email: sample-2644@example.invalid
+company: Example Studio 25
+skills:
+- PostgreSQL
+- SQL
+- Rust
+- Python
+- Kubernetes
+- Redis
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 25
+schools:
+- Example Technical College 15
+synced_at: '2026-11-21T01:29:13+00:00'
+applications:
+- id: 4644
+  job_id: 101
+  created_at: '2026-11-18T10:10:13+00:00'
+  updated_at: '2026-11-21T01:29:13+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,19 @@
+candidate_id: 3928
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-12T10:17:29+00:00'
+justifications:
+  role_fit: Generated example. Simulated load changes on a converter prototype. I
+    compared measurements with the circuit model and documented 5 test cases.
+input_hash: 40bd1f65
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/40bd1f65.yaml
+at: '2026-12-12T10:17:29+00:00'
+model: simulated
+scores:
+  role_fit: 5.9
+overall_score: 5.9
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I compared measurements with the circuit model and documented
+  5 test cases.

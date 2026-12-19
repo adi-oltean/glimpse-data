@@ -1,0 +1,29 @@
+id: 1586
+first_name: Indigo Demo
+last_name: Example-0586
+title: Software Engineer
+email: sample-0586@example.invalid
+company: Example Workshop 29
+skills:
+- PostgreSQL
+- Rust
+- Python
+- TypeScript
+- SQL
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 29
+schools:
+- Example Technical College 18
+synced_at: '2025-06-20T22:34:33+00:00'
+applications:
+- id: 2586
+  job_id: 101
+  created_at: '2025-06-19T06:16:33+00:00'
+  updated_at: '2025-06-20T22:34:33+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-06-20T22:34:33+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

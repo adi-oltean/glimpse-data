@@ -1,0 +1,18 @@
+candidate_id: 3467
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-06T16:36:45+00:00'
+justifications:
+  specificity: Generated example. Partitioned an event store by ingestion date. I
+    replayed traffic from a test harness and documented 41 test cases.
+input_hash: ae177cf8
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/ae177cf8.yaml
+at: '2026-11-06T16:36:45+00:00'
+model: simulated
+scores:
+  specificity: 1
+overall_score: 1
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 41 test cases.

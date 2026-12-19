@@ -1,0 +1,28 @@
+id: 1255
+first_name: Remy Demo
+last_name: Example-0255
+title: Power Electronics Engineer Intern
+email: sample-0255@example.invalid
+company: Example Lab 4
+skills:
+- PCB
+- PWM
+- SPICE
+- Magnetics
+- GaN
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 6
+synced_at: '2025-03-05T02:06:36+00:00'
+applications:
+- id: 2255
+  job_id: 103
+  created_at: '2025-03-04T04:15:36+00:00'
+  updated_at: '2025-03-05T02:06:36+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

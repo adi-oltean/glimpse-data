@@ -1,0 +1,26 @@
+id: 1334
+first_name: Reese Demo
+last_name: Example-0334
+title: Software Engineer Intern
+email: sample-0334@example.invalid
+company: Example Studio 9
+skills:
+- TypeScript
+- PostgreSQL
+- Redis
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 9
+schools:
+- Example Technical College 8
+synced_at: '2025-04-01T23:18:53+00:00'
+applications:
+- id: 2334
+  job_id: 101
+  created_at: '2025-03-29T10:42:53+00:00'
+  updated_at: '2025-04-01T23:18:53+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

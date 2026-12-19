@@ -1,0 +1,18 @@
+candidate_id: 1917
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-06T05:08:47+00:00'
+justifications:
+  role_fit: Generated example. Added a diagnostic port to a motor controller. I documented
+    the bench setup and documented 29 test cases.
+input_hash: 6ac0e90e
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/6ac0e90e.yaml
+at: '2025-10-06T05:08:47+00:00'
+model: simulated
+scores:
+  role_fit: 6.6
+overall_score: 6.6
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I documented the bench setup and documented 29 test cases.

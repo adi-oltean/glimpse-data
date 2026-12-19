@@ -1,0 +1,26 @@
+id: 2310
+first_name: Casey Demo
+last_name: Example-1310
+title: Electrical Engineer
+email: sample-1310@example.invalid
+company: Example Workshop 30
+skills:
+- KiCad
+- SystemVerilog
+- VHDL
+- Verilog
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Workshop 30
+schools:
+- Example Technical College 12
+synced_at: '2026-02-15T20:15:47+00:00'
+applications:
+- id: 3310
+  job_id: 102
+  created_at: '2026-02-14T18:31:47+00:00'
+  updated_at: '2026-02-15T20:15:47+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

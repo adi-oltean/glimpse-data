@@ -1,0 +1,28 @@
+id: 1763
+first_name: Jamie Demo
+last_name: Example-0763
+title: Software Engineer
+email: sample-0763@example.invalid
+company: Example Lab 3
+skills:
+- Redis
+- Rust
+- Go
+- Kubernetes
+- TypeScript
+- Python
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 18
+synced_at: '2025-08-15T14:09:08+00:00'
+applications:
+- id: 2763
+  job_id: 101
+  created_at: '2025-08-11T01:44:08+00:00'
+  updated_at: '2025-08-15T14:09:08+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,32 @@
+candidate_id: 3974
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-18T00:00:00+00:00'
+justifications:
+  fit: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 60 test cases.
+  smart: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 60 test cases.
+  hardworking: Generated example. Built a keyboard-accessible incident dashboard.
+    I checked recovery after a restart and documented 60 test cases.
+  trust: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 60 test cases.
+input_hash: e04f164e
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e04f164e.yaml
+at: '2026-12-18T00:00:00+00:00'
+model: simulated
+scores:
+  fit: 5.3
+  smart: 3.3
+  hardworking: 1.6
+  trust: 6.9
+overall_score: 5.3
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 60 test cases.
+confidences:
+  fit: 0.82
+  smart: 0.83
+  hardworking: 0.77
+  trust: 0.73

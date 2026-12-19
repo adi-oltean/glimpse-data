@@ -1,0 +1,27 @@
+id: 3961
+first_name: Linden Demo
+last_name: Example-2961
+title: Power Electronics Engineer
+email: sample-2961@example.invalid
+company: Example Lab 30
+skills:
+- DC-DC
+- GaN
+- Thermal analysis
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 19
+synced_at: '2026-12-14T02:35:06+00:00'
+applications:
+- id: 4961
+  job_id: 103
+  created_at: '2026-12-14T01:43:06+00:00'
+  updated_at: '2026-12-14T02:35:06+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-12-14T02:35:06+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

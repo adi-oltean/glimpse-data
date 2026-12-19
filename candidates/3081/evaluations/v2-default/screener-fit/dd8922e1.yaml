@@ -1,0 +1,18 @@
+candidate_id: 3081
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-03T10:05:41+00:00'
+justifications:
+  role_fit: Generated example. Built a timestamp counter for a logic analyzer. I captured
+    traces on a logic analyzer and documented 24 test cases.
+input_hash: dd8922e1
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/dd8922e1.yaml
+at: '2026-10-03T10:05:41+00:00'
+model: simulated
+scores:
+  role_fit: 2.4
+overall_score: 2.4
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I captured traces on a logic analyzer and documented 24 test cases.

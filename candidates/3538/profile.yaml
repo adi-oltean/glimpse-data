@@ -1,0 +1,27 @@
+id: 3538
+first_name: Drew Demo
+last_name: Example-2538
+title: Power Electronics Engineer
+email: sample-2538@example.invalid
+company: Example Studio 5
+skills:
+- DC-DC
+- EMI
+- GaN
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 15
+synced_at: '2026-11-10T22:05:33+00:00'
+applications:
+- id: 4538
+  job_id: 103
+  created_at: '2026-11-09T16:18:33+00:00'
+  updated_at: '2026-11-10T22:05:33+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-11-10T22:05:33+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 3544
+first_name: Ash Demo
+last_name: Example-2544
+title: Power Electronics Engineer
+email: sample-2544@example.invalid
+company: Example Lab 18
+skills:
+- EMI
+- Magnetics
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 6
+synced_at: '2026-11-16T18:10:33+00:00'
+applications:
+- id: 4544
+  job_id: 103
+  created_at: '2026-11-09T23:37:33+00:00'
+  updated_at: '2026-11-16T18:10:33+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

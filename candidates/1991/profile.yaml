@@ -1,0 +1,28 @@
+id: 1991
+first_name: Jamie Demo
+last_name: Example-0991
+title: Software Engineer
+email: sample-0991@example.invalid
+company: Example Lab 2
+skills:
+- Kubernetes
+- TypeScript
+- Rust
+- Redis
+- PostgreSQL
+- Python
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 2
+schools:
+- Example Technical College 19
+synced_at: '2025-10-22T22:17:50+00:00'
+applications:
+- id: 2991
+  job_id: 101
+  created_at: '2025-10-22T14:37:50+00:00'
+  updated_at: '2025-10-22T22:17:50+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

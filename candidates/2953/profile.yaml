@@ -1,0 +1,28 @@
+id: 2953
+first_name: Blair Demo
+last_name: Example-1953
+title: Power Electronics Engineer Intern
+email: sample-1953@example.invalid
+company: Example Works 14
+skills:
+- GaN
+- PWM
+- Thermal analysis
+- DC-DC
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 14
+schools:
+- Example Technical College 10
+synced_at: '2026-09-21T14:44:02+00:00'
+applications:
+- id: 3953
+  job_id: 103
+  created_at: '2026-09-21T13:04:02+00:00'
+  updated_at: '2026-09-21T14:44:02+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

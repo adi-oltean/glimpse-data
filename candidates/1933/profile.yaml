@@ -1,0 +1,26 @@
+id: 1933
+first_name: Remy Demo
+last_name: Example-0933
+title: Power Electronics Engineer
+email: sample-0933@example.invalid
+company: Example Workshop 26
+skills:
+- SPICE
+- PWM
+- DC-DC
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 7
+synced_at: '2025-10-11T03:39:14+00:00'
+applications:
+- id: 2933
+  job_id: 103
+  created_at: '2025-10-05T21:04:14+00:00'
+  updated_at: '2025-10-11T03:39:14+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

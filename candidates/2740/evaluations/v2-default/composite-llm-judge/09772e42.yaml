@@ -1,0 +1,33 @@
+candidate_id: 2740
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-14T08:34:10+00:00'
+justifications:
+  fit: Generated example. Compared switching losses in two gate driver designs. I
+    recorded thermal images at full load and documented 51 test cases.
+  smart: Generated example. Compared switching losses in two gate driver designs.
+    I recorded thermal images at full load and documented 51 test cases.
+  hardworking: Generated example. Compared switching losses in two gate driver designs.
+    I recorded thermal images at full load and documented 51 test cases.
+  trust: Generated example. Compared switching losses in two gate driver designs.
+    I recorded thermal images at full load and documented 51 test cases.
+input_hash: 09772e42
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/09772e42.yaml
+at: '2026-07-14T08:34:10+00:00'
+model: simulated
+scores:
+  fit: 1
+  smart: 1
+  hardworking: 4.2
+  trust: 1
+overall_score: 1
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I recorded thermal images at full load and documented 51
+  test cases.
+confidences:
+  fit: 0.89
+  smart: 0.83
+  hardworking: 0.58
+  trust: 0.92

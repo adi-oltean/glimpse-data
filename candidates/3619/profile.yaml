@@ -1,0 +1,28 @@
+id: 3619
+first_name: Sky Demo
+last_name: Example-2619
+title: Power Electronics Engineer
+email: sample-2619@example.invalid
+company: Example Workshop 15
+skills:
+- EMI
+- PCB
+- PWM
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 14
+synced_at: '2026-11-21T04:48:35+00:00'
+applications:
+- id: 4619
+  job_id: 103
+  created_at: '2026-11-16T01:14:35+00:00'
+  updated_at: '2026-11-21T04:48:35+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-11-21T04:48:35+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2568
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-05-16T10:21:56+00:00'
+justifications:
+  ownership: Generated example. Routed a low-noise microphone preamplifier. I tested
+    the interface at multiple clock rates and documented 42 test cases.
+input_hash: b38d715e
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/b38d715e.yaml
+at: '2026-05-16T10:21:56+00:00'
+model: simulated
+scores:
+  ownership: 10
+overall_score: 10
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I tested the interface at multiple clock rates and documented 42 test cases.

@@ -1,0 +1,30 @@
+id: 3235
+first_name: Casey Demo
+last_name: Example-2235
+title: Power Electronics Engineer Intern
+email: sample-2235@example.invalid
+company: Example Lab 15
+skills:
+- SPICE
+- DC-DC
+- PCB
+- EMI
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 15
+schools:
+- Example Technical College 11
+synced_at: '2026-10-15T05:51:09+00:00'
+applications:
+- id: 4235
+  job_id: 103
+  created_at: '2026-10-14T22:50:09+00:00'
+  updated_at: '2026-10-15T05:51:09+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-15T05:51:09+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

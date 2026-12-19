@@ -1,0 +1,25 @@
+id: 1744
+first_name: Sage Demo
+last_name: Example-0744
+title: Power Electronics Engineer
+email: sample-0744@example.invalid
+company: Example Lab 4
+skills:
+- Thermal analysis
+- PCB
+- SPICE
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 17
+synced_at: '2025-08-11T17:00:12+00:00'
+applications:
+- id: 2744
+  job_id: 103
+  created_at: '2025-08-06T10:49:12+00:00'
+  updated_at: '2025-08-11T17:00:12+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

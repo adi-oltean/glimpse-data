@@ -1,0 +1,25 @@
+id: 2324
+first_name: Sunny Demo
+last_name: Example-1324
+title: Software Engineer
+email: sample-1324@example.invalid
+company: Example Lab 29
+skills:
+- Rust
+- Python
+- PostgreSQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Lab 29
+schools:
+- Example Technical College 16
+synced_at: '2026-02-21T23:01:49+00:00'
+applications:
+- id: 3324
+  job_id: 101
+  created_at: '2026-02-19T04:14:49+00:00'
+  updated_at: '2026-02-21T23:01:49+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

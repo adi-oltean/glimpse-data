@@ -1,0 +1,28 @@
+id: 3956
+first_name: Sky Demo
+last_name: Example-2956
+title: Software Engineer
+email: sample-2956@example.invalid
+company: Example Studio 32
+skills:
+- Redis
+- TypeScript
+- Go
+- Python
+- Rust
+- SQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 32
+schools:
+- Example Technical College 1
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4956
+  job_id: 101
+  created_at: '2026-12-13T10:54:08+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

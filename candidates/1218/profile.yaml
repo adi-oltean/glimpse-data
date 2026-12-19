@@ -1,0 +1,25 @@
+id: 1218
+first_name: Parker Demo
+last_name: Example-0218
+title: Electrical Engineer
+email: sample-0218@example.invalid
+company: Example Studio 13
+skills:
+- SPI
+- VHDL
+- FPGA
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Studio 13
+schools:
+- Example Technical College 24
+synced_at: '2025-02-27T13:21:55+00:00'
+applications:
+- id: 2218
+  job_id: 102
+  created_at: '2025-02-21T12:09:55+00:00'
+  updated_at: '2025-02-27T13:21:55+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

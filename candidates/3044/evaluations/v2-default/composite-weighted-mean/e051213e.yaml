@@ -1,0 +1,18 @@
+candidate_id: 3044
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-01T02:10:53+00:00'
+justifications:
+  mean: Generated example. Built a keyboard-accessible incident dashboard. I replayed
+    traffic from a test harness and documented 7 test cases.
+input_hash: e051213e
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/e051213e.yaml
+at: '2026-10-01T02:10:53+00:00'
+model: simulated
+scores:
+  mean: 3.32
+overall_score: 3.32
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I replayed traffic from a test harness and documented 7 test cases.

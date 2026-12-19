@@ -1,0 +1,26 @@
+id: 3771
+first_name: Jamie Demo
+last_name: Example-2771
+title: Electrical Engineer
+email: sample-2771@example.invalid
+company: Example Studio 15
+skills:
+- SystemVerilog
+- UART
+- Verilog
+- SPI
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Studio 15
+schools:
+- Example Technical College 18
+synced_at: '2026-12-03T01:28:34+00:00'
+applications:
+- id: 4771
+  job_id: 102
+  created_at: '2026-11-29T21:57:34+00:00'
+  updated_at: '2026-12-03T01:28:34+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

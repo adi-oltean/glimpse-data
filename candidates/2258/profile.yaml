@@ -1,0 +1,30 @@
+id: 2258
+first_name: Cedar Demo
+last_name: Example-1258
+title: Software Engineer
+email: sample-1258@example.invalid
+company: Example Works 1
+skills:
+- Rust
+- Kubernetes
+- Python
+- Go
+- SQL
+- TypeScript
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 1
+schools:
+- Example Technical College 14
+synced_at: '2026-01-26T14:46:38+00:00'
+applications:
+- id: 3258
+  job_id: 101
+  created_at: '2026-01-23T21:22:38+00:00'
+  updated_at: '2026-01-26T14:46:38+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-01-26T14:46:38+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

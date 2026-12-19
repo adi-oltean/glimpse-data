@@ -1,0 +1,19 @@
+candidate_id: 1567
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-06-15T21:09:30+00:00'
+justifications:
+  mean: Generated example. Measured efficiency across the input range of a buck converter.
+    I recorded thermal images at full load and documented 23 test cases.
+input_hash: f3164834
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/f3164834.yaml
+at: '2025-06-15T21:09:30+00:00'
+model: simulated
+scores:
+  mean: 5.42
+overall_score: 5.42
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I recorded thermal images at full load and
+  documented 23 test cases.

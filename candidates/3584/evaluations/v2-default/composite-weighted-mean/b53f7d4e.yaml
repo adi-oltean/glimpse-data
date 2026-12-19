@@ -1,0 +1,18 @@
+candidate_id: 3584
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-16T04:24:42+00:00'
+justifications:
+  mean: Generated example. Created a streaming parser for compressed trace files.
+    I added regression tests for edge cases and documented 12 test cases.
+input_hash: b53f7d4e
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/b53f7d4e.yaml
+at: '2026-11-16T04:24:42+00:00'
+model: simulated
+scores:
+  mean: 5.3
+overall_score: 5.3
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I added regression tests for edge cases and documented 12 test cases.

@@ -1,0 +1,29 @@
+id: 2287
+first_name: Remy Demo
+last_name: Example-1287
+title: Power Electronics Engineer
+email: sample-1287@example.invalid
+company: Example Works 9
+skills:
+- EMI
+- GaN
+- PCB
+- DC-DC
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 9
+schools:
+- Example Technical College 22
+synced_at: '2026-02-08T11:07:47+00:00'
+applications:
+- id: 3287
+  job_id: 103
+  created_at: '2026-02-04T23:16:47+00:00'
+  updated_at: '2026-02-08T11:07:47+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-02-08T11:07:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

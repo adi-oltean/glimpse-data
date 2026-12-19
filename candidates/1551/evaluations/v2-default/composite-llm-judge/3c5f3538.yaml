@@ -1,0 +1,33 @@
+candidate_id: 1551
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-06-13T22:53:09+00:00'
+justifications:
+  fit: Generated example. Designed a loopback fixture for a sensor board. I tested
+    the interface at multiple clock rates and documented 29 test cases.
+  smart: Generated example. Designed a loopback fixture for a sensor board. I tested
+    the interface at multiple clock rates and documented 29 test cases.
+  hardworking: Generated example. Designed a loopback fixture for a sensor board.
+    I tested the interface at multiple clock rates and documented 29 test cases.
+  trust: Generated example. Designed a loopback fixture for a sensor board. I tested
+    the interface at multiple clock rates and documented 29 test cases.
+input_hash: 3c5f3538
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/3c5f3538.yaml
+at: '2025-06-13T22:53:09+00:00'
+model: simulated
+scores:
+  fit: 8.9
+  smart: 7.9
+  hardworking: 10
+  trust: 6.6
+overall_score: 8.9
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I tested the interface at multiple clock rates and documented 29 test
+  cases.
+confidences:
+  fit: 0.93
+  smart: 0.93
+  hardworking: 0.67
+  trust: 0.68

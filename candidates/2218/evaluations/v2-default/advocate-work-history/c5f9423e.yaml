@@ -1,0 +1,18 @@
+candidate_id: 2218
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-01-09T22:07:04+00:00'
+justifications:
+  delivery: Generated example. Located a conducted noise peak in a motor drive. I
+    swept the input voltage and documented 10 test cases.
+input_hash: c5f9423e
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/c5f9423e.yaml
+at: '2026-01-09T22:07:04+00:00'
+model: simulated
+scores:
+  delivery: 7.3
+overall_score: 7.3
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I swept the input voltage and documented 10 test cases.

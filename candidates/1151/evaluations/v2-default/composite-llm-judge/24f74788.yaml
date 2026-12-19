@@ -1,0 +1,32 @@
+candidate_id: 1151
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-06T11:54:01+00:00'
+justifications:
+  fit: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 35 test cases.
+  smart: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 35 test cases.
+  hardworking: Generated example. Built a keyboard-accessible incident dashboard.
+    I profiled memory use at peak load and documented 35 test cases.
+  trust: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 35 test cases.
+input_hash: 24f74788
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/24f74788.yaml
+at: '2025-02-06T11:54:01+00:00'
+model: simulated
+scores:
+  fit: 7.2
+  smart: 6.4
+  hardworking: 8.6
+  trust: 6.8
+overall_score: 7.2
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I profiled memory use at peak load and documented 35 test cases.
+confidences:
+  fit: 0.79
+  smart: 0.84
+  hardworking: 0.59
+  trust: 0.89

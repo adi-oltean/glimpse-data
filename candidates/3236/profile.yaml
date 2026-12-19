@@ -1,0 +1,26 @@
+id: 3236
+first_name: Sky Demo
+last_name: Example-2236
+title: Software Engineer
+email: sample-2236@example.invalid
+company: Example Lab 4
+skills:
+- Go
+- Python
+- PostgreSQL
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 7
+synced_at: '2026-10-18T16:41:41+00:00'
+applications:
+- id: 4236
+  job_id: 101
+  created_at: '2026-10-15T00:12:41+00:00'
+  updated_at: '2026-10-18T16:41:41+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

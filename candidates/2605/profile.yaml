@@ -1,0 +1,29 @@
+id: 2605
+first_name: Avery Demo
+last_name: Example-1605
+title: Power Electronics Engineer Intern
+email: sample-1605@example.invalid
+company: Example Lab 25
+skills:
+- PWM
+- EMI
+- GaN
+- Thermal analysis
+- PCB
+- DC-DC
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 25
+schools:
+- Example Technical College 8
+synced_at: '2026-05-31T07:01:57+00:00'
+applications:
+- id: 3605
+  job_id: 103
+  created_at: '2026-05-25T11:25:57+00:00'
+  updated_at: '2026-05-31T07:01:57+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

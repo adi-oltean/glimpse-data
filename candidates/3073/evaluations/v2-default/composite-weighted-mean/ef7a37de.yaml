@@ -1,0 +1,18 @@
+candidate_id: 3073
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-01T20:02:49+00:00'
+justifications:
+  mean: Generated example. Mapped hot spots on an isolated supply. I swept the input
+    voltage and documented 14 test cases.
+input_hash: ef7a37de
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/ef7a37de.yaml
+at: '2026-10-01T20:02:49+00:00'
+model: simulated
+scores:
+  mean: 2.46
+overall_score: 2.46
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I swept the input voltage and documented 14 test cases.

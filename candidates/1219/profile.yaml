@@ -1,0 +1,28 @@
+id: 1219
+first_name: Alex Demo
+last_name: Example-0219
+title: Power Electronics Engineer
+email: sample-0219@example.invalid
+company: Example Lab 3
+skills:
+- EMI
+- SPICE
+- PWM
+- PCB
+- Magnetics
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 10
+synced_at: '2025-02-24T17:27:37+00:00'
+applications:
+- id: 2219
+  job_id: 103
+  created_at: '2025-02-21T16:45:37+00:00'
+  updated_at: '2025-02-24T17:27:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

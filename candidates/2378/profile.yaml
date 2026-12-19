@@ -1,0 +1,25 @@
+id: 2378
+first_name: Jules Demo
+last_name: Example-1378
+title: Software Engineer
+email: sample-1378@example.invalid
+company: Example Works 21
+skills:
+- TypeScript
+- PostgreSQL
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 21
+schools:
+- Example Technical College 16
+synced_at: '2026-03-13T10:54:03+00:00'
+applications:
+- id: 3378
+  job_id: 101
+  created_at: '2026-03-10T07:55:03+00:00'
+  updated_at: '2026-03-13T10:54:03+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

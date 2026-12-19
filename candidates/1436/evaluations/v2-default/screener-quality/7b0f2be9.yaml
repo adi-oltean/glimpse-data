@@ -1,0 +1,18 @@
+candidate_id: 1436
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-05-08T23:40:49+00:00'
+justifications:
+  specificity: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I profiled memory use at peak load and documented 40 test cases.
+input_hash: 7b0f2be9
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/7b0f2be9.yaml
+at: '2025-05-08T23:40:49+00:00'
+model: simulated
+scores:
+  specificity: 4.6
+overall_score: 4.6
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 40 test cases.

@@ -1,0 +1,28 @@
+id: 2435
+first_name: Jamie Demo
+last_name: Example-1435
+title: Software Engineer Intern
+email: sample-1435@example.invalid
+company: Example Lab 19
+skills:
+- Redis
+- Python
+- Kubernetes
+- SQL
+- Rust
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 19
+schools:
+- Example Technical College 24
+synced_at: '2026-03-30T23:44:01+00:00'
+applications:
+- id: 3435
+  job_id: 101
+  created_at: '2026-03-29T11:16:01+00:00'
+  updated_at: '2026-03-30T23:44:01+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

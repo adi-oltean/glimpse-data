@@ -1,0 +1,18 @@
+candidate_id: 3886
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-13T16:42:06+00:00'
+justifications:
+  specificity: Generated example. Compared switching losses in two gate driver designs.
+    I swept the input voltage and documented 39 test cases.
+input_hash: 2d90b4ca
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/2d90b4ca.yaml
+at: '2026-12-13T16:42:06+00:00'
+model: simulated
+scores:
+  specificity: 4.0
+overall_score: 4.0
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I swept the input voltage and documented 39 test cases.

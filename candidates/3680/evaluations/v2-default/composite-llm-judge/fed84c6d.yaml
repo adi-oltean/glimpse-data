@@ -1,0 +1,32 @@
+candidate_id: 3680
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-26T04:07:00+00:00'
+justifications:
+  fit: Generated example. Partitioned an event store by ingestion date. I added regression
+    tests for edge cases and documented 21 test cases.
+  smart: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 21 test cases.
+  hardworking: Generated example. Partitioned an event store by ingestion date. I
+    added regression tests for edge cases and documented 21 test cases.
+  trust: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 21 test cases.
+input_hash: fed84c6d
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/fed84c6d.yaml
+at: '2026-11-26T04:07:00+00:00'
+model: simulated
+scores:
+  fit: 6.0
+  smart: 7.0
+  hardworking: 5.9
+  trust: 3.4
+overall_score: 6.0
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I added regression tests for edge cases and documented 21 test cases.
+confidences:
+  fit: 0.65
+  smart: 0.94
+  hardworking: 0.84
+  trust: 0.61

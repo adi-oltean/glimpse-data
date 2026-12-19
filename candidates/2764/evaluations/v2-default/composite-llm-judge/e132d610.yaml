@@ -1,0 +1,32 @@
+candidate_id: 2764
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-25T05:26:45+00:00'
+justifications:
+  fit: Generated example. Located a conducted noise peak in a motor drive. I checked
+    startup under load and documented 53 test cases.
+  smart: Generated example. Located a conducted noise peak in a motor drive. I checked
+    startup under load and documented 53 test cases.
+  hardworking: Generated example. Located a conducted noise peak in a motor drive.
+    I checked startup under load and documented 53 test cases.
+  trust: Generated example. Located a conducted noise peak in a motor drive. I checked
+    startup under load and documented 53 test cases.
+input_hash: e132d610
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e132d610.yaml
+at: '2026-07-25T05:26:45+00:00'
+model: simulated
+scores:
+  fit: 6.6
+  smart: 5.3
+  hardworking: 6.9
+  trust: 5.4
+overall_score: 6.6
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I checked startup under load and documented 53 test cases.
+confidences:
+  fit: 0.71
+  smart: 0.54
+  hardworking: 0.72
+  trust: 0.76

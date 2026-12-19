@@ -1,0 +1,32 @@
+candidate_id: 1626
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-03T18:56:17+00:00'
+justifications:
+  fit: Generated example. Verified a packet arbiter under burst traffic. I tested
+    the interface at multiple clock rates and documented 19 test cases.
+  smart: Generated example. Verified a packet arbiter under burst traffic. I tested
+    the interface at multiple clock rates and documented 19 test cases.
+  hardworking: Generated example. Verified a packet arbiter under burst traffic. I
+    tested the interface at multiple clock rates and documented 19 test cases.
+  trust: Generated example. Verified a packet arbiter under burst traffic. I tested
+    the interface at multiple clock rates and documented 19 test cases.
+input_hash: 24edf759
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/24edf759.yaml
+at: '2025-07-03T18:56:17+00:00'
+model: simulated
+scores:
+  fit: 3.4
+  smart: 6.1
+  hardworking: 1.0
+  trust: 3.2
+overall_score: 3.4
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I tested the interface at multiple clock rates and documented 19 test cases.
+confidences:
+  fit: 0.7
+  smart: 0.75
+  hardworking: 0.55
+  trust: 0.75

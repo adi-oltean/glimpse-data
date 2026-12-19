@@ -1,0 +1,28 @@
+id: 2929
+first_name: Linden Demo
+last_name: Example-1929
+title: Power Electronics Engineer
+email: sample-1929@example.invalid
+company: Example Works 31
+skills:
+- EMI
+- Magnetics
+- PCB
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 31
+schools:
+- Example Technical College 21
+synced_at: '2026-09-22T07:44:26+00:00'
+applications:
+- id: 3929
+  job_id: 103
+  created_at: '2026-09-20T00:31:26+00:00'
+  updated_at: '2026-09-22T07:44:26+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-09-22T07:44:26+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

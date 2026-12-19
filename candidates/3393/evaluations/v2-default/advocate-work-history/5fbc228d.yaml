@@ -1,0 +1,18 @@
+candidate_id: 3393
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-28T16:40:40+00:00'
+justifications:
+  delivery: Generated example. Built a timestamp counter for a logic analyzer. I captured
+    traces on a logic analyzer and documented 17 test cases.
+input_hash: 5fbc228d
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/5fbc228d.yaml
+at: '2026-10-28T16:40:40+00:00'
+model: simulated
+scores:
+  delivery: 6.6
+overall_score: 6.6
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I captured traces on a logic analyzer and documented 17 test cases.

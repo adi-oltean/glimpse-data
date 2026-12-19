@@ -1,0 +1,26 @@
+id: 1139
+first_name: Blair Demo
+last_name: Example-0139
+title: Software Engineer
+email: sample-0139@example.invalid
+company: Example Works 21
+skills:
+- Go
+- TypeScript
+- SQL
+- Redis
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 21
+schools:
+- Example Technical College 11
+synced_at: '2025-02-04T15:22:21+00:00'
+applications:
+- id: 2139
+  job_id: 101
+  created_at: '2025-02-02T06:10:21+00:00'
+  updated_at: '2025-02-04T15:22:21+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

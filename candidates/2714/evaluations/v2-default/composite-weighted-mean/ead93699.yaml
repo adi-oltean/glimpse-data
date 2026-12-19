@@ -1,0 +1,18 @@
+candidate_id: 2714
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-13T22:35:32+00:00'
+justifications:
+  mean: Generated example. Created a streaming parser for compressed trace files.
+    I replayed traffic from a test harness and documented 27 test cases.
+input_hash: ead93699
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/ead93699.yaml
+at: '2026-07-13T22:35:32+00:00'
+model: simulated
+scores:
+  mean: 5.42
+overall_score: 5.42
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I replayed traffic from a test harness and documented 27 test cases.

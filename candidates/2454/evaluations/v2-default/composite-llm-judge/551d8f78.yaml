@@ -1,0 +1,32 @@
+candidate_id: 2454
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-04-10T01:29:21+00:00'
+justifications:
+  fit: Generated example. Built a timestamp counter for a logic analyzer. I captured
+    traces on a logic analyzer and documented 27 test cases.
+  smart: Generated example. Built a timestamp counter for a logic analyzer. I captured
+    traces on a logic analyzer and documented 27 test cases.
+  hardworking: Generated example. Built a timestamp counter for a logic analyzer.
+    I captured traces on a logic analyzer and documented 27 test cases.
+  trust: Generated example. Built a timestamp counter for a logic analyzer. I captured
+    traces on a logic analyzer and documented 27 test cases.
+input_hash: 551d8f78
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/551d8f78.yaml
+at: '2026-04-10T01:29:21+00:00'
+model: simulated
+scores:
+  fit: 1.7
+  smart: 2.2
+  hardworking: 3.8
+  trust: 2.0
+overall_score: 1.7
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I captured traces on a logic analyzer and documented 27 test cases.
+confidences:
+  fit: 0.67
+  smart: 0.89
+  hardworking: 0.55
+  trust: 0.87

@@ -1,0 +1,26 @@
+id: 1446
+first_name: Fern Demo
+last_name: Example-0446
+title: Electrical Engineer Intern
+email: sample-0446@example.invalid
+company: Example Studio 20
+skills:
+- KiCad
+- UART
+- SystemVerilog
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Studio 20
+schools:
+- Example Technical College 17
+synced_at: '2025-05-05T14:46:01+00:00'
+applications:
+- id: 2446
+  job_id: 102
+  created_at: '2025-05-04T07:51:01+00:00'
+  updated_at: '2025-05-05T14:46:01+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

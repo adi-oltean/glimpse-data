@@ -1,0 +1,18 @@
+candidate_id: 3691
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-25T06:44:34+00:00'
+justifications:
+  mean: Generated example. Rerouted the high-current loop of a battery charger. I
+    checked startup under load and documented 16 test cases.
+input_hash: f3d430e1
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/f3d430e1.yaml
+at: '2026-11-25T06:44:34+00:00'
+model: simulated
+scores:
+  mean: 7.82
+overall_score: 7.82
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I checked startup under load and documented 16 test cases.

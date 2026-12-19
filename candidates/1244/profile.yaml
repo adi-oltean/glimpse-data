@@ -1,0 +1,29 @@
+id: 1244
+first_name: Ash Demo
+last_name: Example-0244
+title: Software Engineer Intern
+email: sample-0244@example.invalid
+company: Example Works 7
+skills:
+- Kubernetes
+- Rust
+- PostgreSQL
+- Python
+- TypeScript
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 7
+schools:
+- Example Technical College 23
+synced_at: '2025-03-07T12:24:59+00:00'
+applications:
+- id: 2244
+  job_id: 101
+  created_at: '2025-02-28T13:05:59+00:00'
+  updated_at: '2025-03-07T12:24:59+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

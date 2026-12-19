@@ -1,0 +1,18 @@
+candidate_id: 3908
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-16T15:11:53+00:00'
+justifications:
+  mean: Generated example. Wrote a collector for out-of-order sensor readings. I replayed
+    traffic from a test harness and documented 12 test cases.
+input_hash: 9a866a7e
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/9a866a7e.yaml
+at: '2026-12-16T15:11:53+00:00'
+model: simulated
+scores:
+  mean: 9.06
+overall_score: 9.06
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I replayed traffic from a test harness and documented 12 test cases.

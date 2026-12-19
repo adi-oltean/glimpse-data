@@ -1,0 +1,25 @@
+id: 1051
+first_name: Riley Demo
+last_name: Example-0051
+title: Power Electronics Engineer
+email: sample-0051@example.invalid
+company: Example Works 15
+skills:
+- Thermal analysis
+- EMI
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 15
+schools:
+- Example Technical College 13
+synced_at: '2025-01-08T09:25:13+00:00'
+applications:
+- id: 2051
+  job_id: 103
+  created_at: '2025-01-02T20:23:13+00:00'
+  updated_at: '2025-01-08T09:25:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

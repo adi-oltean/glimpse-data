@@ -1,0 +1,26 @@
+id: 3082
+first_name: Linden Demo
+last_name: Example-2082
+title: Power Electronics Engineer
+email: sample-2082@example.invalid
+company: Example Workshop 1
+skills:
+- Thermal analysis
+- EMI
+- PWM
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 18
+synced_at: '2026-10-06T15:37:45+00:00'
+applications:
+- id: 4082
+  job_id: 103
+  created_at: '2026-10-02T07:08:45+00:00'
+  updated_at: '2026-10-06T15:37:45+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

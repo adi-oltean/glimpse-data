@@ -1,0 +1,32 @@
+candidate_id: 1490
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-05-23T03:29:46+00:00'
+justifications:
+  fit: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I profiled memory use at peak load and documented 58 test cases.
+  smart: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I profiled memory use at peak load and documented 58 test cases.
+  hardworking: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I profiled memory use at peak load and documented 58 test cases.
+  trust: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I profiled memory use at peak load and documented 58 test cases.
+input_hash: d43fe9cd
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/d43fe9cd.yaml
+at: '2025-05-23T03:29:46+00:00'
+model: simulated
+scores:
+  fit: 9.8
+  smart: 10
+  hardworking: 7.5
+  trust: 9.1
+overall_score: 9.8
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 58 test cases.
+confidences:
+  fit: 0.71
+  smart: 0.61
+  hardworking: 0.58
+  trust: 0.56

@@ -1,0 +1,27 @@
+id: 3995
+first_name: Parker Demo
+last_name: Example-2995
+title: Software Engineer Intern
+email: sample-2995@example.invalid
+company: Example Works 13
+skills:
+- Python
+- TypeScript
+- SQL
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 13
+schools:
+- Example Technical College 6
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4995
+  job_id: 101
+  created_at: '2026-12-17T09:07:34+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

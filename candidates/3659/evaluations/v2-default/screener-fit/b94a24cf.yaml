@@ -1,0 +1,18 @@
+candidate_id: 3659
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-23T07:26:53+00:00'
+justifications:
+  role_fit: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 58 test cases.
+input_hash: b94a24cf
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/b94a24cf.yaml
+at: '2026-11-23T07:26:53+00:00'
+model: simulated
+scores:
+  role_fit: 6.4
+overall_score: 6.4
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 58 test cases.

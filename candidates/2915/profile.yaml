@@ -1,0 +1,26 @@
+id: 2915
+first_name: River Demo
+last_name: Example-1915
+title: Software Engineer
+email: sample-1915@example.invalid
+company: Example Studio 8
+skills:
+- TypeScript
+- Python
+- SQL
+- Rust
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 24
+synced_at: '2026-09-21T08:23:46+00:00'
+applications:
+- id: 3915
+  job_id: 101
+  created_at: '2026-09-19T02:30:46+00:00'
+  updated_at: '2026-09-21T08:23:46+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

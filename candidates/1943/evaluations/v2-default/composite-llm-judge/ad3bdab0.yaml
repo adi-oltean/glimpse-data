@@ -1,0 +1,32 @@
+candidate_id: 1943
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-10-14T09:48:35+00:00'
+justifications:
+  fit: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 18 test cases.
+  smart: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 18 test cases.
+  hardworking: Generated example. Partitioned an event store by ingestion date. I
+    replayed traffic from a test harness and documented 18 test cases.
+  trust: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 18 test cases.
+input_hash: ad3bdab0
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/ad3bdab0.yaml
+at: '2025-10-14T09:48:35+00:00'
+model: simulated
+scores:
+  fit: 4.6
+  smart: 6.8
+  hardworking: 3.7
+  trust: 5.3
+overall_score: 4.6
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 18 test cases.
+confidences:
+  fit: 0.94
+  smart: 0.74
+  hardworking: 0.79
+  trust: 0.87

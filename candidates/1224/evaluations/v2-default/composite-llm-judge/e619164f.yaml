@@ -1,0 +1,32 @@
+candidate_id: 1224
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-27T20:27:20+00:00'
+justifications:
+  fit: Generated example. Debugged a bus lockup on a temperature logger. I tested
+    the interface at multiple clock rates and documented 15 test cases.
+  smart: Generated example. Debugged a bus lockup on a temperature logger. I tested
+    the interface at multiple clock rates and documented 15 test cases.
+  hardworking: Generated example. Debugged a bus lockup on a temperature logger. I
+    tested the interface at multiple clock rates and documented 15 test cases.
+  trust: Generated example. Debugged a bus lockup on a temperature logger. I tested
+    the interface at multiple clock rates and documented 15 test cases.
+input_hash: e619164f
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e619164f.yaml
+at: '2025-02-27T20:27:20+00:00'
+model: simulated
+scores:
+  fit: 6.4
+  smart: 4.7
+  hardworking: 10
+  trust: 8.4
+overall_score: 6.4
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I tested the interface at multiple clock rates and documented 15 test cases.
+confidences:
+  fit: 0.82
+  smart: 0.89
+  hardworking: 0.92
+  trust: 0.77

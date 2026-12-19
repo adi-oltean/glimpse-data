@@ -1,0 +1,26 @@
+id: 3491
+first_name: Rowan Demo
+last_name: Example-2491
+title: Software Engineer
+email: sample-2491@example.invalid
+company: Example Studio 5
+skills:
+- TypeScript
+- PostgreSQL
+- Go
+- Kubernetes
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 11
+synced_at: '2026-11-08T10:49:58+00:00'
+applications:
+- id: 4491
+  job_id: 101
+  created_at: '2026-11-05T15:26:58+00:00'
+  updated_at: '2026-11-08T10:49:58+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

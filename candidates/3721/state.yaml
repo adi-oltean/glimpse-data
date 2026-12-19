@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-11-25T19:09:27+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-11-25T19:09:27+00:00'
+  hash: 7b988435
+md:
+  ok: true
+  at: '2026-11-25T19:09:27+00:00'
+  hash: 78c006bd
+enrich:
+  ok: true
+  at: '2026-11-25T19:09:27+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-11-25T19:09:27+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 756c7103
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/756c7103.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.4
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      screener-quality:
+        input_hash: 41803f15
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/41803f15.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          specificity: 8.3
+        overall_score: 8.3
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      advocate-work-history:
+        input_hash: c05dcb07
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/c05dcb07.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          delivery: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      advocate-education:
+        input_hash: 19e9667b
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/19e9667b.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          learning: 7.7
+        overall_score: 7.7
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      advocate-projects:
+        input_hash: 754f9c05
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/754f9c05.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          ownership: 8.8
+        overall_score: 8.8
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      composite-weighted-mean:
+        input_hash: effc76dc
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/effc76dc.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          mean: 8.04
+        overall_score: 8.04
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+      composite-llm-judge:
+        input_hash: 598921dc
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/598921dc.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores:
+          fit: 7.2
+          smart: 8.1
+          hardworking: 5.9
+          trust: 8.7
+        overall_score: 7.2
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+        confidences:
+          fit: 0.75
+          smart: 0.59
+          hardworking: 0.86
+          trust: 0.6
+    score: 7.2
+    tier: above_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-11-25T19:09:27+00:00'
+    score: 5.4
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 756c7103
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/756c7103.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-11-25T19:09:27+00:00'
+    score: 5.4
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 756c7103
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/756c7103.yaml
+        at: '2026-11-25T19:09:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Located a conducted
+          noise peak in a motor drive. I swept the input voltage and documented 62
+          test cases.
+index_hash: 27d0dde1653f

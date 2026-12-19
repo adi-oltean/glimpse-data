@@ -1,0 +1,18 @@
+candidate_id: 2747
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-07-19T14:18:49+00:00'
+justifications:
+  learning: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 51 test cases.
+input_hash: b98efe48
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/b98efe48.yaml
+at: '2026-07-19T14:18:49+00:00'
+model: simulated
+scores:
+  learning: 7.7
+overall_score: 7.7
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I profiled memory use at peak load and documented 51 test cases.

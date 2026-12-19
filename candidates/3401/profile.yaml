@@ -1,0 +1,27 @@
+id: 3401
+first_name: Sky Demo
+last_name: Example-2401
+title: Software Engineer
+email: sample-2401@example.invalid
+company: Example Workshop 5
+skills:
+- SQL
+- Redis
+- Python
+- TypeScript
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 5
+schools:
+- Example Technical College 4
+synced_at: '2026-11-03T23:06:50+00:00'
+applications:
+- id: 4401
+  job_id: 101
+  created_at: '2026-10-28T05:35:50+00:00'
+  updated_at: '2026-11-03T23:06:50+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3845
+first_name: Max Demo
+last_name: Example-2845
+title: Software Engineer
+email: sample-2845@example.invalid
+company: Example Workshop 20
+skills:
+- Kubernetes
+- Redis
+- TypeScript
+- SQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 20
+schools:
+- Example Technical College 17
+synced_at: '2026-12-07T20:14:56+00:00'
+applications:
+- id: 4845
+  job_id: 101
+  created_at: '2026-12-05T16:55:56+00:00'
+  updated_at: '2026-12-07T20:14:56+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-12-07T20:14:56+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 1486
+first_name: Riley Demo
+last_name: Example-0486
+title: Power Electronics Engineer
+email: sample-0486@example.invalid
+company: Example Lab 3
+skills:
+- SPICE
+- GaN
+- DC-DC
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 4
+synced_at: '2025-05-19T01:12:26+00:00'
+applications:
+- id: 2486
+  job_id: 103
+  created_at: '2025-05-16T06:43:26+00:00'
+  updated_at: '2025-05-19T01:12:26+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

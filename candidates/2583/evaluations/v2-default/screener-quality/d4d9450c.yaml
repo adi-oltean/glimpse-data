@@ -1,0 +1,18 @@
+candidate_id: 2583
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-05-20T02:31:17+00:00'
+justifications:
+  specificity: Generated example. Debugged a bus lockup on a temperature logger. I
+    documented the bench setup and documented 54 test cases.
+input_hash: d4d9450c
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/d4d9450c.yaml
+at: '2026-05-20T02:31:17+00:00'
+model: simulated
+scores:
+  specificity: 7.6
+overall_score: 7.6
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I documented the bench setup and documented 54 test cases.

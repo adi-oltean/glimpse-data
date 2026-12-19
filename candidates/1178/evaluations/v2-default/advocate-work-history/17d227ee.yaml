@@ -1,0 +1,18 @@
+candidate_id: 1178
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-02-13T03:48:01+00:00'
+justifications:
+  delivery: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 62 test cases.
+input_hash: 17d227ee
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/17d227ee.yaml
+at: '2025-02-13T03:48:01+00:00'
+model: simulated
+scores:
+  delivery: 7.8
+overall_score: 7.8
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 62 test cases.

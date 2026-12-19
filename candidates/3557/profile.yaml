@@ -1,0 +1,27 @@
+id: 3557
+first_name: River Demo
+last_name: Example-2557
+title: Software Engineer
+email: sample-2557@example.invalid
+company: Example Works 7
+skills:
+- PostgreSQL
+- SQL
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 7
+schools:
+- Example Technical College 11
+synced_at: '2026-11-12T08:09:00+00:00'
+applications:
+- id: 4557
+  job_id: 101
+  created_at: '2026-11-11T07:24:00+00:00'
+  updated_at: '2026-11-12T08:09:00+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-11-12T08:09:00+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

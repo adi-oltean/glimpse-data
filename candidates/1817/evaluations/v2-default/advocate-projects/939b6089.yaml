@@ -1,0 +1,18 @@
+candidate_id: 1817
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-09-02T06:14:29+00:00'
+justifications:
+  ownership: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 19 test cases.
+input_hash: 939b6089
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/939b6089.yaml
+at: '2025-09-02T06:14:29+00:00'
+model: simulated
+scores:
+  ownership: 9.0
+overall_score: 9.0
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I checked recovery after a restart and documented 19 test cases.

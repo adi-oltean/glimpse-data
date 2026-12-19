@@ -1,0 +1,26 @@
+id: 2800
+first_name: Eden Demo
+last_name: Example-1800
+title: Power Electronics Engineer
+email: sample-1800@example.invalid
+company: Example Workshop 32
+skills:
+- Magnetics
+- GaN
+- DC-DC
+- Thermal analysis
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 24
+synced_at: '2026-08-11T14:59:07+00:00'
+applications:
+- id: 3800
+  job_id: 103
+  created_at: '2026-08-09T12:45:07+00:00'
+  updated_at: '2026-08-11T14:59:07+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

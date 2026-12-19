@@ -1,0 +1,33 @@
+candidate_id: 2989
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-09-27T05:28:38+00:00'
+justifications:
+  fit: Generated example. Simulated load changes on a converter prototype. I compared
+    measurements with the circuit model and documented 19 test cases.
+  smart: Generated example. Simulated load changes on a converter prototype. I compared
+    measurements with the circuit model and documented 19 test cases.
+  hardworking: Generated example. Simulated load changes on a converter prototype.
+    I compared measurements with the circuit model and documented 19 test cases.
+  trust: Generated example. Simulated load changes on a converter prototype. I compared
+    measurements with the circuit model and documented 19 test cases.
+input_hash: c72f3443
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/c72f3443.yaml
+at: '2026-09-27T05:28:38+00:00'
+model: simulated
+scores:
+  fit: 3.6
+  smart: 3.2
+  hardworking: 2.8
+  trust: 4.3
+overall_score: 3.6
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I compared measurements with the circuit model and documented
+  19 test cases.
+confidences:
+  fit: 0.56
+  smart: 0.51
+  hardworking: 0.9
+  trust: 0.66

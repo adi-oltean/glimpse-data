@@ -1,0 +1,25 @@
+id: 1534
+first_name: Casey Demo
+last_name: Example-0534
+title: Power Electronics Engineer
+email: sample-0534@example.invalid
+company: Example Works 14
+skills:
+- GaN
+- Magnetics
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 14
+schools:
+- Example Technical College 11
+synced_at: '2025-06-07T18:53:30+00:00'
+applications:
+- id: 2534
+  job_id: 103
+  created_at: '2025-06-02T15:33:30+00:00'
+  updated_at: '2025-06-07T18:53:30+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

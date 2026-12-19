@@ -1,0 +1,26 @@
+id: 1270
+first_name: Ash Demo
+last_name: Example-0270
+title: Power Electronics Engineer
+email: sample-0270@example.invalid
+company: Example Workshop 13
+skills:
+- DC-DC
+- PCB
+- Thermal analysis
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 3
+synced_at: '2025-03-12T16:36:10+00:00'
+applications:
+- id: 2270
+  job_id: 103
+  created_at: '2025-03-08T02:02:10+00:00'
+  updated_at: '2025-03-12T16:36:10+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

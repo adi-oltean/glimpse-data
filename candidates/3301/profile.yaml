@@ -1,0 +1,26 @@
+id: 3301
+first_name: Drew Demo
+last_name: Example-2301
+title: Power Electronics Engineer
+email: sample-2301@example.invalid
+company: Example Lab 18
+skills:
+- Magnetics
+- SPICE
+- DC-DC
+- EMI
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 4
+synced_at: '2026-10-23T12:32:50+00:00'
+applications:
+- id: 4301
+  job_id: 103
+  created_at: '2026-10-21T00:54:50+00:00'
+  updated_at: '2026-10-23T12:32:50+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

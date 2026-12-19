@@ -1,0 +1,32 @@
+candidate_id: 2942
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-09-26T22:54:52+00:00'
+justifications:
+  fit: Generated example. Built a replay tool for delayed queue messages. I profiled
+    memory use at peak load and documented 16 test cases.
+  smart: Generated example. Built a replay tool for delayed queue messages. I profiled
+    memory use at peak load and documented 16 test cases.
+  hardworking: Generated example. Built a replay tool for delayed queue messages.
+    I profiled memory use at peak load and documented 16 test cases.
+  trust: Generated example. Built a replay tool for delayed queue messages. I profiled
+    memory use at peak load and documented 16 test cases.
+input_hash: 226bb438
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/226bb438.yaml
+at: '2026-09-26T22:54:52+00:00'
+model: simulated
+scores:
+  fit: 6.1
+  smart: 10
+  hardworking: 7.2
+  trust: 10
+overall_score: 6.1
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I profiled memory use at peak load and documented 16 test cases.
+confidences:
+  fit: 0.86
+  smart: 0.57
+  hardworking: 0.91
+  trust: 0.76

@@ -1,0 +1,18 @@
+candidate_id: 2442
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-04-06T22:10:07+00:00'
+justifications:
+  mean: Generated example. Debugged a bus lockup on a temperature logger. I compared
+    timing against a reference board and documented 43 test cases.
+input_hash: b246a887
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/b246a887.yaml
+at: '2026-04-06T22:10:07+00:00'
+model: simulated
+scores:
+  mean: 7.5
+overall_score: 7.5
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I compared timing against a reference board and documented 43 test cases.

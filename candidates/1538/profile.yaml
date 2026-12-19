@@ -1,0 +1,25 @@
+id: 1538
+first_name: Reese Demo
+last_name: Example-0538
+title: Software Engineer
+email: sample-0538@example.invalid
+company: Example Workshop 1
+skills:
+- Kubernetes
+- SQL
+- PostgreSQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 18
+synced_at: '2025-06-08T18:47:44+00:00'
+applications:
+- id: 2538
+  job_id: 101
+  created_at: '2025-06-05T03:25:44+00:00'
+  updated_at: '2025-06-08T18:47:44+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

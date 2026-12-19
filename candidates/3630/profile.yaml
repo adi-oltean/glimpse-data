@@ -1,0 +1,28 @@
+id: 3630
+first_name: Mika Demo
+last_name: Example-2630
+title: Electrical Engineer Intern
+email: sample-2630@example.invalid
+company: Example Workshop 7
+skills:
+- UART
+- VHDL
+- FPGA
+- I2C
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 7
+schools:
+- Example Technical College 7
+synced_at: '2026-11-18T22:42:29+00:00'
+applications:
+- id: 4630
+  job_id: 102
+  created_at: '2026-11-17T02:49:29+00:00'
+  updated_at: '2026-11-18T22:42:29+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

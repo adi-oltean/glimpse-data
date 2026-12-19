@@ -1,0 +1,27 @@
+id: 3087
+first_name: Riley Demo
+last_name: Example-2087
+title: Electrical Engineer
+email: sample-2087@example.invalid
+company: Example Works 24
+skills:
+- SystemVerilog
+- I2C
+- KiCad
+- FPGA
+- SPI
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Works 24
+schools:
+- Example Technical College 23
+synced_at: '2026-10-05T15:25:28+00:00'
+applications:
+- id: 4087
+  job_id: 102
+  created_at: '2026-10-02T13:56:28+00:00'
+  updated_at: '2026-10-05T15:25:28+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

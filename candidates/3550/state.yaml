@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-11-17T08:22:41+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-11-17T08:22:41+00:00'
+  hash: 93b19f93
+md:
+  ok: true
+  at: '2026-11-17T08:22:41+00:00'
+  hash: 208dd5df
+enrich:
+  ok: true
+  at: '2026-11-17T08:22:41+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-11-17T08:22:41+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 67b06084
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/67b06084.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      screener-quality:
+        input_hash: 88db7293
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/88db7293.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          specificity: 8.7
+        overall_score: 8.7
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      advocate-work-history:
+        input_hash: 9b1cd42b
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/9b1cd42b.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          delivery: 8.8
+        overall_score: 8.8
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      advocate-education:
+        input_hash: dfb4832c
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/dfb4832c.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          learning: 8.5
+        overall_score: 8.5
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      advocate-projects:
+        input_hash: 19f0ac9b
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/19f0ac9b.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          ownership: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      composite-weighted-mean:
+        input_hash: 0ac5d596
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/0ac5d596.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          mean: 9.2
+        overall_score: 9.2
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+      composite-llm-judge:
+        input_hash: 40cf314c
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/40cf314c.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores:
+          fit: 9.7
+          smart: 6.2
+          hardworking: 8.7
+          trust: 6.9
+        overall_score: 9.7
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+        confidences:
+          fit: 0.77
+          smart: 0.66
+          hardworking: 0.6
+          trust: 0.57
+    score: 9.7
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-11-17T08:22:41+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 67b06084
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/67b06084.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-11-17T08:22:41+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 67b06084
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/67b06084.yaml
+        at: '2026-11-17T08:22:41+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I checked startup under load and documented 31
+          test cases.
+index_hash: 6913560c0ff2

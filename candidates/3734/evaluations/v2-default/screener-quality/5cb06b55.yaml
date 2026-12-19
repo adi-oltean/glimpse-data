@@ -1,0 +1,18 @@
+candidate_id: 3734
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-01T19:44:05+00:00'
+justifications:
+  specificity: Generated example. Built a keyboard-accessible incident dashboard.
+    I replayed traffic from a test harness and documented 51 test cases.
+input_hash: 5cb06b55
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/5cb06b55.yaml
+at: '2026-12-01T19:44:05+00:00'
+model: simulated
+scores:
+  specificity: 5.9
+overall_score: 5.9
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I replayed traffic from a test harness and documented 51 test cases.

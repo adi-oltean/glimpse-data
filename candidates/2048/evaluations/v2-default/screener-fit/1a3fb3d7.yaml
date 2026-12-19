@@ -1,0 +1,19 @@
+candidate_id: 2048
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-11-12T05:54:07+00:00'
+justifications:
+  role_fit: Generated example. Wrote a collector for out-of-order sensor readings.
+    I added regression tests for edge cases and documented 17 test cases.
+input_hash: 1a3fb3d7
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/1a3fb3d7.yaml
+at: '2025-11-12T05:54:07+00:00'
+model: simulated
+scores:
+  role_fit: 5.8
+overall_score: 5.8
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I added regression tests for edge cases and documented 17 test
+  cases.

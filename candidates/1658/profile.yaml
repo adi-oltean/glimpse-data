@@ -1,0 +1,27 @@
+id: 1658
+first_name: Taylor Demo
+last_name: Example-0658
+title: Software Engineer
+email: sample-0658@example.invalid
+company: Example Lab 1
+skills:
+- SQL
+- Python
+- TypeScript
+- Redis
+- PostgreSQL
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 13
+synced_at: '2025-07-13T18:53:10+00:00'
+applications:
+- id: 2658
+  job_id: 101
+  created_at: '2025-07-11T08:55:10+00:00'
+  updated_at: '2025-07-13T18:53:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

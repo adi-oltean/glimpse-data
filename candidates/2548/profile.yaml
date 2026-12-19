@@ -1,0 +1,27 @@
+id: 2548
+first_name: Jules Demo
+last_name: Example-1548
+title: Power Electronics Engineer Intern
+email: sample-1548@example.invalid
+company: Example Lab 1
+skills:
+- Thermal analysis
+- SPICE
+- PWM
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 21
+synced_at: '2026-05-12T09:51:56+00:00'
+applications:
+- id: 3548
+  job_id: 103
+  created_at: '2026-05-06T09:54:56+00:00'
+  updated_at: '2026-05-12T09:51:56+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

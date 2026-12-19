@@ -1,0 +1,27 @@
+id: 3033
+first_name: Rowan Demo
+last_name: Example-2033
+title: Electrical Engineer
+email: sample-2033@example.invalid
+company: Example Works 14
+skills:
+- Verilog
+- UART
+- SystemVerilog
+- FPGA
+- VHDL
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Works 14
+schools:
+- Example Technical College 17
+synced_at: '2026-10-01T17:40:53+00:00'
+applications:
+- id: 4033
+  job_id: 102
+  created_at: '2026-09-28T01:49:53+00:00'
+  updated_at: '2026-10-01T17:40:53+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

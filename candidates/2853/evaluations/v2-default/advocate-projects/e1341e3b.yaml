@@ -1,0 +1,18 @@
+candidate_id: 2853
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-03T13:39:09+00:00'
+justifications:
+  ownership: Generated example. Verified a packet arbiter under burst traffic. I documented
+    the bench setup and documented 27 test cases.
+input_hash: e1341e3b
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/e1341e3b.yaml
+at: '2026-09-03T13:39:09+00:00'
+model: simulated
+scores:
+  ownership: 8.8
+overall_score: 8.8
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I documented the bench setup and documented 27 test cases.

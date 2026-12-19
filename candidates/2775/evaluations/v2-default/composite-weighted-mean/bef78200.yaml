@@ -1,0 +1,18 @@
+candidate_id: 2775
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-08-04T06:19:22+00:00'
+justifications:
+  mean: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 4 test cases.
+input_hash: bef78200
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/bef78200.yaml
+at: '2026-08-04T06:19:22+00:00'
+model: simulated
+scores:
+  mean: 4.42
+overall_score: 4.42
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I captured traces on a logic analyzer and documented 4 test cases.

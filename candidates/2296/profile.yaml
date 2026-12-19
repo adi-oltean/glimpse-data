@@ -1,0 +1,27 @@
+id: 2296
+first_name: Casey Demo
+last_name: Example-1296
+title: Power Electronics Engineer
+email: sample-1296@example.invalid
+company: Example Studio 24
+skills:
+- GaN
+- EMI
+- PCB
+- Thermal analysis
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 18
+synced_at: '2026-02-11T15:45:49+00:00'
+applications:
+- id: 3296
+  job_id: 103
+  created_at: '2026-02-07T18:44:49+00:00'
+  updated_at: '2026-02-11T15:45:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

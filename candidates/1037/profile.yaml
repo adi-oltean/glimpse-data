@@ -1,0 +1,28 @@
+id: 1037
+first_name: River Demo
+last_name: Example-0037
+title: Software Engineer
+email: sample-0037@example.invalid
+company: Example Workshop 26
+skills:
+- SQL
+- Kubernetes
+- TypeScript
+- Rust
+- PostgreSQL
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 16
+synced_at: '2025-01-02T05:49:01+00:00'
+applications:
+- id: 2037
+  job_id: 101
+  created_at: '2024-12-30T04:15:01+00:00'
+  updated_at: '2025-01-02T05:49:01+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

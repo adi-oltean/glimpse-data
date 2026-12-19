@@ -1,0 +1,25 @@
+id: 2248
+first_name: River Demo
+last_name: Example-1248
+title: Power Electronics Engineer
+email: sample-1248@example.invalid
+company: Example Studio 6
+skills:
+- Thermal analysis
+- PWM
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 6
+schools:
+- Example Technical College 12
+synced_at: '2026-01-21T08:59:00+00:00'
+applications:
+- id: 3248
+  job_id: 103
+  created_at: '2026-01-19T18:05:00+00:00'
+  updated_at: '2026-01-21T08:59:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

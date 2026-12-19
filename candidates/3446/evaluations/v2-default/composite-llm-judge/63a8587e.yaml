@@ -1,0 +1,32 @@
+candidate_id: 3446
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-04T02:07:59+00:00'
+justifications:
+  fit: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I replayed traffic from a test harness and documented 40 test cases.
+  smart: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I replayed traffic from a test harness and documented 40 test cases.
+  hardworking: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I replayed traffic from a test harness and documented 40 test cases.
+  trust: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I replayed traffic from a test harness and documented 40 test cases.
+input_hash: 63a8587e
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/63a8587e.yaml
+at: '2026-11-04T02:07:59+00:00'
+model: simulated
+scores:
+  fit: 3.0
+  smart: 3.0
+  hardworking: 4.0
+  trust: 2.5
+overall_score: 3.0
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I replayed traffic from a test harness and documented 40 test cases.
+confidences:
+  fit: 0.91
+  smart: 0.7
+  hardworking: 0.9
+  trust: 0.58

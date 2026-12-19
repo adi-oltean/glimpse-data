@@ -1,0 +1,26 @@
+id: 1434
+first_name: Riley Demo
+last_name: Example-0434
+title: Electrical Engineer Intern
+email: sample-0434@example.invalid
+company: Example Studio 26
+skills:
+- UART
+- SystemVerilog
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 4
+synced_at: '2025-05-04T02:29:41+00:00'
+applications:
+- id: 2434
+  job_id: 102
+  created_at: '2025-05-02T10:12:41+00:00'
+  updated_at: '2025-05-04T02:29:41+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

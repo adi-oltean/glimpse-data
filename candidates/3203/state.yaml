@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-14T05:23:52+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-14T05:23:52+00:00'
+  hash: f3976a30
+md:
+  ok: true
+  at: '2026-10-14T05:23:52+00:00'
+  hash: cf1f8b8e
+enrich:
+  ok: true
+  at: '2026-10-14T05:23:52+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-14T05:23:52+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 79b14787
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/79b14787.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.4
+        overall_score: 4.4
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      screener-quality:
+        input_hash: 5e68c701
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/5e68c701.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          specificity: 3.2
+        overall_score: 3.2
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      advocate-work-history:
+        input_hash: '62601631'
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/62601631.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          delivery: 7.7
+        overall_score: 7.7
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      advocate-education:
+        input_hash: 5a709d52
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/5a709d52.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          learning: 2.9
+        overall_score: 2.9
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      advocate-projects:
+        input_hash: f6e13edc
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/f6e13edc.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          ownership: 7.1
+        overall_score: 7.1
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      composite-weighted-mean:
+        input_hash: a8cbb9be
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/a8cbb9be.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          mean: 5.06
+        overall_score: 5.06
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+      composite-llm-judge:
+        input_hash: 1738395a
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/1738395a.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores:
+          fit: 4.3
+          smart: 7.1
+          hardworking: 6.8
+          trust: 6.8
+        overall_score: 4.3
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+        confidences:
+          fit: 0.58
+          smart: 0.56
+          hardworking: 0.86
+          trust: 0.66
+    score: 4.3
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-14T05:23:52+00:00'
+    score: 4.4
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 79b14787
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/79b14787.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.4
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-14T05:23:52+00:00'
+    score: 4.4
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 79b14787
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/79b14787.yaml
+        at: '2026-10-14T05:23:52+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.4
+        brief: Simulated review for software-engineer. Built a replay tool for delayed
+          queue messages. I added regression tests for edge cases and documented 23
+          test cases.
+index_hash: 67bfcf849b25

@@ -1,0 +1,27 @@
+id: 2417
+first_name: Reese Demo
+last_name: Example-1417
+title: Software Engineer Intern
+email: sample-1417@example.invalid
+company: Example Works 5
+skills:
+- Go
+- PostgreSQL
+- Redis
+- Rust
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 5
+schools:
+- Example Technical College 20
+synced_at: '2026-03-25T16:28:47+00:00'
+applications:
+- id: 3417
+  job_id: 101
+  created_at: '2026-03-23T19:17:47+00:00'
+  updated_at: '2026-03-25T16:28:47+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,19 @@
+candidate_id: 2686
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-06-28T17:22:57+00:00'
+justifications:
+  specificity: Generated example. Located a conducted noise peak in a motor drive.
+    I compared measurements with the circuit model and documented 27 test cases.
+input_hash: e30a196d
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/e30a196d.yaml
+at: '2026-06-28T17:22:57+00:00'
+model: simulated
+scores:
+  specificity: 1.2
+overall_score: 1.2
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I compared measurements with the circuit model and documented
+  27 test cases.

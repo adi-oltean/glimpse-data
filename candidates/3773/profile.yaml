@@ -1,0 +1,26 @@
+id: 3773
+first_name: Blair Demo
+last_name: Example-2773
+title: Software Engineer
+email: sample-2773@example.invalid
+company: Example Studio 6
+skills:
+- TypeScript
+- PostgreSQL
+- Go
+- SQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 6
+schools:
+- Example Technical College 8
+synced_at: '2026-12-03T18:47:35+00:00'
+applications:
+- id: 4773
+  job_id: 101
+  created_at: '2026-11-29T22:55:35+00:00'
+  updated_at: '2026-12-03T18:47:35+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2121
+first_name: Mika Demo
+last_name: Example-1121
+title: Electrical Engineer
+email: sample-1121@example.invalid
+company: Example Studio 3
+skills:
+- UART
+- Verilog
+- KiCad
+- FPGA
+- VHDL
+- I2C
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Studio 3
+schools:
+- Example Technical College 4
+synced_at: '2025-12-09T18:58:59+00:00'
+applications:
+- id: 3121
+  job_id: 102
+  created_at: '2025-12-03T14:24:59+00:00'
+  updated_at: '2025-12-09T18:58:59+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

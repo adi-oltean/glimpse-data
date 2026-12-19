@@ -1,0 +1,18 @@
+candidate_id: 1012
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2024-12-28T08:17:53+00:00'
+justifications:
+  mean: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 28 test cases.
+input_hash: a0ac67de
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/a0ac67de.yaml
+at: '2024-12-28T08:17:53+00:00'
+model: simulated
+scores:
+  mean: 7.16
+overall_score: 7.16
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I recorded thermal images at full load and documented 28 test cases.

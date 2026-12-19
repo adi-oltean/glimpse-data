@@ -1,0 +1,28 @@
+id: 2787
+first_name: Max Demo
+last_name: Example-1787
+title: Electrical Engineer
+email: sample-1787@example.invalid
+company: Example Workshop 17
+skills:
+- Verilog
+- KiCad
+- I2C
+- UART
+- FPGA
+- SPI
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 17
+schools:
+- Example Technical College 15
+synced_at: '2026-08-08T09:26:39+00:00'
+applications:
+- id: 3787
+  job_id: 102
+  created_at: '2026-08-06T06:18:39+00:00'
+  updated_at: '2026-08-08T09:26:39+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

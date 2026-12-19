@@ -1,0 +1,29 @@
+id: 3857
+first_name: Brooke Demo
+last_name: Example-2857
+title: Software Engineer
+email: sample-2857@example.invalid
+company: Example Works 2
+skills:
+- Go
+- Rust
+- Kubernetes
+- SQL
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 2
+schools:
+- Example Technical College 10
+synced_at: '2026-12-08T16:11:55+00:00'
+applications:
+- id: 4857
+  job_id: 101
+  created_at: '2026-12-06T12:32:55+00:00'
+  updated_at: '2026-12-08T16:11:55+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-08T16:11:55+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

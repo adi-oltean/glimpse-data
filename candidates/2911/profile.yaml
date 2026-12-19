@@ -1,0 +1,26 @@
+id: 2911
+first_name: Blair Demo
+last_name: Example-1911
+title: Power Electronics Engineer
+email: sample-1911@example.invalid
+company: Example Studio 9
+skills:
+- SPICE
+- Thermal analysis
+- PCB
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Studio 9
+schools:
+- Example Technical College 11
+synced_at: '2026-09-20T05:53:20+00:00'
+applications:
+- id: 3911
+  job_id: 103
+  created_at: '2026-09-18T22:37:20+00:00'
+  updated_at: '2026-09-20T05:53:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

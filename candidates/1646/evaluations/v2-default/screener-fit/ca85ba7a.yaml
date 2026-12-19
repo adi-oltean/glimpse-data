@@ -1,0 +1,18 @@
+candidate_id: 1646
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-07-09T19:46:34+00:00'
+justifications:
+  role_fit: Generated example. Added expiry jitter to a cache for transit timetables.
+    I profiled memory use at peak load and documented 9 test cases.
+input_hash: ca85ba7a
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/ca85ba7a.yaml
+at: '2025-07-09T19:46:34+00:00'
+model: simulated
+scores:
+  role_fit: 5.5
+overall_score: 5.5
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I profiled memory use at peak load and documented 9 test cases.

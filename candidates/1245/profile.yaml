@@ -1,0 +1,25 @@
+id: 1245
+first_name: Rowan Demo
+last_name: Example-0245
+title: Electrical Engineer
+email: sample-0245@example.invalid
+company: Example Works 12
+skills:
+- FPGA
+- UART
+- KiCad
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 12
+schools:
+- Example Technical College 7
+synced_at: '2025-03-02T09:54:06+00:00'
+applications:
+- id: 2245
+  job_id: 102
+  created_at: '2025-03-01T00:58:06+00:00'
+  updated_at: '2025-03-02T09:54:06+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1508
+first_name: Riley Demo
+last_name: Example-0508
+title: Software Engineer
+email: sample-0508@example.invalid
+company: Example Works 19
+skills:
+- SQL
+- PostgreSQL
+- Python
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Works 19
+schools:
+- Example Technical College 19
+synced_at: '2025-05-23T15:44:32+00:00'
+applications:
+- id: 2508
+  job_id: 101
+  created_at: '2025-05-22T19:44:32+00:00'
+  updated_at: '2025-05-23T15:44:32+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

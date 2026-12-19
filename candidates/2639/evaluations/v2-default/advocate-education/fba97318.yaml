@@ -1,0 +1,18 @@
+candidate_id: 2639
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-06-14T07:47:32+00:00'
+justifications:
+  learning: Generated example. Partitioned an event store by ingestion date. I replayed
+    traffic from a test harness and documented 31 test cases.
+input_hash: fba97318
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/fba97318.yaml
+at: '2026-06-14T07:47:32+00:00'
+model: simulated
+scores:
+  learning: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I replayed traffic from a test harness and documented 31 test cases.

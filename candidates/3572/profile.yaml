@@ -1,0 +1,28 @@
+id: 3572
+first_name: Riley Demo
+last_name: Example-2572
+title: Software Engineer
+email: sample-2572@example.invalid
+company: Example Lab 4
+skills:
+- Go
+- TypeScript
+- SQL
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 8
+synced_at: '2026-11-13T05:14:46+00:00'
+applications:
+- id: 4572
+  job_id: 101
+  created_at: '2026-11-12T03:16:46+00:00'
+  updated_at: '2026-11-13T05:14:46+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-11-13T05:14:46+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

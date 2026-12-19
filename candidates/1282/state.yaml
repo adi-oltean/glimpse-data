@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-03-13T21:35:50+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-03-13T21:35:50+00:00'
+  hash: 72ac3b49
+md:
+  ok: true
+  at: '2025-03-13T21:35:50+00:00'
+  hash: 1ce77af7
+enrich:
+  ok: true
+  at: '2025-03-13T21:35:50+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-03-13T21:35:50+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: d789244c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d789244c.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      screener-quality:
+        input_hash: 384baf3f
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/384baf3f.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          specificity: 9.3
+        overall_score: 9.3
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      advocate-work-history:
+        input_hash: 3139aa02
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/3139aa02.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          delivery: 7.3
+        overall_score: 7.3
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      advocate-education:
+        input_hash: 6302d7cd
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/6302d7cd.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          learning: 9.2
+        overall_score: 9.2
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      advocate-projects:
+        input_hash: 634883b6
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/634883b6.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          ownership: 6.4
+        overall_score: 6.4
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      composite-weighted-mean:
+        input_hash: 15e7e0fc
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/15e7e0fc.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          mean: 7.36
+        overall_score: 7.36
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+      composite-llm-judge:
+        input_hash: 4ccb5553
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/4ccb5553.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores:
+          fit: 5.3
+          smart: 7.0
+          hardworking: 8.6
+          trust: 7.3
+        overall_score: 5.3
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+        confidences:
+          fit: 0.94
+          smart: 0.93
+          hardworking: 0.72
+          trust: 0.59
+    score: 5.3
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-03-13T21:35:50+00:00'
+    score: 4.6
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: d789244c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d789244c.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-03-13T21:35:50+00:00'
+    score: 4.6
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: d789244c
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/d789244c.yaml
+        at: '2025-03-13T21:35:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Simulated load changes
+          on a converter prototype. I recorded thermal images at full load and documented
+          27 test cases.
+index_hash: 3eec6bfffc26

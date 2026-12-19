@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: 33ed2635
+md:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: 535dd190
+enrich:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: f19abb5a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f19abb5a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 6.8
+        overall_score: 6.8
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      screener-quality:
+        input_hash: 8d7b5ab0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/8d7b5ab0.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          specificity: 7.0
+        overall_score: 7.0
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      advocate-work-history:
+        input_hash: e114d057
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/e114d057.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          delivery: 6.4
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      advocate-education:
+        input_hash: 87427cdd
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/87427cdd.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          learning: 6.5
+        overall_score: 6.5
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      advocate-projects:
+        input_hash: d4ecba8d
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/d4ecba8d.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          ownership: 7.9
+        overall_score: 7.9
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      composite-weighted-mean:
+        input_hash: 034917f7
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/034917f7.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          mean: 6.92
+        overall_score: 6.92
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+      composite-llm-judge:
+        input_hash: 18ec96ae
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/18ec96ae.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          fit: 6.4
+          smart: 9.2
+          hardworking: 8.0
+          trust: 10
+        overall_score: 6.4
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+        confidences:
+          fit: 0.89
+          smart: 0.79
+          hardworking: 0.93
+          trust: 0.74
+    score: 6.4
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 6.8
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: f19abb5a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f19abb5a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.8
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 6.8
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: f19abb5a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f19abb5a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 6.8
+        brief: Simulated review for software-engineer. Added expiry jitter to a cache
+          for transit timetables. I replayed traffic from a test harness and documented
+          34 test cases.
+index_hash: c5c838cbda64

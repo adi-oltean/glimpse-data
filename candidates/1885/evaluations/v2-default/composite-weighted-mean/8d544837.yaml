@@ -1,0 +1,19 @@
+candidate_id: 1885
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-09-20T02:24:54+00:00'
+justifications:
+  mean: Generated example. Rerouted the high-current loop of a battery charger. I
+    compared measurements with the circuit model and documented 12 test cases.
+input_hash: 8d544837
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/8d544837.yaml
+at: '2025-09-20T02:24:54+00:00'
+model: simulated
+scores:
+  mean: 5.94
+overall_score: 5.94
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I compared measurements with the circuit model and documented
+  12 test cases.

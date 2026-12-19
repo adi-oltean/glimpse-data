@@ -1,0 +1,27 @@
+id: 1566
+first_name: Brooke Demo
+last_name: Example-0566
+title: Electrical Engineer
+email: sample-0566@example.invalid
+company: Example Works 12
+skills:
+- SystemVerilog
+- FPGA
+- Verilog
+- UART
+- KiCad
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Works 12
+schools:
+- Example Technical College 7
+synced_at: '2025-06-15T06:49:35+00:00'
+applications:
+- id: 2566
+  job_id: 102
+  created_at: '2025-06-12T14:03:35+00:00'
+  updated_at: '2025-06-15T06:49:35+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

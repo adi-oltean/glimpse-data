@@ -1,0 +1,31 @@
+id: 2804
+first_name: Riley Demo
+last_name: Example-1804
+title: Software Engineer Intern
+email: sample-1804@example.invalid
+company: Example Lab 9
+skills:
+- Go
+- Kubernetes
+- TypeScript
+- SQL
+- Redis
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 9
+schools:
+- Example Technical College 14
+synced_at: '2026-08-14T20:51:05+00:00'
+applications:
+- id: 3804
+  job_id: 101
+  created_at: '2026-08-11T03:01:05+00:00'
+  updated_at: '2026-08-14T20:51:05+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-08-14T20:51:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

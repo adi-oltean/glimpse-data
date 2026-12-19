@@ -1,0 +1,30 @@
+id: 3613
+first_name: Sam Demo
+last_name: Example-2613
+title: Power Electronics Engineer
+email: sample-2613@example.invalid
+company: Example Studio 21
+skills:
+- PCB
+- Thermal analysis
+- GaN
+- EMI
+- DC-DC
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 21
+synced_at: '2026-11-21T01:58:43+00:00'
+applications:
+- id: 4613
+  job_id: 103
+  created_at: '2026-11-15T11:49:43+00:00'
+  updated_at: '2026-11-21T01:58:43+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-11-21T01:58:43+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

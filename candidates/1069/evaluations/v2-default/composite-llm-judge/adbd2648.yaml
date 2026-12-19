@@ -1,0 +1,32 @@
+candidate_id: 1069
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-01-14T23:59:02+00:00'
+justifications:
+  fit: Generated example. Located a conducted noise peak in a motor drive. I swept
+    the input voltage and documented 11 test cases.
+  smart: Generated example. Located a conducted noise peak in a motor drive. I swept
+    the input voltage and documented 11 test cases.
+  hardworking: Generated example. Located a conducted noise peak in a motor drive.
+    I swept the input voltage and documented 11 test cases.
+  trust: Generated example. Located a conducted noise peak in a motor drive. I swept
+    the input voltage and documented 11 test cases.
+input_hash: adbd2648
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/adbd2648.yaml
+at: '2025-01-14T23:59:02+00:00'
+model: simulated
+scores:
+  fit: 3.8
+  smart: 4.7
+  hardworking: 2.6
+  trust: 1.0
+overall_score: 3.8
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I swept the input voltage and documented 11 test cases.
+confidences:
+  fit: 0.52
+  smart: 0.51
+  hardworking: 0.81
+  trust: 0.63

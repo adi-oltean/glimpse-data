@@ -1,0 +1,28 @@
+id: 3379
+first_name: Remy Demo
+last_name: Example-2379
+title: Power Electronics Engineer
+email: sample-2379@example.invalid
+company: Example Works 30
+skills:
+- GaN
+- Magnetics
+- PWM
+- DC-DC
+- EMI
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 30
+schools:
+- Example Technical College 19
+synced_at: '2026-11-01T01:45:49+00:00'
+applications:
+- id: 4379
+  job_id: 103
+  created_at: '2026-10-26T17:26:49+00:00'
+  updated_at: '2026-11-01T01:45:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

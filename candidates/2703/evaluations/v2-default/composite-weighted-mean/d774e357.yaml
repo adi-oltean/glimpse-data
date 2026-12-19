@@ -1,0 +1,18 @@
+candidate_id: 2703
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-06T06:23:22+00:00'
+justifications:
+  mean: Generated example. Added a diagnostic port to a motor controller. I compared
+    timing against a reference board and documented 57 test cases.
+input_hash: d774e357
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/d774e357.yaml
+at: '2026-07-06T06:23:22+00:00'
+model: simulated
+scores:
+  mean: 8.08
+overall_score: 8.08
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I compared timing against a reference board and documented 57 test cases.

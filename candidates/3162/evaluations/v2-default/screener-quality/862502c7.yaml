@@ -1,0 +1,18 @@
+candidate_id: 3162
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-11T08:39:32+00:00'
+justifications:
+  specificity: Generated example. Implemented a clock-domain crossing monitor. I documented
+    the bench setup and documented 19 test cases.
+input_hash: 862502c7
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/862502c7.yaml
+at: '2026-10-11T08:39:32+00:00'
+model: simulated
+scores:
+  specificity: 5.1
+overall_score: 5.1
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I documented the bench setup and documented 19 test cases.

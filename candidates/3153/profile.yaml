@@ -1,0 +1,26 @@
+id: 3153
+first_name: Reese Demo
+last_name: Example-2153
+title: Electrical Engineer Intern
+email: sample-2153@example.invalid
+company: Example Workshop 27
+skills:
+- FPGA
+- SPI
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Workshop 27
+schools:
+- Example Technical College 18
+synced_at: '2026-10-08T01:26:13+00:00'
+applications:
+- id: 4153
+  job_id: 102
+  created_at: '2026-10-07T10:55:13+00:00'
+  updated_at: '2026-10-08T01:26:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

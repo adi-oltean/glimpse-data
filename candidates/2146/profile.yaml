@@ -1,0 +1,27 @@
+id: 2146
+first_name: Sunny Demo
+last_name: Example-1146
+title: Power Electronics Engineer
+email: sample-1146@example.invalid
+company: Example Workshop 21
+skills:
+- PCB
+- EMI
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 21
+schools:
+- Example Technical College 14
+synced_at: '2025-12-17T04:03:15+00:00'
+applications:
+- id: 3146
+  job_id: 103
+  created_at: '2025-12-13T11:48:15+00:00'
+  updated_at: '2025-12-17T04:03:15+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-12-17T04:03:15+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

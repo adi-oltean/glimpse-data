@@ -1,0 +1,27 @@
+id: 2939
+first_name: Riley Demo
+last_name: Example-1939
+title: Software Engineer
+email: sample-1939@example.invalid
+company: Example Studio 11
+skills:
+- Redis
+- Python
+- Go
+- SQL
+- Rust
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 7
+synced_at: '2026-09-24T12:44:13+00:00'
+applications:
+- id: 3939
+  job_id: 101
+  created_at: '2026-09-20T16:41:13+00:00'
+  updated_at: '2026-09-24T12:44:13+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

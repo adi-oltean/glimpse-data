@@ -1,0 +1,19 @@
+candidate_id: 1399
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-04-23T14:51:11+00:00'
+justifications:
+  specificity: Generated example. Rerouted the high-current loop of a battery charger.
+    I recorded thermal images at full load and documented 4 test cases.
+input_hash: 1e9be9e9
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/1e9be9e9.yaml
+at: '2025-04-23T14:51:11+00:00'
+model: simulated
+scores:
+  specificity: 4.0
+overall_score: 4.0
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I recorded thermal images at full load and documented 4 test
+  cases.

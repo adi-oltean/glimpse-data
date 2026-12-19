@@ -1,0 +1,26 @@
+id: 1675
+first_name: Eden Demo
+last_name: Example-0675
+title: Power Electronics Engineer
+email: sample-0675@example.invalid
+company: Example Studio 19
+skills:
+- EMI
+- PCB
+- SPICE
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 19
+schools:
+- Example Technical College 18
+synced_at: '2025-07-18T11:00:40+00:00'
+applications:
+- id: 2675
+  job_id: 103
+  created_at: '2025-07-16T01:36:40+00:00'
+  updated_at: '2025-07-18T11:00:40+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3326
+first_name: River Demo
+last_name: Example-2326
+title: Software Engineer
+email: sample-2326@example.invalid
+company: Example Studio 7
+skills:
+- Kubernetes
+- PostgreSQL
+- TypeScript
+- Rust
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 7
+schools:
+- Example Technical College 7
+synced_at: '2026-10-29T21:09:05+00:00'
+applications:
+- id: 4326
+  job_id: 101
+  created_at: '2026-10-23T08:50:05+00:00'
+  updated_at: '2026-10-29T21:09:05+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-29T21:09:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

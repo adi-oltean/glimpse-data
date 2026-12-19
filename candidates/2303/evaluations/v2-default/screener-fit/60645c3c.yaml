@@ -1,0 +1,18 @@
+candidate_id: 2303
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-02-12T07:14:01+00:00'
+justifications:
+  role_fit: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I replayed traffic from a test harness and documented 55 test cases.
+input_hash: 60645c3c
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/60645c3c.yaml
+at: '2026-02-12T07:14:01+00:00'
+model: simulated
+scores:
+  role_fit: 4.4
+overall_score: 4.4
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I replayed traffic from a test harness and documented 55 test cases.

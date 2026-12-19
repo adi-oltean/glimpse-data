@@ -1,0 +1,32 @@
+candidate_id: 2736
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-18T14:04:59+00:00'
+justifications:
+  fit: Generated example. Added a diagnostic port to a motor controller. I compared
+    timing against a reference board and documented 28 test cases.
+  smart: Generated example. Added a diagnostic port to a motor controller. I compared
+    timing against a reference board and documented 28 test cases.
+  hardworking: Generated example. Added a diagnostic port to a motor controller. I
+    compared timing against a reference board and documented 28 test cases.
+  trust: Generated example. Added a diagnostic port to a motor controller. I compared
+    timing against a reference board and documented 28 test cases.
+input_hash: 0e444356
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/0e444356.yaml
+at: '2026-07-18T14:04:59+00:00'
+model: simulated
+scores:
+  fit: 10
+  smart: 5.4
+  hardworking: 9.7
+  trust: 9.0
+overall_score: 10
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I compared timing against a reference board and documented 28 test cases.
+confidences:
+  fit: 0.85
+  smart: 0.63
+  hardworking: 0.51
+  trust: 0.53

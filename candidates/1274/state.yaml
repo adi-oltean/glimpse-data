@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-03-14T16:06:32+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-03-14T16:06:32+00:00'
+  hash: 8f5ba18e
+md:
+  ok: true
+  at: '2025-03-14T16:06:32+00:00'
+  hash: 7eaf2dcd
+enrich:
+  ok: true
+  at: '2025-03-14T16:06:32+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-03-14T16:06:32+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: f384fc53
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f384fc53.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 1.7
+        overall_score: 1.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      screener-quality:
+        input_hash: 89e543d0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/89e543d0.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          specificity: 3.2
+        overall_score: 3.2
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      advocate-work-history:
+        input_hash: 784ddba0
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/784ddba0.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          delivery: 3.3
+        overall_score: 3.3
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      advocate-education:
+        input_hash: 41a0eb2e
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/41a0eb2e.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          learning: 1.8
+        overall_score: 1.8
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      advocate-projects:
+        input_hash: 6a05b7b6
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/6a05b7b6.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          ownership: 1
+        overall_score: 1
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      composite-weighted-mean:
+        input_hash: 0e57f4c4
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/0e57f4c4.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          mean: 2.2
+        overall_score: 2.2
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+      composite-llm-judge:
+        input_hash: c088fbac
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/c088fbac.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores:
+          fit: 1
+          smart: 2.5
+          hardworking: 2.7
+          trust: 2.3
+        overall_score: 1
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+        confidences:
+          fit: 0.59
+          smart: 0.83
+          hardworking: 0.82
+          trust: 0.67
+    score: 1
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-03-14T16:06:32+00:00'
+    score: 1.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: f384fc53
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f384fc53.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-03-14T16:06:32+00:00'
+    score: 1.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: f384fc53
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/f384fc53.yaml
+        at: '2025-03-14T16:06:32+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I added regression tests for edge cases and documented
+          47 test cases.
+index_hash: 7c5548138bb0

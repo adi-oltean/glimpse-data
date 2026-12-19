@@ -1,0 +1,30 @@
+id: 1071
+first_name: Eden Demo
+last_name: Example-0071
+title: Electrical Engineer
+email: sample-0071@example.invalid
+company: Example Studio 14
+skills:
+- Verilog
+- SystemVerilog
+- UART
+- FPGA
+- VHDL
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 24
+synced_at: '2025-01-14T14:48:14+00:00'
+applications:
+- id: 2071
+  job_id: 102
+  created_at: '2025-01-08T16:33:14+00:00'
+  updated_at: '2025-01-14T14:48:14+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-01-14T14:48:14+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

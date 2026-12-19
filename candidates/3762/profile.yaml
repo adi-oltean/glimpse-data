@@ -1,0 +1,29 @@
+id: 3762
+first_name: Reese Demo
+last_name: Example-2762
+title: Electrical Engineer Intern
+email: sample-2762@example.invalid
+company: Example Workshop 15
+skills:
+- FPGA
+- VHDL
+- SPI
+- KiCad
+- I2C
+- Verilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 7
+synced_at: '2026-11-30T14:27:44+00:00'
+applications:
+- id: 4762
+  job_id: 102
+  created_at: '2026-11-28T22:32:44+00:00'
+  updated_at: '2026-11-30T14:27:44+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

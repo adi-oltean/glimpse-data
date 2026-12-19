@@ -1,0 +1,18 @@
+candidate_id: 1266
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-03-11T20:13:57+00:00'
+justifications:
+  ownership: Generated example. Debugged a bus lockup on a temperature logger. I tested
+    the interface at multiple clock rates and documented 19 test cases.
+input_hash: f074bb87
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/f074bb87.yaml
+at: '2025-03-11T20:13:57+00:00'
+model: simulated
+scores:
+  ownership: 6.1
+overall_score: 6.1
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I tested the interface at multiple clock rates and documented 19 test cases.

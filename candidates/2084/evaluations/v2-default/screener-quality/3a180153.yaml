@@ -1,0 +1,18 @@
+candidate_id: 2084
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-11-24T18:12:41+00:00'
+justifications:
+  specificity: Generated example. Built a keyboard-accessible incident dashboard.
+    I added regression tests for edge cases and documented 51 test cases.
+input_hash: 3a180153
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/3a180153.yaml
+at: '2025-11-24T18:12:41+00:00'
+model: simulated
+scores:
+  specificity: 4.4
+overall_score: 4.4
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 51 test cases.

@@ -1,0 +1,18 @@
+candidate_id: 1653
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-11T09:12:33+00:00'
+justifications:
+  mean: Generated example. Built a timestamp counter for a logic analyzer. I compared
+    timing against a reference board and documented 56 test cases.
+input_hash: f6edf331
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/f6edf331.yaml
+at: '2025-07-11T09:12:33+00:00'
+model: simulated
+scores:
+  mean: 1.18
+overall_score: 1.18
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I compared timing against a reference board and documented 56 test cases.

@@ -1,0 +1,25 @@
+id: 3515
+first_name: Sage Demo
+last_name: Example-2515
+title: Software Engineer
+email: sample-2515@example.invalid
+company: Example Studio 15
+skills:
+- Python
+- TypeScript
+- SQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 15
+schools:
+- Example Technical College 6
+synced_at: '2026-11-14T14:22:57+00:00'
+applications:
+- id: 4515
+  job_id: 101
+  created_at: '2026-11-07T19:29:57+00:00'
+  updated_at: '2026-11-14T14:22:57+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

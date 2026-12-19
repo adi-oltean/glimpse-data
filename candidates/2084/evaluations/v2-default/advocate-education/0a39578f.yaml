@@ -1,0 +1,18 @@
+candidate_id: 2084
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-11-24T18:12:41+00:00'
+justifications:
+  learning: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 51 test cases.
+input_hash: 0a39578f
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/0a39578f.yaml
+at: '2025-11-24T18:12:41+00:00'
+model: simulated
+scores:
+  learning: 7.5
+overall_score: 7.5
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 51 test cases.

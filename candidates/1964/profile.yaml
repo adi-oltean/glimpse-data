@@ -1,0 +1,27 @@
+id: 1964
+first_name: Drew Demo
+last_name: Example-0964
+title: Software Engineer
+email: sample-0964@example.invalid
+company: Example Lab 11
+skills:
+- Kubernetes
+- PostgreSQL
+- Rust
+- TypeScript
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 11
+schools:
+- Example Technical College 2
+synced_at: '2025-10-18T11:45:49+00:00'
+applications:
+- id: 2964
+  job_id: 101
+  created_at: '2025-10-14T10:51:49+00:00'
+  updated_at: '2025-10-18T11:45:49+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

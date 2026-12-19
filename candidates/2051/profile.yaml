@@ -1,0 +1,25 @@
+id: 2051
+first_name: River Demo
+last_name: Example-1051
+title: Software Engineer
+email: sample-1051@example.invalid
+company: Example Workshop 28
+skills:
+- Kubernetes
+- Rust
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 12
+synced_at: '2025-11-13T17:05:49+00:00'
+applications:
+- id: 3051
+  job_id: 101
+  created_at: '2025-11-11T03:20:49+00:00'
+  updated_at: '2025-11-13T17:05:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,29 @@
+id: 3718
+first_name: Quinn Demo
+last_name: Example-2718
+title: Power Electronics Engineer
+email: sample-2718@example.invalid
+company: Example Works 30
+skills:
+- DC-DC
+- Magnetics
+- PWM
+- Thermal analysis
+- PCB
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 30
+schools:
+- Example Technical College 21
+synced_at: '2026-11-29T22:28:43+00:00'
+applications:
+- id: 4718
+  job_id: 103
+  created_at: '2026-11-24T05:02:43+00:00'
+  updated_at: '2026-11-29T22:28:43+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-29T22:28:43+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

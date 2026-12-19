@@ -1,0 +1,28 @@
+id: 1511
+first_name: Parker Demo
+last_name: Example-0511
+title: Software Engineer Intern
+email: sample-0511@example.invalid
+company: Example Studio 8
+skills:
+- PostgreSQL
+- Python
+- Redis
+- Kubernetes
+- TypeScript
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 22
+synced_at: '2025-05-27T23:46:08+00:00'
+applications:
+- id: 2511
+  job_id: 101
+  created_at: '2025-05-24T01:29:08+00:00'
+  updated_at: '2025-05-27T23:46:08+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

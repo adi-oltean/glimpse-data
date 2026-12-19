@@ -1,0 +1,29 @@
+id: 2282
+first_name: Morgan Demo
+last_name: Example-1282
+title: Software Engineer Intern
+email: sample-1282@example.invalid
+company: Example Works 24
+skills:
+- Kubernetes
+- TypeScript
+- Python
+- SQL
+- Redis
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 24
+schools:
+- Example Technical College 6
+synced_at: '2026-02-08T17:56:25+00:00'
+applications:
+- id: 3282
+  job_id: 101
+  created_at: '2026-02-02T02:33:25+00:00'
+  updated_at: '2026-02-08T17:56:25+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

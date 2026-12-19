@@ -1,0 +1,19 @@
+candidate_id: 2200
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-01-09T14:51:19+00:00'
+justifications:
+  learning: Generated example. Located a conducted noise peak in a motor drive. I
+    recorded thermal images at full load and documented 19 test cases.
+input_hash: dafcd934
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/dafcd934.yaml
+at: '2026-01-09T14:51:19+00:00'
+model: simulated
+scores:
+  learning: 2.5
+overall_score: 2.5
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I recorded thermal images at full load and documented 19 test
+  cases.

@@ -1,0 +1,28 @@
+id: 2641
+first_name: Drew Demo
+last_name: Example-1641
+title: Power Electronics Engineer
+email: sample-1641@example.invalid
+company: Example Works 3
+skills:
+- EMI
+- DC-DC
+- Thermal analysis
+- PWM
+- Magnetics
+- GaN
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 3
+schools:
+- Example Technical College 9
+synced_at: '2026-06-12T07:54:14+00:00'
+applications:
+- id: 3641
+  job_id: 103
+  created_at: '2026-06-08T20:09:14+00:00'
+  updated_at: '2026-06-12T07:54:14+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 1732
+first_name: Remy Demo
+last_name: Example-0732
+title: Power Electronics Engineer
+email: sample-0732@example.invalid
+company: Example Works 6
+skills:
+- DC-DC
+- EMI
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 6
+schools:
+- Example Technical College 11
+synced_at: '2025-08-06T01:47:38+00:00'
+applications:
+- id: 2732
+  job_id: 103
+  created_at: '2025-08-02T15:26:38+00:00'
+  updated_at: '2025-08-06T01:47:38+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-08-16T06:32:07+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-08-16T06:32:07+00:00'
+  hash: cb3467e3
+md:
+  ok: true
+  at: '2025-08-16T06:32:07+00:00'
+  hash: a071c2fc
+enrich:
+  ok: true
+  at: '2025-08-16T06:32:07+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-08-16T06:32:07+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: fc8189fb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/fc8189fb.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      screener-quality:
+        input_hash: cad17bf9
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/cad17bf9.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          specificity: 6.3
+        overall_score: 6.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      advocate-work-history:
+        input_hash: 673c8f08
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/673c8f08.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          delivery: 10
+        overall_score: 10
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      advocate-education:
+        input_hash: ec174917
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/ec174917.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          learning: 7.2
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      advocate-projects:
+        input_hash: be24a81b
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/be24a81b.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          ownership: 5.7
+        overall_score: 5.7
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      composite-weighted-mean:
+        input_hash: bff1e65b
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/bff1e65b.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          mean: 6.9
+        overall_score: 6.9
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+      composite-llm-judge:
+        input_hash: 3260b129
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/3260b129.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores:
+          fit: 7.2
+          smart: 6.5
+          hardworking: 5.1
+          trust: 7.3
+        overall_score: 7.2
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+        confidences:
+          fit: 0.73
+          smart: 0.78
+          hardworking: 0.59
+          trust: 0.89
+    score: 7.2
+    tier: above_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-08-16T06:32:07+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: fc8189fb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/fc8189fb.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-08-16T06:32:07+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: fc8189fb
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/fc8189fb.yaml
+        at: '2025-08-16T06:32:07+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Created a streaming parser
+          for compressed trace files. I checked recovery after a restart and documented
+          15 test cases.
+index_hash: 0bb9d6dad17d

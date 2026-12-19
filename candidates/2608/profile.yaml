@@ -1,0 +1,28 @@
+id: 2608
+first_name: Quinn Demo
+last_name: Example-1608
+title: Power Electronics Engineer
+email: sample-1608@example.invalid
+company: Example Works 30
+skills:
+- EMI
+- DC-DC
+- PCB
+- SPICE
+- Thermal analysis
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 30
+schools:
+- Example Technical College 1
+synced_at: '2026-05-31T09:35:17+00:00'
+applications:
+- id: 3608
+  job_id: 103
+  created_at: '2026-05-26T17:27:17+00:00'
+  updated_at: '2026-05-31T09:35:17+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

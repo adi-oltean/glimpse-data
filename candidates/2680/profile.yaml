@@ -1,0 +1,27 @@
+id: 2680
+first_name: Jamie Demo
+last_name: Example-1680
+title: Power Electronics Engineer
+email: sample-1680@example.invalid
+company: Example Workshop 19
+skills:
+- Magnetics
+- GaN
+- PWM
+- EMI
+- DC-DC
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 13
+synced_at: '2026-06-29T23:52:04+00:00'
+applications:
+- id: 3680
+  job_id: 103
+  created_at: '2026-06-23T20:01:04+00:00'
+  updated_at: '2026-06-29T23:52:04+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

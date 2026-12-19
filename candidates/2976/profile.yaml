@@ -1,0 +1,28 @@
+id: 2976
+first_name: Alex Demo
+last_name: Example-1976
+title: Electrical Engineer
+email: sample-1976@example.invalid
+company: Example Studio 20
+skills:
+- Verilog
+- FPGA
+- UART
+- I2C
+- SystemVerilog
+- KiCad
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Studio 20
+schools:
+- Example Technical College 13
+synced_at: '2026-09-25T12:34:29+00:00'
+applications:
+- id: 3976
+  job_id: 102
+  created_at: '2026-09-23T07:47:29+00:00'
+  updated_at: '2026-09-25T12:34:29+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

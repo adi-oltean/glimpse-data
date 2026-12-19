@@ -1,0 +1,30 @@
+id: 3692
+first_name: Eden Demo
+last_name: Example-2692
+title: Software Engineer
+email: sample-2692@example.invalid
+company: Example Works 11
+skills:
+- PostgreSQL
+- Go
+- Kubernetes
+- Redis
+- TypeScript
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 11
+schools:
+- Example Technical College 9
+synced_at: '2026-11-28T01:11:06+00:00'
+applications:
+- id: 4692
+  job_id: 101
+  created_at: '2026-11-22T00:36:06+00:00'
+  updated_at: '2026-11-28T01:11:06+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-11-28T01:11:06+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

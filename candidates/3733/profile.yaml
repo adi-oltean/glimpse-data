@@ -1,0 +1,27 @@
+id: 3733
+first_name: Ash Demo
+last_name: Example-2733
+title: Power Electronics Engineer
+email: sample-2733@example.invalid
+company: Example Workshop 32
+skills:
+- GaN
+- DC-DC
+- SPICE
+- Magnetics
+- EMI
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 8
+synced_at: '2026-11-26T16:37:51+00:00'
+applications:
+- id: 4733
+  job_id: 103
+  created_at: '2026-11-26T00:45:51+00:00'
+  updated_at: '2026-11-26T16:37:51+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

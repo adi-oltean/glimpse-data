@@ -1,0 +1,28 @@
+id: 2797
+first_name: Mika Demo
+last_name: Example-1797
+title: Power Electronics Engineer
+email: sample-1797@example.invalid
+company: Example Works 28
+skills:
+- GaN
+- Magnetics
+- EMI
+- PWM
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 28
+schools:
+- Example Technical College 5
+synced_at: '2026-08-14T10:16:19+00:00'
+applications:
+- id: 3797
+  job_id: 103
+  created_at: '2026-08-08T21:00:19+00:00'
+  updated_at: '2026-08-14T10:16:19+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-08-14T10:16:19+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

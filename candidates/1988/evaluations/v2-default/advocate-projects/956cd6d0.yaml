@@ -1,0 +1,18 @@
+candidate_id: 1988
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-10-25T10:00:45+00:00'
+justifications:
+  ownership: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I profiled memory use at peak load and documented 26 test cases.
+input_hash: 956cd6d0
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/956cd6d0.yaml
+at: '2025-10-25T10:00:45+00:00'
+model: simulated
+scores:
+  ownership: 4.5
+overall_score: 4.5
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 26 test cases.

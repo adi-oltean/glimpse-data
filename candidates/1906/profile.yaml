@@ -1,0 +1,26 @@
+id: 1906
+first_name: Indigo Demo
+last_name: Example-0906
+title: Power Electronics Engineer
+email: sample-0906@example.invalid
+company: Example Studio 16
+skills:
+- PWM
+- SPICE
+- Thermal analysis
+- PCB
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Studio 16
+schools:
+- Example Technical College 14
+synced_at: '2025-10-01T16:05:44+00:00'
+applications:
+- id: 2906
+  job_id: 103
+  created_at: '2025-09-26T23:01:44+00:00'
+  updated_at: '2025-10-01T16:05:44+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

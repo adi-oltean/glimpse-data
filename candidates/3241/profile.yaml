@@ -1,0 +1,28 @@
+id: 3241
+first_name: Taylor Demo
+last_name: Example-2241
+title: Power Electronics Engineer
+email: sample-2241@example.invalid
+company: Example Studio 18
+skills:
+- GaN
+- DC-DC
+- SPICE
+- PCB
+- PWM
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 18
+schools:
+- Example Technical College 2
+synced_at: '2026-10-18T14:08:53+00:00'
+applications:
+- id: 4241
+  job_id: 103
+  created_at: '2026-10-15T22:30:53+00:00'
+  updated_at: '2026-10-18T14:08:53+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,19 @@
+candidate_id: 2119
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-12-05T17:36:40+00:00'
+justifications:
+  specificity: Generated example. Simulated load changes on a converter prototype.
+    I recorded thermal images at full load and documented 5 test cases.
+input_hash: b4d18238
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/b4d18238.yaml
+at: '2025-12-05T17:36:40+00:00'
+model: simulated
+scores:
+  specificity: 1.8
+overall_score: 1.8
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I recorded thermal images at full load and documented 5 test
+  cases.

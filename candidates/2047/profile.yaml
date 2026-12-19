@@ -1,0 +1,27 @@
+id: 2047
+first_name: Blair Demo
+last_name: Example-1047
+title: Power Electronics Engineer
+email: sample-1047@example.invalid
+company: Example Works 8
+skills:
+- DC-DC
+- Magnetics
+- EMI
+- GaN
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 8
+schools:
+- Example Technical College 21
+synced_at: '2025-11-13T06:39:30+00:00'
+applications:
+- id: 3047
+  job_id: 103
+  created_at: '2025-11-10T15:28:30+00:00'
+  updated_at: '2025-11-13T06:39:30+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

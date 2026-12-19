@@ -1,0 +1,27 @@
+id: 3854
+first_name: Avery Demo
+last_name: Example-2854
+title: Software Engineer
+email: sample-2854@example.invalid
+company: Example Lab 16
+skills:
+- SQL
+- Rust
+- Go
+- TypeScript
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 16
+schools:
+- Example Technical College 23
+synced_at: '2026-12-11T23:47:26+00:00'
+applications:
+- id: 4854
+  job_id: 101
+  created_at: '2026-12-06T09:36:26+00:00'
+  updated_at: '2026-12-11T23:47:26+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

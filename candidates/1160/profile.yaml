@@ -1,0 +1,26 @@
+id: 1160
+first_name: Ash Demo
+last_name: Example-0160
+title: Software Engineer
+email: sample-0160@example.invalid
+company: Example Works 21
+skills:
+- PostgreSQL
+- Kubernetes
+- Redis
+- TypeScript
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 21
+schools:
+- Example Technical College 17
+synced_at: '2025-02-10T03:06:32+00:00'
+applications:
+- id: 2160
+  job_id: 101
+  created_at: '2025-02-06T20:26:32+00:00'
+  updated_at: '2025-02-10T03:06:32+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

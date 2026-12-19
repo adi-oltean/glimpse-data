@@ -1,0 +1,30 @@
+id: 1897
+first_name: Jamie Demo
+last_name: Example-0897
+title: Power Electronics Engineer
+email: sample-0897@example.invalid
+company: Example Works 2
+skills:
+- PWM
+- PCB
+- GaN
+- EMI
+- SPICE
+- Magnetics
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Works 2
+schools:
+- Example Technical College 13
+synced_at: '2025-09-23T15:52:47+00:00'
+applications:
+- id: 2897
+  job_id: 103
+  created_at: '2025-09-22T10:17:47+00:00'
+  updated_at: '2025-09-23T15:52:47+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-09-23T15:52:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

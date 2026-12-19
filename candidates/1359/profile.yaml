@@ -1,0 +1,29 @@
+id: 1359
+first_name: Sunny Demo
+last_name: Example-0359
+title: Electrical Engineer
+email: sample-0359@example.invalid
+company: Example Studio 32
+skills:
+- KiCad
+- FPGA
+- I2C
+- Verilog
+- SPI
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Studio 32
+schools:
+- Example Technical College 17
+synced_at: '2025-04-10T11:10:20+00:00'
+applications:
+- id: 2359
+  job_id: 102
+  created_at: '2025-04-05T14:17:20+00:00'
+  updated_at: '2025-04-10T11:10:20+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-04-10T11:10:20+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

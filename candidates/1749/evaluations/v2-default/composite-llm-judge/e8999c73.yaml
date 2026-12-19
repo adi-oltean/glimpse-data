@@ -1,0 +1,32 @@
+candidate_id: 1749
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-08-13T21:25:01+00:00'
+justifications:
+  fit: Generated example. Verified a packet arbiter under burst traffic. I captured
+    traces on a logic analyzer and documented 54 test cases.
+  smart: Generated example. Verified a packet arbiter under burst traffic. I captured
+    traces on a logic analyzer and documented 54 test cases.
+  hardworking: Generated example. Verified a packet arbiter under burst traffic. I
+    captured traces on a logic analyzer and documented 54 test cases.
+  trust: Generated example. Verified a packet arbiter under burst traffic. I captured
+    traces on a logic analyzer and documented 54 test cases.
+input_hash: e8999c73
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e8999c73.yaml
+at: '2025-08-13T21:25:01+00:00'
+model: simulated
+scores:
+  fit: 6.0
+  smart: 4.1
+  hardworking: 5.9
+  trust: 8.0
+overall_score: 6.0
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I captured traces on a logic analyzer and documented 54 test cases.
+confidences:
+  fit: 0.87
+  smart: 0.56
+  hardworking: 0.73
+  trust: 0.6

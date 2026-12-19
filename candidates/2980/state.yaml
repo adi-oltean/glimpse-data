@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-09-29T13:33:50+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-09-29T13:33:50+00:00'
+  hash: 39b6f4dd
+md:
+  ok: true
+  at: '2026-09-29T13:33:50+00:00'
+  hash: 7035e9db
+enrich:
+  ok: true
+  at: '2026-09-29T13:33:50+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-09-29T13:33:50+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 8386fa66
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8386fa66.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.0
+        overall_score: 5.0
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      screener-quality:
+        input_hash: 6db18ce0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/6db18ce0.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          specificity: 6.3
+        overall_score: 6.3
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      advocate-work-history:
+        input_hash: 5607b7ac
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/5607b7ac.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          delivery: 7.6
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      advocate-education:
+        input_hash: a4c2039b
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/a4c2039b.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          learning: 6.9
+        overall_score: 6.9
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      advocate-projects:
+        input_hash: b47c6d01
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/b47c6d01.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          ownership: 6.0
+        overall_score: 6.0
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      composite-weighted-mean:
+        input_hash: 6bfb44ee
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/6bfb44ee.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          mean: 6.36
+        overall_score: 6.36
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+      composite-llm-judge:
+        input_hash: a89b972f
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/a89b972f.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores:
+          fit: 5.4
+          smart: 8.6
+          hardworking: 5.8
+          trust: 7.3
+        overall_score: 5.4
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+        confidences:
+          fit: 0.72
+          smart: 0.77
+          hardworking: 0.76
+          trust: 0.85
+    score: 5.4
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-09-29T13:33:50+00:00'
+    score: 5.0
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 8386fa66
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8386fa66.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.0
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-09-29T13:33:50+00:00'
+    score: 5.0
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 8386fa66
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/8386fa66.yaml
+        at: '2026-09-29T13:33:50+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.0
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I checked startup under load and documented 46
+          test cases.
+index_hash: f7e7449e8c62

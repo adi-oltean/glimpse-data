@@ -1,0 +1,19 @@
+candidate_id: 2377
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-16T13:32:42+00:00'
+justifications:
+  mean: Generated example. Simulated load changes on a converter prototype. I recorded
+    thermal images at full load and documented 27 test cases.
+input_hash: 03cd5686
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/03cd5686.yaml
+at: '2026-03-16T13:32:42+00:00'
+model: simulated
+scores:
+  mean: 6.52
+overall_score: 6.52
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I recorded thermal images at full load and documented 27 test
+  cases.

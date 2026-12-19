@@ -1,0 +1,27 @@
+id: 1033
+first_name: Casey Demo
+last_name: Example-0033
+title: Power Electronics Engineer
+email: sample-0033@example.invalid
+company: Example Lab 1
+skills:
+- Thermal analysis
+- DC-DC
+- Magnetics
+- SPICE
+- PWM
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 14
+synced_at: '2025-01-03T18:48:07+00:00'
+applications:
+- id: 2033
+  job_id: 103
+  created_at: '2024-12-29T01:23:07+00:00'
+  updated_at: '2025-01-03T18:48:07+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 2270
+first_name: Sage Demo
+last_name: Example-1270
+title: Software Engineer
+email: sample-1270@example.invalid
+company: Example Lab 1
+skills:
+- PostgreSQL
+- SQL
+- TypeScript
+- Go
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 18
+synced_at: '2026-01-30T00:33:09+00:00'
+applications:
+- id: 3270
+  job_id: 101
+  created_at: '2026-01-29T06:22:09+00:00'
+  updated_at: '2026-01-30T00:33:09+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

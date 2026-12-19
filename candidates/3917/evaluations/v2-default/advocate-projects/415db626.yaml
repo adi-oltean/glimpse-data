@@ -1,0 +1,19 @@
+candidate_id: 3917
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-15T13:11:47+00:00'
+justifications:
+  ownership: Generated example. Implemented a rolling upgrade check for batch workers.
+    I replayed traffic from a test harness and documented 60 test cases.
+input_hash: 415db626
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/415db626.yaml
+at: '2026-12-15T13:11:47+00:00'
+model: simulated
+scores:
+  ownership: 5.7
+overall_score: 5.7
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I replayed traffic from a test harness and documented 60 test
+  cases.

@@ -1,0 +1,27 @@
+id: 2980
+first_name: Linden Demo
+last_name: Example-1980
+title: Power Electronics Engineer
+email: sample-1980@example.invalid
+company: Example Studio 5
+skills:
+- PCB
+- DC-DC
+- EMI
+- GaN
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 7
+synced_at: '2026-09-29T13:33:50+00:00'
+applications:
+- id: 3980
+  job_id: 103
+  created_at: '2026-09-23T21:09:50+00:00'
+  updated_at: '2026-09-29T13:33:50+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

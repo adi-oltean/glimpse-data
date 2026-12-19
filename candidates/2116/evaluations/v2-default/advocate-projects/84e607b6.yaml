@@ -1,0 +1,18 @@
+candidate_id: 2116
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-12-06T12:44:16+00:00'
+justifications:
+  ownership: Generated example. Characterized core heating in a transformer prototype.
+    I swept the input voltage and documented 10 test cases.
+input_hash: 84e607b6
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/84e607b6.yaml
+at: '2025-12-06T12:44:16+00:00'
+model: simulated
+scores:
+  ownership: 6.9
+overall_score: 6.9
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I swept the input voltage and documented 10 test cases.

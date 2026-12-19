@@ -1,0 +1,27 @@
+id: 2935
+first_name: Quinn Demo
+last_name: Example-1935
+title: Power Electronics Engineer
+email: sample-1935@example.invalid
+company: Example Studio 14
+skills:
+- PWM
+- Magnetics
+- Thermal analysis
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 24
+synced_at: '2026-09-26T14:24:57+00:00'
+applications:
+- id: 3935
+  job_id: 103
+  created_at: '2026-09-20T10:47:57+00:00'
+  updated_at: '2026-09-26T14:24:57+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-09-26T14:24:57+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

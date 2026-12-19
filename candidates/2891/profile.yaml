@@ -1,0 +1,26 @@
+id: 2891
+first_name: Drew Demo
+last_name: Example-1891
+title: Software Engineer Intern
+email: sample-1891@example.invalid
+company: Example Workshop 3
+skills:
+- SQL
+- TypeScript
+- Rust
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 23
+synced_at: '2026-09-11T02:07:10+00:00'
+applications:
+- id: 3891
+  job_id: 101
+  created_at: '2026-09-10T23:34:10+00:00'
+  updated_at: '2026-09-11T02:07:10+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

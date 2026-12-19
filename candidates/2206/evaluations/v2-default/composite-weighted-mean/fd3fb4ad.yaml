@@ -1,0 +1,18 @@
+candidate_id: 2206
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-01-06T13:20:56+00:00'
+justifications:
+  mean: Generated example. Simulated load changes on a converter prototype. I checked
+    startup under load and documented 17 test cases.
+input_hash: fd3fb4ad
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/fd3fb4ad.yaml
+at: '2026-01-06T13:20:56+00:00'
+model: simulated
+scores:
+  mean: 7.48
+overall_score: 7.48
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I checked startup under load and documented 17 test cases.

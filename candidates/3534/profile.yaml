@@ -1,0 +1,26 @@
+id: 3534
+first_name: Quinn Demo
+last_name: Example-2534
+title: Electrical Engineer
+email: sample-2534@example.invalid
+company: Example Workshop 3
+skills:
+- VHDL
+- FPGA
+- I2C
+- UART
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 4
+synced_at: '2026-11-09T19:05:25+00:00'
+applications:
+- id: 4534
+  job_id: 102
+  created_at: '2026-11-09T13:38:25+00:00'
+  updated_at: '2026-11-09T19:05:25+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

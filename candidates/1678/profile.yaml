@@ -1,0 +1,28 @@
+id: 1678
+first_name: Reese Demo
+last_name: Example-0678
+title: Power Electronics Engineer Intern
+email: sample-0678@example.invalid
+company: Example Works 2
+skills:
+- Magnetics
+- DC-DC
+- PWM
+- SPICE
+- Thermal analysis
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 2
+schools:
+- Example Technical College 22
+synced_at: '2025-07-23T16:42:37+00:00'
+applications:
+- id: 2678
+  job_id: 103
+  created_at: '2025-07-16T17:56:37+00:00'
+  updated_at: '2025-07-23T16:42:37+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

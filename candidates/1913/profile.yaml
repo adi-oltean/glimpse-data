@@ -1,0 +1,26 @@
+id: 1913
+first_name: Max Demo
+last_name: Example-0913
+title: Software Engineer
+email: sample-0913@example.invalid
+company: Example Works 27
+skills:
+- Rust
+- Python
+- TypeScript
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Works 27
+schools:
+- Example Technical College 14
+synced_at: '2025-10-03T18:37:10+00:00'
+applications:
+- id: 2913
+  job_id: 101
+  created_at: '2025-09-30T19:10:10+00:00'
+  updated_at: '2025-10-03T18:37:10+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2789
+first_name: Robin Demo
+last_name: Example-1789
+title: Software Engineer
+email: sample-1789@example.invalid
+company: Example Workshop 22
+skills:
+- Kubernetes
+- Rust
+- Redis
+- SQL
+- PostgreSQL
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 22
+schools:
+- Example Technical College 24
+synced_at: '2026-08-10T11:13:09+00:00'
+applications:
+- id: 3789
+  job_id: 101
+  created_at: '2026-08-06T09:14:09+00:00'
+  updated_at: '2026-08-10T11:13:09+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,32 @@
+candidate_id: 2063
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-11-18T21:21:48+00:00'
+justifications:
+  fit: Generated example. Wrote a collector for out-of-order sensor readings. I profiled
+    memory use at peak load and documented 16 test cases.
+  smart: Generated example. Wrote a collector for out-of-order sensor readings. I
+    profiled memory use at peak load and documented 16 test cases.
+  hardworking: Generated example. Wrote a collector for out-of-order sensor readings.
+    I profiled memory use at peak load and documented 16 test cases.
+  trust: Generated example. Wrote a collector for out-of-order sensor readings. I
+    profiled memory use at peak load and documented 16 test cases.
+input_hash: dfb29100
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/dfb29100.yaml
+at: '2025-11-18T21:21:48+00:00'
+model: simulated
+scores:
+  fit: 7.2
+  smart: 5.4
+  hardworking: 6.5
+  trust: 6.5
+overall_score: 7.2
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I profiled memory use at peak load and documented 16 test cases.
+confidences:
+  fit: 0.5
+  smart: 0.92
+  hardworking: 0.52
+  trust: 0.91

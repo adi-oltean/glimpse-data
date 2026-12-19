@@ -1,0 +1,27 @@
+id: 2830
+first_name: Rowan Demo
+last_name: Example-1830
+title: Power Electronics Engineer
+email: sample-1830@example.invalid
+company: Example Workshop 18
+skills:
+- Thermal analysis
+- SPICE
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 13
+synced_at: '2026-08-24T03:28:12+00:00'
+applications:
+- id: 3830
+  job_id: 103
+  created_at: '2026-08-19T21:37:12+00:00'
+  updated_at: '2026-08-24T03:28:12+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-08-24T03:28:12+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

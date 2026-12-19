@@ -1,0 +1,18 @@
+candidate_id: 1111
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-01-25T12:06:04+00:00'
+justifications:
+  specificity: Generated example. Simulated load changes on a converter prototype.
+    I swept the input voltage and documented 41 test cases.
+input_hash: cdb3a311
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/cdb3a311.yaml
+at: '2025-01-25T12:06:04+00:00'
+model: simulated
+scores:
+  specificity: 6.8
+overall_score: 6.8
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I swept the input voltage and documented 41 test cases.

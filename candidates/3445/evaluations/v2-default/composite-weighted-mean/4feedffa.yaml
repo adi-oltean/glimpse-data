@@ -1,0 +1,18 @@
+candidate_id: 3445
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-06T12:52:51+00:00'
+justifications:
+  mean: Generated example. Compared switching losses in two gate driver designs. I
+    swept the input voltage and documented 27 test cases.
+input_hash: 4feedffa
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/4feedffa.yaml
+at: '2026-11-06T12:52:51+00:00'
+model: simulated
+scores:
+  mean: 5.2
+overall_score: 5.2
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I swept the input voltage and documented 27 test cases.

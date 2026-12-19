@@ -1,0 +1,18 @@
+candidate_id: 2713
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-07-09T10:59:57+00:00'
+justifications:
+  ownership: Generated example. Simulated load changes on a converter prototype. I
+    checked startup under load and documented 43 test cases.
+input_hash: 53b0df65
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/53b0df65.yaml
+at: '2026-07-09T10:59:57+00:00'
+model: simulated
+scores:
+  ownership: 9.7
+overall_score: 9.7
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I checked startup under load and documented 43 test cases.

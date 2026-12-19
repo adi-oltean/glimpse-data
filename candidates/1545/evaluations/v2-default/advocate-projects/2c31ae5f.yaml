@@ -1,0 +1,19 @@
+candidate_id: 1545
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-06-13T20:52:12+00:00'
+justifications:
+  ownership: Generated example. Designed a loopback fixture for a sensor board. I
+    tested the interface at multiple clock rates and documented 61 test cases.
+input_hash: 2c31ae5f
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/2c31ae5f.yaml
+at: '2025-06-13T20:52:12+00:00'
+model: simulated
+scores:
+  ownership: 8.2
+overall_score: 8.2
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I tested the interface at multiple clock rates and documented 61 test
+  cases.

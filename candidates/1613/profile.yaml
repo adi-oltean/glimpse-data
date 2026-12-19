@@ -1,0 +1,29 @@
+id: 1613
+first_name: Sam Demo
+last_name: Example-0613
+title: Software Engineer
+email: sample-0613@example.invalid
+company: Example Studio 17
+skills:
+- SQL
+- PostgreSQL
+- Kubernetes
+- TypeScript
+- Rust
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 8
+synced_at: '2025-07-01T10:02:47+00:00'
+applications:
+- id: 2613
+  job_id: 101
+  created_at: '2025-06-27T03:38:47+00:00'
+  updated_at: '2025-07-01T10:02:47+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-07-01T10:02:47+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

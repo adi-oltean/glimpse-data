@@ -1,0 +1,25 @@
+id: 1280
+first_name: River Demo
+last_name: Example-0280
+title: Software Engineer
+email: sample-0280@example.invalid
+company: Example Lab 6
+skills:
+- PostgreSQL
+- Kubernetes
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 14
+synced_at: '2025-03-13T21:35:06+00:00'
+applications:
+- id: 2280
+  job_id: 101
+  created_at: '2025-03-10T15:24:06+00:00'
+  updated_at: '2025-03-13T21:35:06+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

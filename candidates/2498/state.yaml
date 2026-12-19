@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-04-27T10:20:13+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-04-27T10:20:13+00:00'
+  hash: 84c103e5
+md:
+  ok: true
+  at: '2026-04-27T10:20:13+00:00'
+  hash: d93e659f
+enrich:
+  ok: true
+  at: '2026-04-27T10:20:13+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-04-27T10:20:13+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 1e2a3315
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/1e2a3315.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      screener-quality:
+        input_hash: '31648771'
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/31648771.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          specificity: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      advocate-work-history:
+        input_hash: cc3b80d6
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/cc3b80d6.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          delivery: 6.0
+        overall_score: 6.0
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      advocate-education:
+        input_hash: 904421a5
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/904421a5.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          learning: 4.2
+        overall_score: 4.2
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      advocate-projects:
+        input_hash: 1bf207ed
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/1bf207ed.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          ownership: 5.4
+        overall_score: 5.4
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      composite-weighted-mean:
+        input_hash: 46269b69
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/46269b69.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          mean: 5.24
+        overall_score: 5.24
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+      composite-llm-judge:
+        input_hash: ab1fcbf4
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/ab1fcbf4.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores:
+          fit: 3.3
+          smart: 5.8
+          hardworking: 4.5
+          trust: 2.7
+        overall_score: 3.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+        confidences:
+          fit: 0.83
+          smart: 0.62
+          hardworking: 0.86
+          trust: 0.74
+    score: 3.3
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-04-27T10:20:13+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 1e2a3315
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/1e2a3315.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-04-27T10:20:13+00:00'
+    score: 5.3
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 1e2a3315
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/1e2a3315.yaml
+        at: '2026-04-27T10:20:13+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I replayed traffic from a test harness and documented
+          6 test cases.
+index_hash: c5993607e3df

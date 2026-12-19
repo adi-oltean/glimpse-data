@@ -1,0 +1,26 @@
+id: 1951
+first_name: Sky Demo
+last_name: Example-0951
+title: Power Electronics Engineer
+email: sample-0951@example.invalid
+company: Example Workshop 32
+skills:
+- EMI
+- Thermal analysis
+- DC-DC
+- Magnetics
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 18
+synced_at: '2025-10-10T17:16:21+00:00'
+applications:
+- id: 2951
+  job_id: 103
+  created_at: '2025-10-10T00:10:21+00:00'
+  updated_at: '2025-10-10T17:16:21+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

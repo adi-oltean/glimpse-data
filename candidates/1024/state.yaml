@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-10-17T00:00:00+00:00'
+  at: '2025-01-01T09:03:16+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-10-17T00:00:00+00:00'
-  hash: 269667e7
+  at: '2025-01-01T09:03:16+00:00'
+  hash: e556c1fb
 md:
   ok: true
-  at: '2026-10-17T00:00:00+00:00'
-  hash: 3be6a4a2
+  at: '2025-01-01T09:03:16+00:00'
+  hash: cf678922
 enrich:
   ok: true
-  at: '2026-10-17T00:00:00+00:00'
+  at: '2025-01-01T09:03:16+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-10-17T00:00:00+00:00'
+    at: '2025-01-01T09:03:16+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: aec86fa5
+        input_hash: 7f2f9a2c
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/aec86fa5.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7f2f9a2c.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores: &id001
-          role_fit: 7.5
-        overall_score: 7.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          role_fit: 3.6
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       screener-quality:
-        input_hash: 592919b2
+        input_hash: 406cb5f0
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/592919b2.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/406cb5f0.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          specificity: 9.2
-        overall_score: 9.2
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          specificity: 1.3
+        overall_score: 1.3
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       advocate-work-history:
-        input_hash: fc377bd2
+        input_hash: 77a2c2e2
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/fc377bd2.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/77a2c2e2.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          delivery: 8.2
-        overall_score: 8.2
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          delivery: 3.0
+        overall_score: 3.0
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       advocate-education:
-        input_hash: abc35cca
+        input_hash: 2633ea93
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/abc35cca.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/2633ea93.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          learning: 7.7
-        overall_score: 7.7
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          learning: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       advocate-projects:
-        input_hash: 3b6e9612
+        input_hash: 399a4728
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/3b6e9612.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/399a4728.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          ownership: 9.1
-        overall_score: 9.1
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          ownership: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       composite-weighted-mean:
-        input_hash: db50fbe2
+        input_hash: c2750023
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/db50fbe2.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/c2750023.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          mean: 8.34
-        overall_score: 8.34
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          mean: 3.42
+        overall_score: 3.42
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
       composite-llm-judge:
-        input_hash: e1c74c44
+        input_hash: 318d4c59
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/e1c74c44.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/318d4c59.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores:
-          fit: 7.5
-          smart: 7.0
-          hardworking: 7.4
-          trust: 7.8
-        overall_score: 7.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+          fit: 3.4
+          smart: 5.0
+          hardworking: 1
+          trust: 2.7
+        overall_score: 3.4
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
         confidences:
-          fit: 0.89
-          smart: 0.94
-          hardworking: 0.63
-          trust: 0.79
-    score: 7.5
-    tier: above_average
+          fit: 0.8
+          smart: 0.61
+          hardworking: 0.52
+          trust: 0.93
+    score: 3.4
+    tier: below_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-10-17T00:00:00+00:00'
-    score: 7.5
-    tier: above_average
+    at: '2025-01-01T09:03:16+00:00'
+    score: 3.6
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: aec86fa5
+        input_hash: 7f2f9a2c
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/aec86fa5.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7f2f9a2c.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores: *id001
-        overall_score: 7.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-10-17T00:00:00+00:00'
-    score: 7.5
-    tier: above_average
+    at: '2025-01-01T09:03:16+00:00'
+    score: 3.6
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: aec86fa5
+        input_hash: 7f2f9a2c
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/aec86fa5.yaml
-        at: '2026-10-17T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/7f2f9a2c.yaml
+        at: '2025-01-01T09:03:16+00:00'
         model: simulated
         scores: *id001
-        overall_score: 7.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 5 test cases.
-index_hash: 8a05d9e1fcaa
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I swept the input voltage and documented 64 test
+          cases.
+index_hash: b790b9db2dd4

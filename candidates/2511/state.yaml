@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-04-25T21:08:30+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-04-25T21:08:30+00:00'
+  hash: c45cf33c
+md:
+  ok: true
+  at: '2026-04-25T21:08:30+00:00'
+  hash: b63a55fe
+enrich:
+  ok: true
+  at: '2026-04-25T21:08:30+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-04-25T21:08:30+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: ae93d4e2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/ae93d4e2.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.1
+        overall_score: 7.1
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      screener-quality:
+        input_hash: a75f95cf
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/a75f95cf.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          specificity: 4.8
+        overall_score: 4.8
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      advocate-work-history:
+        input_hash: b7c59244
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/b7c59244.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          delivery: 6.8
+        overall_score: 6.8
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      advocate-education:
+        input_hash: abdec2c9
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/abdec2c9.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          learning: 6.3
+        overall_score: 6.3
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      advocate-projects:
+        input_hash: 3bd27e5a
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/3bd27e5a.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          ownership: 6.8
+        overall_score: 6.8
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      composite-weighted-mean:
+        input_hash: 51b21110
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/51b21110.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          mean: 6.36
+        overall_score: 6.36
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+      composite-llm-judge:
+        input_hash: a6f3d5ba
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/a6f3d5ba.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores:
+          fit: 6.6
+          smart: 6.2
+          hardworking: 9.2
+          trust: 5.4
+        overall_score: 6.6
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+        confidences:
+          fit: 0.73
+          smart: 0.64
+          hardworking: 0.75
+          trust: 0.64
+    score: 6.6
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-04-25T21:08:30+00:00'
+    score: 7.1
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: ae93d4e2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/ae93d4e2.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.1
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-04-25T21:08:30+00:00'
+    score: 7.1
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: ae93d4e2
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/ae93d4e2.yaml
+        at: '2026-04-25T21:08:30+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.1
+        brief: Simulated review for electrical-engineer. Built a timestamp counter
+          for a logic analyzer. I documented the bench setup and documented 31 test
+          cases.
+index_hash: 34e99488bcd6

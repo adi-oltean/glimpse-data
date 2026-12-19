@@ -1,0 +1,18 @@
+candidate_id: 1083
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-01-11T04:46:01+00:00'
+justifications:
+  learning: Generated example. Designed a loopback fixture for a sensor board. I captured
+    traces on a logic analyzer and documented 53 test cases.
+input_hash: 63e7a63a
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/63e7a63a.yaml
+at: '2025-01-11T04:46:01+00:00'
+model: simulated
+scores:
+  learning: 6.3
+overall_score: 6.3
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I captured traces on a logic analyzer and documented 53 test cases.

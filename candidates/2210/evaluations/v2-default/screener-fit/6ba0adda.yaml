@@ -1,0 +1,19 @@
+candidate_id: 2210
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-01-11T16:40:19+00:00'
+justifications:
+  role_fit: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 61 test cases.
+input_hash: 6ba0adda
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/6ba0adda.yaml
+at: '2026-01-11T16:40:19+00:00'
+model: simulated
+scores:
+  role_fit: 8.1
+overall_score: 8.1
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I added regression tests for edge cases and documented 61 test
+  cases.

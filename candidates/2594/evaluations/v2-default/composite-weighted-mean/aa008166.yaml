@@ -1,0 +1,18 @@
+candidate_id: 2594
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-05-24T13:09:25+00:00'
+justifications:
+  mean: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I profiled memory use at peak load and documented 5 test cases.
+input_hash: aa008166
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/aa008166.yaml
+at: '2026-05-24T13:09:25+00:00'
+model: simulated
+scores:
+  mean: 4.52
+overall_score: 4.52
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I profiled memory use at peak load and documented 5 test cases.

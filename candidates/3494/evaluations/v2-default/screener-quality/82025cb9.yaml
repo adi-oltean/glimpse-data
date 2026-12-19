@@ -1,0 +1,18 @@
+candidate_id: 3494
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-07T08:47:14+00:00'
+justifications:
+  specificity: Generated example. Created a streaming parser for compressed trace
+    files. I added regression tests for edge cases and documented 8 test cases.
+input_hash: 82025cb9
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/82025cb9.yaml
+at: '2026-11-07T08:47:14+00:00'
+model: simulated
+scores:
+  specificity: 2.2
+overall_score: 2.2
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I added regression tests for edge cases and documented 8 test cases.

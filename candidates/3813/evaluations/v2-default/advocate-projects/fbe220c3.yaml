@@ -1,0 +1,18 @@
+candidate_id: 3813
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-05T04:36:57+00:00'
+justifications:
+  ownership: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 9 test cases.
+input_hash: fbe220c3
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/fbe220c3.yaml
+at: '2026-12-05T04:36:57+00:00'
+model: simulated
+scores:
+  ownership: 9.8
+overall_score: 9.8
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I captured traces on a logic analyzer and documented 9 test cases.

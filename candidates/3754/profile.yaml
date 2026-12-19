@@ -1,0 +1,26 @@
+id: 3754
+first_name: Jamie Demo
+last_name: Example-2754
+title: Power Electronics Engineer
+email: sample-2754@example.invalid
+company: Example Workshop 22
+skills:
+- PCB
+- EMI
+- Thermal analysis
+- Magnetics
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 22
+schools:
+- Example Technical College 11
+synced_at: '2026-12-01T17:05:01+00:00'
+applications:
+- id: 4754
+  job_id: 103
+  created_at: '2026-11-28T00:08:01+00:00'
+  updated_at: '2026-12-01T17:05:01+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

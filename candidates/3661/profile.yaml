@@ -1,0 +1,25 @@
+id: 3661
+first_name: Ash Demo
+last_name: Example-2661
+title: Power Electronics Engineer
+email: sample-2661@example.invalid
+company: Example Works 26
+skills:
+- EMI
+- PWM
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 26
+schools:
+- Example Technical College 7
+synced_at: '2026-11-21T08:24:39+00:00'
+applications:
+- id: 4661
+  job_id: 103
+  created_at: '2026-11-19T14:27:39+00:00'
+  updated_at: '2026-11-21T08:24:39+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

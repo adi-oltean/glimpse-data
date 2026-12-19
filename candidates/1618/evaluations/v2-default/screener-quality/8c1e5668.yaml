@@ -1,0 +1,18 @@
+candidate_id: 1618
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-07-02T06:57:35+00:00'
+justifications:
+  specificity: Generated example. Simulated load changes on a converter prototype.
+    I checked startup under load and documented 53 test cases.
+input_hash: 8c1e5668
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/8c1e5668.yaml
+at: '2025-07-02T06:57:35+00:00'
+model: simulated
+scores:
+  specificity: 4.7
+overall_score: 4.7
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I checked startup under load and documented 53 test cases.

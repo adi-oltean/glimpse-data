@@ -1,0 +1,27 @@
+id: 1794
+first_name: Drew Demo
+last_name: Example-0794
+title: Electrical Engineer Intern
+email: sample-0794@example.invalid
+company: Example Workshop 32
+skills:
+- UART
+- VHDL
+- I2C
+- KiCad
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 20
+synced_at: '2025-08-24T05:38:11+00:00'
+applications:
+- id: 2794
+  job_id: 102
+  created_at: '2025-08-21T07:09:11+00:00'
+  updated_at: '2025-08-24T05:38:11+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

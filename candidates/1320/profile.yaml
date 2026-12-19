@@ -1,0 +1,28 @@
+id: 1320
+first_name: Casey Demo
+last_name: Example-0320
+title: Electrical Engineer Intern
+email: sample-0320@example.invalid
+company: Example Workshop 23
+skills:
+- VHDL
+- SPI
+- Verilog
+- FPGA
+- I2C
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Workshop 23
+schools:
+- Example Technical College 12
+synced_at: '2025-03-30T00:09:45+00:00'
+applications:
+- id: 2320
+  job_id: 102
+  created_at: '2025-03-24T23:58:45+00:00'
+  updated_at: '2025-03-30T00:09:45+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

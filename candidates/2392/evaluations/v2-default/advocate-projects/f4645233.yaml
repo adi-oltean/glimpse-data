@@ -1,0 +1,18 @@
+candidate_id: 2392
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-03-22T07:33:13+00:00'
+justifications:
+  ownership: Generated example. Mapped hot spots on an isolated supply. I swept the
+    input voltage and documented 16 test cases.
+input_hash: f4645233
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/f4645233.yaml
+at: '2026-03-22T07:33:13+00:00'
+model: simulated
+scores:
+  ownership: 9.1
+overall_score: 9.1
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I swept the input voltage and documented 16 test cases.

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-03T03:03:27+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-10-03T03:03:27+00:00'
+  hash: 1f7d75c0
+md:
+  ok: true
+  at: '2026-10-03T03:03:27+00:00'
+  hash: e25c9c2b
+enrich:
+  ok: true
+  at: '2026-10-03T03:03:27+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-03T03:03:27+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 56fc0e02
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/56fc0e02.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.8
+        overall_score: 3.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      screener-quality:
+        input_hash: 63f9829a
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/63f9829a.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          specificity: 6.6
+        overall_score: 6.6
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      advocate-work-history:
+        input_hash: cc98f843
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/cc98f843.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          delivery: 4.4
+        overall_score: 4.4
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      advocate-education:
+        input_hash: 22abc675
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/22abc675.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          learning: 3.8
+        overall_score: 3.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      advocate-projects:
+        input_hash: 6f50d87f
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/6f50d87f.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          ownership: 4.4
+        overall_score: 4.4
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      composite-weighted-mean:
+        input_hash: '90207980'
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/90207980.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          mean: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+      composite-llm-judge:
+        input_hash: 5a88c4b6
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/5a88c4b6.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores:
+          fit: 4.5
+          smart: 4.4
+          hardworking: 4.7
+          trust: 7.1
+        overall_score: 4.5
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+        confidences:
+          fit: 0.55
+          smart: 0.72
+          hardworking: 0.77
+          trust: 0.75
+    score: 4.5
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-03T03:03:27+00:00'
+    score: 3.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 56fc0e02
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/56fc0e02.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-03T03:03:27+00:00'
+    score: 3.8
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 56fc0e02
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/56fc0e02.yaml
+        at: '2026-10-03T03:03:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.8
+        brief: Simulated review for power-electrical-engineer. Characterized core
+          heating in a transformer prototype. I recorded thermal images at full load
+          and documented 52 test cases.
+index_hash: 2b9c0ec17e0a

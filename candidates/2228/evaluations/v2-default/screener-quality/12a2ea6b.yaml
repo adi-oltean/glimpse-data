@@ -1,0 +1,18 @@
+candidate_id: 2228
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-01-14T14:28:08+00:00'
+justifications:
+  specificity: Generated example. Wrote a collector for out-of-order sensor readings.
+    I replayed traffic from a test harness and documented 50 test cases.
+input_hash: 12a2ea6b
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/12a2ea6b.yaml
+at: '2026-01-14T14:28:08+00:00'
+model: simulated
+scores:
+  specificity: 5.6
+overall_score: 5.6
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I replayed traffic from a test harness and documented 50 test cases.

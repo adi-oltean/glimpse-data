@@ -1,0 +1,27 @@
+id: 3676
+first_name: Rowan Demo
+last_name: Example-2676
+title: Power Electronics Engineer
+email: sample-2676@example.invalid
+company: Example Lab 23
+skills:
+- EMI
+- PCB
+- Magnetics
+- PWM
+- GaN
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 20
+synced_at: '2026-11-23T21:49:27+00:00'
+applications:
+- id: 4676
+  job_id: 103
+  created_at: '2026-11-20T16:30:27+00:00'
+  updated_at: '2026-11-23T21:49:27+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

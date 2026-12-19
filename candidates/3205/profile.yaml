@@ -1,0 +1,27 @@
+id: 3205
+first_name: Rowan Demo
+last_name: Example-2205
+title: Power Electronics Engineer
+email: sample-2205@example.invalid
+company: Example Studio 24
+skills:
+- SPICE
+- PWM
+- Thermal analysis
+- EMI
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 12
+synced_at: '2026-10-17T06:17:58+00:00'
+applications:
+- id: 4205
+  job_id: 103
+  created_at: '2026-10-11T20:30:58+00:00'
+  updated_at: '2026-10-17T06:17:58+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

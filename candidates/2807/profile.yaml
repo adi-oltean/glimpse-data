@@ -1,0 +1,28 @@
+id: 2807
+first_name: Drew Demo
+last_name: Example-1807
+title: Software Engineer
+email: sample-1807@example.invalid
+company: Example Works 29
+skills:
+- TypeScript
+- PostgreSQL
+- Rust
+- Go
+- Python
+- SQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 29
+schools:
+- Example Technical College 11
+synced_at: '2026-08-16T04:23:07+00:00'
+applications:
+- id: 3807
+  job_id: 101
+  created_at: '2026-08-11T07:13:07+00:00'
+  updated_at: '2026-08-16T04:23:07+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

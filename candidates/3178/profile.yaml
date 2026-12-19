@@ -1,0 +1,30 @@
+id: 3178
+first_name: River Demo
+last_name: Example-2178
+title: Power Electronics Engineer
+email: sample-2178@example.invalid
+company: Example Works 21
+skills:
+- DC-DC
+- GaN
+- Magnetics
+- SPICE
+- EMI
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Works 21
+schools:
+- Example Technical College 23
+synced_at: '2026-10-11T13:08:31+00:00'
+applications:
+- id: 4178
+  job_id: 103
+  created_at: '2026-10-10T00:47:31+00:00'
+  updated_at: '2026-10-11T13:08:31+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-11T13:08:31+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

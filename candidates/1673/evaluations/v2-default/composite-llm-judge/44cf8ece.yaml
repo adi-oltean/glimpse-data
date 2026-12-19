@@ -1,0 +1,33 @@
+candidate_id: 1673
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-07-20T12:36:22+00:00'
+justifications:
+  fit: Generated example. Implemented a rolling upgrade check for batch workers. I
+    added regression tests for edge cases and documented 26 test cases.
+  smart: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 26 test cases.
+  hardworking: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 26 test cases.
+  trust: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 26 test cases.
+input_hash: 44cf8ece
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/44cf8ece.yaml
+at: '2025-07-20T12:36:22+00:00'
+model: simulated
+scores:
+  fit: 9.0
+  smart: 7.8
+  hardworking: 9.7
+  trust: 9.5
+overall_score: 9.0
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 26 test
+  cases.
+confidences:
+  fit: 0.68
+  smart: 0.79
+  hardworking: 0.89
+  trust: 0.55

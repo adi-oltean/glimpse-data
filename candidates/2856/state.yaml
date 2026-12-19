@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-09-01T19:34:35+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-09-01T19:34:35+00:00'
+  hash: 6a549e39
+md:
+  ok: true
+  at: '2026-09-01T19:34:35+00:00'
+  hash: de485790
+enrich:
+  ok: true
+  at: '2026-09-01T19:34:35+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-09-01T19:34:35+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 58f37ffd
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/58f37ffd.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 2.7
+        overall_score: 2.7
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      screener-quality:
+        input_hash: a6a3e2cc
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/a6a3e2cc.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          specificity: 8.2
+        overall_score: 8.2
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      advocate-work-history:
+        input_hash: f30f9985
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/f30f9985.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          delivery: 8.4
+        overall_score: 8.4
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      advocate-education:
+        input_hash: 2c192ae3
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/2c192ae3.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          learning: 7.5
+        overall_score: 7.5
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      advocate-projects:
+        input_hash: 701bf859
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/701bf859.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          ownership: 7.3
+        overall_score: 7.3
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      composite-weighted-mean:
+        input_hash: 57a07f9d
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/57a07f9d.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          mean: 6.82
+        overall_score: 6.82
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+      composite-llm-judge:
+        input_hash: cc7d46ed
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/cc7d46ed.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores:
+          fit: 3.1
+          smart: 5.1
+          hardworking: 7.6
+          trust: 7.9
+        overall_score: 3.1
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+        confidences:
+          fit: 0.72
+          smart: 0.77
+          hardworking: 0.87
+          trust: 0.51
+    score: 3.1
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-09-01T19:34:35+00:00'
+    score: 2.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 58f37ffd
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/58f37ffd.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 2.7
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-09-01T19:34:35+00:00'
+    score: 2.7
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 58f37ffd
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/58f37ffd.yaml
+        at: '2026-09-01T19:34:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 2.7
+        brief: Simulated review for electrical-engineer. Designed a loopback fixture
+          for a sensor board. I documented the bench setup and documented 30 test
+          cases.
+index_hash: 27824c80d5c9

@@ -1,0 +1,28 @@
+id: 3952
+first_name: River Demo
+last_name: Example-2952
+title: Power Electronics Engineer
+email: sample-2952@example.invalid
+company: Example Lab 13
+skills:
+- PWM
+- GaN
+- PCB
+- EMI
+- Thermal analysis
+- DC-DC
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 13
+schools:
+- Example Technical College 24
+synced_at: '2026-12-14T00:32:41+00:00'
+applications:
+- id: 4952
+  job_id: 103
+  created_at: '2026-12-13T00:38:41+00:00'
+  updated_at: '2026-12-14T00:32:41+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

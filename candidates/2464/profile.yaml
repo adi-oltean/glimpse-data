@@ -1,0 +1,29 @@
+id: 2464
+first_name: Parker Demo
+last_name: Example-1464
+title: Power Electronics Engineer Intern
+email: sample-1464@example.invalid
+company: Example Studio 30
+skills:
+- Magnetics
+- Thermal analysis
+- GaN
+- SPICE
+- EMI
+- DC-DC
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 30
+schools:
+- Example Technical College 1
+synced_at: '2026-04-10T03:52:50+00:00'
+applications:
+- id: 3464
+  job_id: 103
+  created_at: '2026-04-08T23:08:50+00:00'
+  updated_at: '2026-04-10T03:52:50+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

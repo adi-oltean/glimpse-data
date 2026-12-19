@@ -1,0 +1,28 @@
+id: 3693
+first_name: Kai Demo
+last_name: Example-2693
+title: Electrical Engineer
+email: sample-2693@example.invalid
+company: Example Works 22
+skills:
+- UART
+- I2C
+- Verilog
+- FPGA
+- SystemVerilog
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 22
+schools:
+- Example Technical College 3
+synced_at: '2026-11-25T21:42:18+00:00'
+applications:
+- id: 4693
+  job_id: 102
+  created_at: '2026-11-22T05:46:18+00:00'
+  updated_at: '2026-11-25T21:42:18+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

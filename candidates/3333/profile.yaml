@@ -1,0 +1,28 @@
+id: 3333
+first_name: Remy Demo
+last_name: Example-2333
+title: Electrical Engineer Intern
+email: sample-2333@example.invalid
+company: Example Workshop 12
+skills:
+- SystemVerilog
+- SPI
+- Verilog
+- UART
+- I2C
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Workshop 12
+schools:
+- Example Technical College 12
+synced_at: '2026-10-29T11:57:22+00:00'
+applications:
+- id: 4333
+  job_id: 102
+  created_at: '2026-10-23T18:43:22+00:00'
+  updated_at: '2026-10-29T11:57:22+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

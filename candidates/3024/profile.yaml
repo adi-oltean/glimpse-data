@@ -1,0 +1,27 @@
+id: 3024
+first_name: Kai Demo
+last_name: Example-2024
+title: Electrical Engineer
+email: sample-2024@example.invalid
+company: Example Works 7
+skills:
+- FPGA
+- SystemVerilog
+- SPI
+- VHDL
+- KiCad
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 7
+schools:
+- Example Technical College 15
+synced_at: '2026-10-03T23:58:00+00:00'
+applications:
+- id: 4024
+  job_id: 102
+  created_at: '2026-09-27T10:43:00+00:00'
+  updated_at: '2026-10-03T23:58:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

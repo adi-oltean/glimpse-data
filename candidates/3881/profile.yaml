@@ -1,0 +1,28 @@
+id: 3881
+first_name: Remy Demo
+last_name: Example-2881
+title: Software Engineer
+email: sample-2881@example.invalid
+company: Example Works 4
+skills:
+- TypeScript
+- Rust
+- Kubernetes
+- PostgreSQL
+- SQL
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Works 4
+schools:
+- Example Technical College 13
+synced_at: '2026-12-09T23:59:58+00:00'
+applications:
+- id: 4881
+  job_id: 101
+  created_at: '2026-12-08T05:15:58+00:00'
+  updated_at: '2026-12-09T23:59:58+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

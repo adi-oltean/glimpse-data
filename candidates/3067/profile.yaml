@@ -1,0 +1,30 @@
+id: 3067
+first_name: Eden Demo
+last_name: Example-2067
+title: Power Electronics Engineer
+email: sample-2067@example.invalid
+company: Example Workshop 13
+skills:
+- PCB
+- PWM
+- EMI
+- Thermal analysis
+- GaN
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 13
+schools:
+- Example Technical College 8
+synced_at: '2026-10-02T08:23:16+00:00'
+applications:
+- id: 4067
+  job_id: 103
+  created_at: '2026-09-30T22:25:16+00:00'
+  updated_at: '2026-10-02T08:23:16+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-10-02T08:23:16+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

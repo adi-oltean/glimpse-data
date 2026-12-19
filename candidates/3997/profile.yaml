@@ -1,0 +1,30 @@
+id: 3997
+first_name: Drew Demo
+last_name: Example-2997
+title: Power Electronics Engineer
+email: sample-2997@example.invalid
+company: Example Lab 31
+skills:
+- EMI
+- PCB
+- Thermal analysis
+- SPICE
+- PWM
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Lab 31
+schools:
+- Example Technical College 1
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4997
+  job_id: 103
+  created_at: '2026-12-17T18:23:31+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-18T00:00:00+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

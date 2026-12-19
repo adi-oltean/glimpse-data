@@ -1,0 +1,30 @@
+id: 3428
+first_name: Avery Demo
+last_name: Example-2428
+title: Software Engineer Intern
+email: sample-2428@example.invalid
+company: Example Workshop 29
+skills:
+- TypeScript
+- SQL
+- PostgreSQL
+- Go
+- Rust
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Workshop 29
+schools:
+- Example Technical College 22
+synced_at: '2026-11-02T18:32:13+00:00'
+applications:
+- id: 4428
+  job_id: 101
+  created_at: '2026-10-30T11:18:13+00:00'
+  updated_at: '2026-11-02T18:32:13+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-02T18:32:13+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

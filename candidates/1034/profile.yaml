@@ -1,0 +1,27 @@
+id: 1034
+first_name: Drew Demo
+last_name: Example-0034
+title: Software Engineer
+email: sample-0034@example.invalid
+company: Example Workshop 28
+skills:
+- Go
+- Python
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 1
+synced_at: '2025-01-01T22:00:26+00:00'
+applications:
+- id: 2034
+  job_id: 101
+  created_at: '2024-12-29T06:25:26+00:00'
+  updated_at: '2025-01-01T22:00:26+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-01-01T22:00:26+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

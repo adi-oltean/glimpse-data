@@ -1,0 +1,33 @@
+candidate_id: 1390
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-04-19T05:10:45+00:00'
+justifications:
+  fit: Generated example. Characterized core heating in a transformer prototype. I
+    checked startup under load and documented 40 test cases.
+  smart: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 40 test cases.
+  hardworking: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 40 test cases.
+  trust: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 40 test cases.
+input_hash: 92d6b0bb
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/92d6b0bb.yaml
+at: '2025-04-19T05:10:45+00:00'
+model: simulated
+scores:
+  fit: 4.2
+  smart: 3.1
+  hardworking: 2.7
+  trust: 4.2
+overall_score: 4.2
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I checked startup under load and documented 40 test
+  cases.
+confidences:
+  fit: 0.6
+  smart: 0.62
+  hardworking: 0.95
+  trust: 0.61

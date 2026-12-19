@@ -1,0 +1,30 @@
+id: 2042
+first_name: Linden Demo
+last_name: Example-1042
+title: Software Engineer
+email: sample-1042@example.invalid
+company: Example Studio 8
+skills:
+- TypeScript
+- PostgreSQL
+- Kubernetes
+- SQL
+- Go
+- Rust
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 8
+schools:
+- Example Technical College 1
+synced_at: '2025-11-13T21:53:08+00:00'
+applications:
+- id: 3042
+  job_id: 101
+  created_at: '2025-11-09T17:55:08+00:00'
+  updated_at: '2025-11-13T21:53:08+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-11-13T21:53:08+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

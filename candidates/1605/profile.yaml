@@ -1,0 +1,27 @@
+id: 1605
+first_name: Sunny Demo
+last_name: Example-0605
+title: Electrical Engineer
+email: sample-0605@example.invalid
+company: Example Lab 18
+skills:
+- VHDL
+- SystemVerilog
+- UART
+- SPI
+- KiCad
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 11
+synced_at: '2025-06-30T01:14:42+00:00'
+applications:
+- id: 2605
+  job_id: 102
+  created_at: '2025-06-24T11:35:42+00:00'
+  updated_at: '2025-06-30T01:14:42+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

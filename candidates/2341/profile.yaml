@@ -1,0 +1,29 @@
+id: 2341
+first_name: Avery Demo
+last_name: Example-1341
+title: Power Electronics Engineer
+email: sample-1341@example.invalid
+company: Example Studio 26
+skills:
+- EMI
+- Magnetics
+- DC-DC
+- SPICE
+- GaN
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 17
+synced_at: '2026-03-04T13:06:56+00:00'
+applications:
+- id: 3341
+  job_id: 103
+  created_at: '2026-02-26T15:26:56+00:00'
+  updated_at: '2026-03-04T13:06:56+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-03-04T13:06:56+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

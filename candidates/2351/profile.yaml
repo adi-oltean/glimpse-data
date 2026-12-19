@@ -1,0 +1,27 @@
+id: 2351
+first_name: Linden Demo
+last_name: Example-1351
+title: Software Engineer Intern
+email: sample-1351@example.invalid
+company: Example Lab 25
+skills:
+- PostgreSQL
+- Kubernetes
+- TypeScript
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 25
+schools:
+- Example Technical College 12
+synced_at: '2026-03-06T15:02:15+00:00'
+applications:
+- id: 3351
+  job_id: 101
+  created_at: '2026-02-28T06:14:15+00:00'
+  updated_at: '2026-03-06T15:02:15+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

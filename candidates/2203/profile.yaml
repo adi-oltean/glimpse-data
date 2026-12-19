@@ -1,0 +1,28 @@
+id: 2203
+first_name: Quinn Demo
+last_name: Example-1203
+title: Power Electronics Engineer
+email: sample-1203@example.invalid
+company: Example Works 21
+skills:
+- PWM
+- DC-DC
+- SPICE
+- PCB
+- EMI
+- Magnetics
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Works 21
+schools:
+- Example Technical College 19
+synced_at: '2026-01-08T18:53:25+00:00'
+applications:
+- id: 3203
+  job_id: 103
+  created_at: '2026-01-05T10:06:25+00:00'
+  updated_at: '2026-01-08T18:53:25+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

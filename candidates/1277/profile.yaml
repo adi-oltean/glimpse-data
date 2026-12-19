@@ -1,0 +1,27 @@
+id: 1277
+first_name: Indigo Demo
+last_name: Example-0277
+title: Software Engineer Intern
+email: sample-0277@example.invalid
+company: Example Works 8
+skills:
+- PostgreSQL
+- Python
+- Redis
+- SQL
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 8
+schools:
+- Example Technical College 13
+synced_at: '2025-03-14T15:29:56+00:00'
+applications:
+- id: 2277
+  job_id: 101
+  created_at: '2025-03-09T17:26:56+00:00'
+  updated_at: '2025-03-14T15:29:56+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

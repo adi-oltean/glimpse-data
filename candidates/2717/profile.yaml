@@ -1,0 +1,25 @@
+id: 2717
+first_name: River Demo
+last_name: Example-1717
+title: Software Engineer
+email: sample-1717@example.invalid
+company: Example Workshop 25
+skills:
+- Kubernetes
+- PostgreSQL
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Workshop 25
+schools:
+- Example Technical College 21
+synced_at: '2026-07-12T07:56:10+00:00'
+applications:
+- id: 3717
+  job_id: 101
+  created_at: '2026-07-07T21:07:10+00:00'
+  updated_at: '2026-07-12T07:56:10+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

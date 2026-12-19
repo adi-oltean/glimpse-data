@@ -1,0 +1,26 @@
+id: 3175
+first_name: Cedar Demo
+last_name: Example-2175
+title: Power Electronics Engineer
+email: sample-2175@example.invalid
+company: Example Lab 15
+skills:
+- PCB
+- Magnetics
+- GaN
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 15
+schools:
+- Example Technical College 1
+synced_at: '2026-10-10T10:06:02+00:00'
+applications:
+- id: 4175
+  job_id: 103
+  created_at: '2026-10-09T16:38:02+00:00'
+  updated_at: '2026-10-10T10:06:02+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

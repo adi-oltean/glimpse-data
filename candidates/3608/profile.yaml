@@ -1,0 +1,26 @@
+id: 3608
+first_name: Cedar Demo
+last_name: Example-2608
+title: Software Engineer
+email: sample-2608@example.invalid
+company: Example Workshop 4
+skills:
+- Python
+- Go
+- Redis
+- Rust
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 10
+synced_at: '2026-11-21T08:56:36+00:00'
+applications:
+- id: 4608
+  job_id: 101
+  created_at: '2026-11-14T19:46:36+00:00'
+  updated_at: '2026-11-21T08:56:36+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

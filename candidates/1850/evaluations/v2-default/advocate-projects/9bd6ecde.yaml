@@ -1,0 +1,18 @@
+candidate_id: 1850
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-09-10T00:42:01+00:00'
+justifications:
+  ownership: Generated example. Built a replay tool for delayed queue messages. I
+    profiled memory use at peak load and documented 25 test cases.
+input_hash: 9bd6ecde
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/9bd6ecde.yaml
+at: '2025-09-10T00:42:01+00:00'
+model: simulated
+scores:
+  ownership: 3.6
+overall_score: 3.6
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I profiled memory use at peak load and documented 25 test cases.

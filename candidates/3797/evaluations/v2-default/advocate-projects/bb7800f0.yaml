@@ -1,0 +1,18 @@
+candidate_id: 3797
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-07T21:22:36+00:00'
+justifications:
+  ownership: Generated example. Partitioned an event store by ingestion date. I added
+    regression tests for edge cases and documented 47 test cases.
+input_hash: bb7800f0
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/bb7800f0.yaml
+at: '2026-12-07T21:22:36+00:00'
+model: simulated
+scores:
+  ownership: 4.2
+overall_score: 4.2
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I added regression tests for edge cases and documented 47 test cases.

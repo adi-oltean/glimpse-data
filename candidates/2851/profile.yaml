@@ -1,0 +1,27 @@
+id: 2851
+first_name: Avery Demo
+last_name: Example-1851
+title: Power Electronics Engineer
+email: sample-1851@example.invalid
+company: Example Works 27
+skills:
+- PCB
+- GaN
+- SPICE
+- DC-DC
+- EMI
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 27
+schools:
+- Example Technical College 11
+synced_at: '2026-09-01T12:30:00+00:00'
+applications:
+- id: 3851
+  job_id: 103
+  created_at: '2026-08-26T11:55:00+00:00'
+  updated_at: '2026-09-01T12:30:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

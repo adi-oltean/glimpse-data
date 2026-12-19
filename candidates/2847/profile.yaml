@@ -1,0 +1,27 @@
+id: 2847
+first_name: Rowan Demo
+last_name: Example-1847
+title: Electrical Engineer
+email: sample-1847@example.invalid
+company: Example Workshop 26
+skills:
+- SystemVerilog
+- SPI
+- FPGA
+- UART
+- I2C
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 22
+synced_at: '2026-08-29T18:47:11+00:00'
+applications:
+- id: 3847
+  job_id: 102
+  created_at: '2026-08-24T13:59:11+00:00'
+  updated_at: '2026-08-29T18:47:11+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

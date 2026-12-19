@@ -1,0 +1,25 @@
+id: 1271
+first_name: Mika Demo
+last_name: Example-0271
+title: Software Engineer
+email: sample-0271@example.invalid
+company: Example Studio 31
+skills:
+- PostgreSQL
+- SQL
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 31
+schools:
+- Example Technical College 5
+synced_at: '2025-03-13T13:46:32+00:00'
+applications:
+- id: 2271
+  job_id: 101
+  created_at: '2025-03-08T05:31:32+00:00'
+  updated_at: '2025-03-13T13:46:32+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 1619
+first_name: Jamie Demo
+last_name: Example-0619
+title: Software Engineer
+email: sample-0619@example.invalid
+company: Example Lab 7
+skills:
+- Redis
+- TypeScript
+- SQL
+- Kubernetes
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 3
+synced_at: '2025-07-03T12:17:33+00:00'
+applications:
+- id: 2619
+  job_id: 101
+  created_at: '2025-06-30T00:27:33+00:00'
+  updated_at: '2025-07-03T12:17:33+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 3377
+first_name: Sky Demo
+last_name: Example-2377
+title: Software Engineer
+email: sample-2377@example.invalid
+company: Example Works 2
+skills:
+- Kubernetes
+- SQL
+- Go
+- Redis
+- Rust
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Works 2
+schools:
+- Example Technical College 23
+synced_at: '2026-10-31T16:19:52+00:00'
+applications:
+- id: 4377
+  job_id: 101
+  created_at: '2026-10-26T14:16:52+00:00'
+  updated_at: '2026-10-31T16:19:52+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

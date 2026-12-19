@@ -1,0 +1,32 @@
+candidate_id: 3767
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-01T01:28:03+00:00'
+justifications:
+  fit: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 58 test cases.
+  smart: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 58 test cases.
+  hardworking: Generated example. Partitioned an event store by ingestion date. I
+    checked recovery after a restart and documented 58 test cases.
+  trust: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 58 test cases.
+input_hash: '79820182'
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/79820182.yaml
+at: '2026-12-01T01:28:03+00:00'
+model: simulated
+scores:
+  fit: 4.6
+  smart: 1
+  hardworking: 2.0
+  trust: 4.2
+overall_score: 4.6
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 58 test cases.
+confidences:
+  fit: 0.53
+  smart: 0.66
+  hardworking: 0.76
+  trust: 0.71

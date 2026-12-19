@@ -1,0 +1,29 @@
+id: 2869
+first_name: Max Demo
+last_name: Example-1869
+title: Power Electronics Engineer
+email: sample-1869@example.invalid
+company: Example Lab 29
+skills:
+- DC-DC
+- GaN
+- EMI
+- SPICE
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 29
+schools:
+- Example Technical College 10
+synced_at: '2026-09-06T09:53:19+00:00'
+applications:
+- id: 3869
+  job_id: 103
+  created_at: '2026-09-02T14:30:19+00:00'
+  updated_at: '2026-09-06T09:53:19+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-09-06T09:53:19+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

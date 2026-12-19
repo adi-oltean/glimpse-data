@@ -1,0 +1,27 @@
+id: 3254
+first_name: Mika Demo
+last_name: Example-2254
+title: Software Engineer
+email: sample-2254@example.invalid
+company: Example Lab 3
+skills:
+- Python
+- SQL
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 12
+synced_at: '2026-10-19T01:00:55+00:00'
+applications:
+- id: 4254
+  job_id: 101
+  created_at: '2026-10-17T08:17:55+00:00'
+  updated_at: '2026-10-19T01:00:55+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-19T01:00:55+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

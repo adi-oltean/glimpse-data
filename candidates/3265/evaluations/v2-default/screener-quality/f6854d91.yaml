@@ -1,0 +1,18 @@
+candidate_id: 3265
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-22T17:14:11+00:00'
+justifications:
+  specificity: Generated example. Tuned dead time for a three-phase inverter. I checked
+    startup under load and documented 12 test cases.
+input_hash: f6854d91
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/f6854d91.yaml
+at: '2026-10-22T17:14:11+00:00'
+model: simulated
+scores:
+  specificity: 5.7
+overall_score: 5.7
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I checked startup under load and documented 12 test cases.

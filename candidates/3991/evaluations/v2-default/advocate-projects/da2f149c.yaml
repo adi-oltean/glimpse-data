@@ -1,0 +1,18 @@
+candidate_id: 3991
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-17T12:07:52+00:00'
+justifications:
+  ownership: Generated example. Mapped hot spots on an isolated supply. I recorded
+    thermal images at full load and documented 32 test cases.
+input_hash: da2f149c
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/da2f149c.yaml
+at: '2026-12-17T12:07:52+00:00'
+model: simulated
+scores:
+  ownership: 7.7
+overall_score: 7.7
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I recorded thermal images at full load and documented 32 test cases.

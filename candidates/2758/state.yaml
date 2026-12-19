@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-07-24T15:05:41+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-07-24T15:05:41+00:00'
+  hash: 1b490142
+md:
+  ok: true
+  at: '2026-07-24T15:05:41+00:00'
+  hash: 8581c060
+enrich:
+  ok: true
+  at: '2026-07-24T15:05:41+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-07-24T15:05:41+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: c3adb87a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c3adb87a.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.1
+        overall_score: 5.1
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      screener-quality:
+        input_hash: e33fd6f1
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/e33fd6f1.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          specificity: 6.8
+        overall_score: 6.8
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      advocate-work-history:
+        input_hash: 6bcbde73
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/6bcbde73.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          delivery: 6.3
+        overall_score: 6.3
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      advocate-education:
+        input_hash: 8a34b2ba
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/8a34b2ba.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          learning: 6.5
+        overall_score: 6.5
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      advocate-projects:
+        input_hash: 375bae84
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/375bae84.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          ownership: 7.2
+        overall_score: 7.2
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      composite-weighted-mean:
+        input_hash: 26216a26
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/26216a26.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          mean: 6.38
+        overall_score: 6.38
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+      composite-llm-judge:
+        input_hash: 43c5db3a
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/43c5db3a.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores:
+          fit: 4.3
+          smart: 2.8
+          hardworking: 5.9
+          trust: 6.8
+        overall_score: 4.3
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+        confidences:
+          fit: 0.55
+          smart: 0.8
+          hardworking: 0.89
+          trust: 0.84
+    score: 4.3
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-07-24T15:05:41+00:00'
+    score: 5.1
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: c3adb87a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c3adb87a.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.1
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-07-24T15:05:41+00:00'
+    score: 5.1
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: c3adb87a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c3adb87a.yaml
+        at: '2026-07-24T15:05:41+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.1
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I swept the input voltage and documented 22 test
+          cases.
+index_hash: f56e9b980f60

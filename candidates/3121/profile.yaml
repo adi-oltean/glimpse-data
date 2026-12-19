@@ -1,0 +1,25 @@
+id: 3121
+first_name: Mika Demo
+last_name: Example-2121
+title: Power Electronics Engineer
+email: sample-2121@example.invalid
+company: Example Lab 20
+skills:
+- Magnetics
+- PWM
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 3
+synced_at: '2026-10-11T20:40:14+00:00'
+applications:
+- id: 4121
+  job_id: 103
+  created_at: '2026-10-05T03:01:14+00:00'
+  updated_at: '2026-10-11T20:40:14+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

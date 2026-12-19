@@ -1,0 +1,25 @@
+id: 3629
+first_name: Fern Demo
+last_name: Example-2629
+title: Software Engineer
+email: sample-2629@example.invalid
+company: Example Studio 26
+skills:
+- Rust
+- Kubernetes
+- Redis
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 9
+synced_at: '2026-11-20T03:53:37+00:00'
+applications:
+- id: 4629
+  job_id: 101
+  created_at: '2026-11-17T02:33:37+00:00'
+  updated_at: '2026-11-20T03:53:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

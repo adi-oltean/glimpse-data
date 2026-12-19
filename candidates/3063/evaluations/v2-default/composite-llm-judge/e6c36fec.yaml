@@ -1,0 +1,32 @@
+candidate_id: 3063
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-03T04:58:09+00:00'
+justifications:
+  fit: Generated example. Built a timestamp counter for a logic analyzer. I tested
+    the interface at multiple clock rates and documented 7 test cases.
+  smart: Generated example. Built a timestamp counter for a logic analyzer. I tested
+    the interface at multiple clock rates and documented 7 test cases.
+  hardworking: Generated example. Built a timestamp counter for a logic analyzer.
+    I tested the interface at multiple clock rates and documented 7 test cases.
+  trust: Generated example. Built a timestamp counter for a logic analyzer. I tested
+    the interface at multiple clock rates and documented 7 test cases.
+input_hash: e6c36fec
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/e6c36fec.yaml
+at: '2026-10-03T04:58:09+00:00'
+model: simulated
+scores:
+  fit: 8.6
+  smart: 8.3
+  hardworking: 8.9
+  trust: 5.5
+overall_score: 8.6
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I tested the interface at multiple clock rates and documented 7 test cases.
+confidences:
+  fit: 0.7
+  smart: 0.76
+  hardworking: 0.53
+  trust: 0.84

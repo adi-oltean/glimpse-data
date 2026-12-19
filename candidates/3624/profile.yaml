@@ -1,0 +1,30 @@
+id: 3624
+first_name: Quinn Demo
+last_name: Example-2624
+title: Electrical Engineer Intern
+email: sample-2624@example.invalid
+company: Example Works 5
+skills:
+- UART
+- Verilog
+- KiCad
+- VHDL
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Works 5
+schools:
+- Example Technical College 9
+synced_at: '2026-11-21T23:52:14+00:00'
+applications:
+- id: 4624
+  job_id: 102
+  created_at: '2026-11-16T19:41:14+00:00'
+  updated_at: '2026-11-21T23:52:14+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-11-21T23:52:14+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

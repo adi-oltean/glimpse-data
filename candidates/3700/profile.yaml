@@ -1,0 +1,28 @@
+id: 3700
+first_name: Casey Demo
+last_name: Example-2700
+title: Power Electronics Engineer
+email: sample-2700@example.invalid
+company: Example Studio 31
+skills:
+- DC-DC
+- PWM
+- PCB
+- Magnetics
+- EMI
+- GaN
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 31
+schools:
+- Example Technical College 9
+synced_at: '2026-11-29T14:30:18+00:00'
+applications:
+- id: 4700
+  job_id: 103
+  created_at: '2026-11-22T17:10:18+00:00'
+  updated_at: '2026-11-29T14:30:18+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

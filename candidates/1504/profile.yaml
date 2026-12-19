@@ -1,0 +1,25 @@
+id: 1504
+first_name: Kai Demo
+last_name: Example-0504
+title: Power Electronics Engineer
+email: sample-0504@example.invalid
+company: Example Studio 31
+skills:
+- GaN
+- Magnetics
+- EMI
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 31
+schools:
+- Example Technical College 19
+synced_at: '2025-05-25T13:46:09+00:00'
+applications:
+- id: 2504
+  job_id: 103
+  created_at: '2025-05-21T05:53:09+00:00'
+  updated_at: '2025-05-25T13:46:09+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

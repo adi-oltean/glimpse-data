@@ -1,0 +1,28 @@
+id: 1792
+first_name: Sunny Demo
+last_name: Example-0792
+title: Power Electronics Engineer
+email: sample-0792@example.invalid
+company: Example Works 3
+skills:
+- EMI
+- PWM
+- Magnetics
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 3
+schools:
+- Example Technical College 12
+synced_at: '2025-08-27T16:12:02+00:00'
+applications:
+- id: 2792
+  job_id: 103
+  created_at: '2025-08-20T23:33:02+00:00'
+  updated_at: '2025-08-27T16:12:02+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-08-27T16:12:02+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

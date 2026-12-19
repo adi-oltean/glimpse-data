@@ -1,0 +1,28 @@
+id: 3755
+first_name: Cedar Demo
+last_name: Example-2755
+title: Software Engineer
+email: sample-2755@example.invalid
+company: Example Studio 2
+skills:
+- TypeScript
+- Kubernetes
+- Rust
+- Redis
+- Go
+- SQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 2
+schools:
+- Example Technical College 9
+synced_at: '2026-12-01T22:24:18+00:00'
+applications:
+- id: 4755
+  job_id: 101
+  created_at: '2026-11-28T07:47:18+00:00'
+  updated_at: '2026-12-01T22:24:18+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

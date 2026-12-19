@@ -1,0 +1,18 @@
+candidate_id: 2823
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-20T06:49:54+00:00'
+justifications:
+  delivery: Generated example. Verified a packet arbiter under burst traffic. I tested
+    the interface at multiple clock rates and documented 18 test cases.
+input_hash: 29d78aae
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/29d78aae.yaml
+at: '2026-08-20T06:49:54+00:00'
+model: simulated
+scores:
+  delivery: 6.8
+overall_score: 6.8
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I tested the interface at multiple clock rates and documented 18 test cases.

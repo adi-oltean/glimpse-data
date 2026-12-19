@@ -1,0 +1,28 @@
+id: 1643
+first_name: Remy Demo
+last_name: Example-0643
+title: Software Engineer
+email: sample-0643@example.invalid
+company: Example Works 23
+skills:
+- Python
+- PostgreSQL
+- Redis
+- Rust
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 23
+schools:
+- Example Technical College 8
+synced_at: '2025-07-09T06:28:33+00:00'
+applications:
+- id: 2643
+  job_id: 101
+  created_at: '2025-07-05T20:08:33+00:00'
+  updated_at: '2025-07-09T06:28:33+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-07-09T06:28:33+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 2124
+first_name: Robin Demo
+last_name: Example-1124
+title: Electrical Engineer Intern
+email: sample-1124@example.invalid
+company: Example Studio 13
+skills:
+- UART
+- VHDL
+- FPGA
+- KiCad
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Studio 13
+schools:
+- Example Technical College 1
+synced_at: '2025-12-06T08:10:38+00:00'
+applications:
+- id: 3124
+  job_id: 102
+  created_at: '2025-12-04T22:20:38+00:00'
+  updated_at: '2025-12-06T08:10:38+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

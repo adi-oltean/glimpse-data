@@ -1,0 +1,19 @@
+candidate_id: 3817
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-09T10:24:33+00:00'
+justifications:
+  role_fit: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 52 test cases.
+input_hash: 76306f8f
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/76306f8f.yaml
+at: '2026-12-09T10:24:33+00:00'
+model: simulated
+scores:
+  role_fit: 5.7
+overall_score: 5.7
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I compared measurements with the circuit model and documented 52 test
+  cases.

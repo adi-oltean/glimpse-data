@@ -1,0 +1,18 @@
+candidate_id: 1773
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-08-20T19:23:40+00:00'
+justifications:
+  specificity: Generated example. Routed a low-noise microphone preamplifier. I tested
+    the interface at multiple clock rates and documented 36 test cases.
+input_hash: 6ef6a0e2
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/6ef6a0e2.yaml
+at: '2025-08-20T19:23:40+00:00'
+model: simulated
+scores:
+  specificity: 5.0
+overall_score: 5.0
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I tested the interface at multiple clock rates and documented 36 test cases.

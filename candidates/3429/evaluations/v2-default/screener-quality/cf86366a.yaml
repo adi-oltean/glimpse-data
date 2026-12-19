@@ -1,0 +1,18 @@
+candidate_id: 3429
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-03T21:11:39+00:00'
+justifications:
+  specificity: Generated example. Verified a packet arbiter under burst traffic. I
+    captured traces on a logic analyzer and documented 61 test cases.
+input_hash: cf86366a
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/cf86366a.yaml
+at: '2026-11-03T21:11:39+00:00'
+model: simulated
+scores:
+  specificity: 2.9
+overall_score: 2.9
+brief: Simulated review for electrical-engineer. Verified a packet arbiter under burst
+  traffic. I captured traces on a logic analyzer and documented 61 test cases.

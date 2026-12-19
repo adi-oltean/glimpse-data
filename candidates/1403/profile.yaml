@@ -1,0 +1,28 @@
+id: 1403
+first_name: Avery Demo
+last_name: Example-0403
+title: Software Engineer
+email: sample-0403@example.invalid
+company: Example Studio 7
+skills:
+- SQL
+- TypeScript
+- Python
+- Redis
+- Go
+- PostgreSQL
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 7
+schools:
+- Example Technical College 18
+synced_at: '2025-04-20T00:09:12+00:00'
+applications:
+- id: 2403
+  job_id: 101
+  created_at: '2025-04-18T08:46:12+00:00'
+  updated_at: '2025-04-20T00:09:12+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

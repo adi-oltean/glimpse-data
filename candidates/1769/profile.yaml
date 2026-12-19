@@ -1,0 +1,28 @@
+id: 1769
+first_name: Kai Demo
+last_name: Example-0769
+title: Software Engineer
+email: sample-0769@example.invalid
+company: Example Studio 12
+skills:
+- Python
+- PostgreSQL
+- Kubernetes
+- Redis
+- Rust
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 12
+schools:
+- Example Technical College 4
+synced_at: '2025-08-16T17:37:46+00:00'
+applications:
+- id: 2769
+  job_id: 101
+  created_at: '2025-08-12T14:41:46+00:00'
+  updated_at: '2025-08-16T17:37:46+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

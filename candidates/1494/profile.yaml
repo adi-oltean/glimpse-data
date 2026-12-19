@@ -1,0 +1,26 @@
+id: 1494
+first_name: Cedar Demo
+last_name: Example-0494
+title: Electrical Engineer
+email: sample-0494@example.invalid
+company: Example Lab 8
+skills:
+- I2C
+- FPGA
+- SPI
+- SystemVerilog
+headline: Debugged a bus lockup on a temperature logger
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 9
+synced_at: '2025-05-23T14:30:59+00:00'
+applications:
+- id: 2494
+  job_id: 102
+  created_at: '2025-05-19T06:36:59+00:00'
+  updated_at: '2025-05-23T14:30:59+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

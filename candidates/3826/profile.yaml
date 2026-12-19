@@ -1,0 +1,26 @@
+id: 3826
+first_name: Mika Demo
+last_name: Example-2826
+title: Power Electronics Engineer
+email: sample-2826@example.invalid
+company: Example Workshop 1
+skills:
+- SPICE
+- EMI
+- DC-DC
+- PCB
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 1
+schools:
+- Example Technical College 5
+synced_at: '2026-12-08T11:17:37+00:00'
+applications:
+- id: 4826
+  job_id: 103
+  created_at: '2026-12-04T08:18:37+00:00'
+  updated_at: '2026-12-08T11:17:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

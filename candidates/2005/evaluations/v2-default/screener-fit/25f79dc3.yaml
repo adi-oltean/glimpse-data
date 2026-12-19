@@ -1,0 +1,19 @@
+candidate_id: 2005
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-31T08:22:44+00:00'
+justifications:
+  role_fit: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 60 test cases.
+input_hash: 25f79dc3
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/25f79dc3.yaml
+at: '2025-10-31T08:22:44+00:00'
+model: simulated
+scores:
+  role_fit: 6.2
+overall_score: 6.2
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I checked startup under load and documented 60 test
+  cases.

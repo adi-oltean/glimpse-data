@@ -1,0 +1,30 @@
+id: 3832
+first_name: Drew Demo
+last_name: Example-2832
+title: Power Electronics Engineer
+email: sample-2832@example.invalid
+company: Example Lab 7
+skills:
+- SPICE
+- Magnetics
+- EMI
+- Thermal analysis
+- PWM
+- DC-DC
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 7
+schools:
+- Example Technical College 19
+synced_at: '2026-12-05T07:46:05+00:00'
+applications:
+- id: 4832
+  job_id: 103
+  created_at: '2026-12-04T21:05:05+00:00'
+  updated_at: '2026-12-05T07:46:05+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-12-05T07:46:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

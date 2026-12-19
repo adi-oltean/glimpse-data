@@ -1,0 +1,25 @@
+id: 3896
+first_name: Alex Demo
+last_name: Example-2896
+title: Software Engineer
+email: sample-2896@example.invalid
+company: Example Workshop 18
+skills:
+- PostgreSQL
+- Go
+- Rust
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 18
+schools:
+- Example Technical College 4
+synced_at: '2026-12-10T21:51:52+00:00'
+applications:
+- id: 4896
+  job_id: 101
+  created_at: '2026-12-09T06:40:52+00:00'
+  updated_at: '2026-12-10T21:51:52+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

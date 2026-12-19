@@ -1,0 +1,28 @@
+id: 2631
+first_name: Morgan Demo
+last_name: Example-1631
+title: Electrical Engineer
+email: sample-1631@example.invalid
+company: Example Lab 31
+skills:
+- Verilog
+- VHDL
+- SPI
+- FPGA
+- SystemVerilog
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 31
+schools:
+- Example Technical College 1
+synced_at: '2026-06-09T19:19:05+00:00'
+applications:
+- id: 3631
+  job_id: 102
+  created_at: '2026-06-06T01:34:05+00:00'
+  updated_at: '2026-06-09T19:19:05+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 1546
+first_name: Blair Demo
+last_name: Example-0546
+title: Power Electronics Engineer
+email: sample-0546@example.invalid
+company: Example Workshop 5
+skills:
+- SPICE
+- DC-DC
+- Thermal analysis
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Workshop 5
+schools:
+- Example Technical College 3
+synced_at: '2025-06-13T13:15:07+00:00'
+applications:
+- id: 2546
+  job_id: 103
+  created_at: '2025-06-08T03:28:07+00:00'
+  updated_at: '2025-06-13T13:15:07+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

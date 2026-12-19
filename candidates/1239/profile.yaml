@@ -1,0 +1,26 @@
+id: 1239
+first_name: Remy Demo
+last_name: Example-0239
+title: Electrical Engineer
+email: sample-0239@example.invalid
+company: Example Studio 32
+skills:
+- Verilog
+- SystemVerilog
+- VHDL
+- KiCad
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Studio 32
+schools:
+- Example Technical College 17
+synced_at: '2025-03-03T20:09:38+00:00'
+applications:
+- id: 2239
+  job_id: 102
+  created_at: '2025-02-25T23:02:38+00:00'
+  updated_at: '2025-03-03T20:09:38+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

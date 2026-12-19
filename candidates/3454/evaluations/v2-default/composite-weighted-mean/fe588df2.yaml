@@ -1,0 +1,18 @@
+candidate_id: 3454
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-07T04:30:06+00:00'
+justifications:
+  mean: Generated example. Mapped hot spots on an isolated supply. I recorded thermal
+    images at full load and documented 21 test cases.
+input_hash: fe588df2
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/fe588df2.yaml
+at: '2026-11-07T04:30:06+00:00'
+model: simulated
+scores:
+  mean: 7.98
+overall_score: 7.98
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I recorded thermal images at full load and documented 21 test cases.

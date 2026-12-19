@@ -1,0 +1,26 @@
+id: 3793
+first_name: Alex Demo
+last_name: Example-2793
+title: Power Electronics Engineer
+email: sample-2793@example.invalid
+company: Example Workshop 15
+skills:
+- DC-DC
+- EMI
+- SPICE
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 6
+synced_at: '2026-12-03T16:22:56+00:00'
+applications:
+- id: 4793
+  job_id: 103
+  created_at: '2026-12-01T03:01:56+00:00'
+  updated_at: '2026-12-03T16:22:56+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

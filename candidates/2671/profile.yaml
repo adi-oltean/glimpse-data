@@ -1,0 +1,25 @@
+id: 2671
+first_name: Sky Demo
+last_name: Example-1671
+title: Power Electronics Engineer
+email: sample-1671@example.invalid
+company: Example Works 18
+skills:
+- Magnetics
+- PWM
+- Thermal analysis
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Works 18
+schools:
+- Example Technical College 12
+synced_at: '2026-06-28T02:22:58+00:00'
+applications:
+- id: 3671
+  job_id: 103
+  created_at: '2026-06-21T05:21:58+00:00'
+  updated_at: '2026-06-28T02:22:58+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

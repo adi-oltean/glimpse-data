@@ -1,0 +1,26 @@
+id: 3019
+first_name: Kai Demo
+last_name: Example-2019
+title: Power Electronics Engineer
+email: sample-2019@example.invalid
+company: Example Lab 4
+skills:
+- PCB
+- Thermal analysis
+- PWM
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 4
+schools:
+- Example Technical College 14
+synced_at: '2026-10-01T22:28:24+00:00'
+applications:
+- id: 4019
+  job_id: 103
+  created_at: '2026-09-27T00:49:24+00:00'
+  updated_at: '2026-10-01T22:28:24+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,143 @@
+gh:
+  ok: true
+  at: '2026-06-30T11:39:36+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-06-30T11:39:36+00:00'
+  hash: 1c501a06
+md:
+  ok: true
+  at: '2026-06-30T11:39:36+00:00'
+  hash: '91884414'
+enrich:
+  ok: true
+  at: '2026-06-30T11:39:36+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-06-30T11:39:36+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 4ccd027a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4ccd027a.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      screener-quality:
+        input_hash: 2787481b
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/2787481b.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          specificity: 4.9
+        overall_score: 4.9
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      advocate-work-history:
+        input_hash: 592c5f44
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/592c5f44.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          delivery: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      advocate-education:
+        input_hash: 9a70f062
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/9a70f062.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          learning: 4.8
+        overall_score: 4.8
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      advocate-projects:
+        input_hash: 861b15a7
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/861b15a7.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          ownership: 5.3
+        overall_score: 5.3
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      composite-weighted-mean:
+        input_hash: 3f38960f
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/3f38960f.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          mean: 5.92
+        overall_score: 5.92
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+      composite-llm-judge:
+        input_hash: e0324772
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/e0324772.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores:
+          fit: 9.0
+          smart: 6.0
+          hardworking: 4.8
+          trust: 4.1
+        overall_score: 9.0
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+        confidences:
+          fit: 0.68
+          smart: 0.87
+          hardworking: 0.75
+          trust: 0.73
+    score: 9.0
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-06-30T11:39:36+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 4ccd027a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4ccd027a.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-06-30T11:39:36+00:00'
+    score: 10
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 4ccd027a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/4ccd027a.yaml
+        at: '2026-06-30T11:39:36+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I swept the input voltage and documented 49 test cases.
+index_hash: 39b8dee4b5d0

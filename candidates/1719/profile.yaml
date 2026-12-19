@@ -1,0 +1,28 @@
+id: 1719
+first_name: Robin Demo
+last_name: Example-0719
+title: Electrical Engineer
+email: sample-0719@example.invalid
+company: Example Workshop 4
+skills:
+- Verilog
+- I2C
+- SystemVerilog
+- KiCad
+- VHDL
+- SPI
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 18
+synced_at: '2025-08-03T17:04:45+00:00'
+applications:
+- id: 2719
+  job_id: 102
+  created_at: '2025-07-29T16:03:45+00:00'
+  updated_at: '2025-08-03T17:04:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2201
+first_name: Remy Demo
+last_name: Example-1201
+title: Software Engineer
+email: sample-1201@example.invalid
+company: Example Studio 23
+skills:
+- Redis
+- Kubernetes
+- SQL
+- PostgreSQL
+- TypeScript
+- Go
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 23
+schools:
+- Example Technical College 2
+synced_at: '2026-01-08T20:55:05+00:00'
+applications:
+- id: 3201
+  job_id: 101
+  created_at: '2026-01-04T21:05:05+00:00'
+  updated_at: '2026-01-08T20:55:05+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

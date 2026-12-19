@@ -1,0 +1,25 @@
+id: 3144
+first_name: Cedar Demo
+last_name: Example-2144
+title: Electrical Engineer
+email: sample-2144@example.invalid
+company: Example Works 8
+skills:
+- SPI
+- VHDL
+- KiCad
+headline: Traced intermittent reads to a chip-select timing error
+companies:
+- Example Works 8
+schools:
+- Example Technical College 17
+synced_at: '2026-10-12T14:34:00+00:00'
+applications:
+- id: 4144
+  job_id: 102
+  created_at: '2026-10-06T22:30:00+00:00'
+  updated_at: '2026-10-12T14:34:00+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,33 @@
+candidate_id: 3237
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-16T21:41:24+00:00'
+justifications:
+  fit: Generated example. Added a diagnostic port to a motor controller. I tested
+    the interface at multiple clock rates and documented 64 test cases.
+  smart: Generated example. Added a diagnostic port to a motor controller. I tested
+    the interface at multiple clock rates and documented 64 test cases.
+  hardworking: Generated example. Added a diagnostic port to a motor controller. I
+    tested the interface at multiple clock rates and documented 64 test cases.
+  trust: Generated example. Added a diagnostic port to a motor controller. I tested
+    the interface at multiple clock rates and documented 64 test cases.
+input_hash: c73457aa
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/c73457aa.yaml
+at: '2026-10-16T21:41:24+00:00'
+model: simulated
+scores:
+  fit: 4.0
+  smart: 5.8
+  hardworking: 8.1
+  trust: 8.2
+overall_score: 4.0
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I tested the interface at multiple clock rates and documented 64 test
+  cases.
+confidences:
+  fit: 0.9
+  smart: 0.72
+  hardworking: 0.84
+  trust: 0.53

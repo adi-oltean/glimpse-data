@@ -1,0 +1,18 @@
+candidate_id: 1844
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-09-12T11:58:50+00:00'
+justifications:
+  specificity: Generated example. Wrote a collector for out-of-order sensor readings.
+    I profiled memory use at peak load and documented 59 test cases.
+input_hash: f8b3d697
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/f8b3d697.yaml
+at: '2025-09-12T11:58:50+00:00'
+model: simulated
+scores:
+  specificity: 5.1
+overall_score: 5.1
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I profiled memory use at peak load and documented 59 test cases.

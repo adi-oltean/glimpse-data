@@ -1,0 +1,18 @@
+candidate_id: 1589
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-06-25T18:36:38+00:00'
+justifications:
+  specificity: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 51 test cases.
+input_hash: d1054ce5
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/d1054ce5.yaml
+at: '2025-06-25T18:36:38+00:00'
+model: simulated
+scores:
+  specificity: 2.3
+overall_score: 2.3
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I checked recovery after a restart and documented 51 test cases.

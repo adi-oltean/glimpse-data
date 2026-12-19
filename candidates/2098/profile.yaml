@@ -1,0 +1,27 @@
+id: 2098
+first_name: Taylor Demo
+last_name: Example-1098
+title: Power Electronics Engineer
+email: sample-1098@example.invalid
+company: Example Lab 6
+skills:
+- PCB
+- EMI
+- GaN
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 8
+synced_at: '2025-11-30T20:07:41+00:00'
+applications:
+- id: 3098
+  job_id: 103
+  created_at: '2025-11-26T21:05:41+00:00'
+  updated_at: '2025-11-30T20:07:41+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-11-30T20:07:41+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

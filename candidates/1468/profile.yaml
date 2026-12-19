@@ -1,0 +1,28 @@
+id: 1468
+first_name: Fern Demo
+last_name: Example-0468
+title: Power Electronics Engineer
+email: sample-0468@example.invalid
+company: Example Workshop 2
+skills:
+- EMI
+- GaN
+- PCB
+- Thermal analysis
+- PWM
+- SPICE
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 2
+schools:
+- Example Technical College 20
+synced_at: '2025-05-13T13:56:49+00:00'
+applications:
+- id: 2468
+  job_id: 103
+  created_at: '2025-05-09T01:53:49+00:00'
+  updated_at: '2025-05-13T13:56:49+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

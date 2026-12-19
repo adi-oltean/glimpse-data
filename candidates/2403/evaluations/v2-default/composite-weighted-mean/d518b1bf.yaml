@@ -1,0 +1,18 @@
+candidate_id: 2403
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-03-23T11:20:54+00:00'
+justifications:
+  mean: Generated example. Implemented a clock-domain crossing monitor. I captured
+    traces on a logic analyzer and documented 8 test cases.
+input_hash: d518b1bf
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/d518b1bf.yaml
+at: '2026-03-23T11:20:54+00:00'
+model: simulated
+scores:
+  mean: 7.46
+overall_score: 7.46
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I captured traces on a logic analyzer and documented 8 test cases.

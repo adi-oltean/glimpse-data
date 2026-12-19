@@ -1,0 +1,25 @@
+id: 1201
+first_name: Parker Demo
+last_name: Example-0201
+title: Power Electronics Engineer
+email: sample-0201@example.invalid
+company: Example Works 31
+skills:
+- PWM
+- DC-DC
+- PCB
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Works 31
+schools:
+- Example Technical College 14
+synced_at: '2025-02-25T01:28:03+00:00'
+applications:
+- id: 2201
+  job_id: 103
+  created_at: '2025-02-18T14:31:03+00:00'
+  updated_at: '2025-02-25T01:28:03+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

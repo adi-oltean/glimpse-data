@@ -1,0 +1,18 @@
+candidate_id: 3728
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-26T03:26:02+00:00'
+justifications:
+  mean: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 26 test cases.
+input_hash: 03b822a4
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/03b822a4.yaml
+at: '2026-11-26T03:26:02+00:00'
+model: simulated
+scores:
+  mean: 2.8
+overall_score: 2.8
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 26 test cases.

@@ -1,0 +1,26 @@
+id: 3076
+first_name: Kai Demo
+last_name: Example-2076
+title: Power Electronics Engineer
+email: sample-2076@example.invalid
+company: Example Works 21
+skills:
+- SPICE
+- PCB
+- Thermal analysis
+- GaN
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 21
+schools:
+- Example Technical College 13
+synced_at: '2026-10-05T23:43:57+00:00'
+applications:
+- id: 4076
+  job_id: 103
+  created_at: '2026-10-01T22:43:57+00:00'
+  updated_at: '2026-10-05T23:43:57+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

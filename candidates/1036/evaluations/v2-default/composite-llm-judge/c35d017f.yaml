@@ -1,0 +1,32 @@
+candidate_id: 1036
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-01-03T19:52:31+00:00'
+justifications:
+  fit: Generated example. Mapped hot spots on an isolated supply. I recorded thermal
+    images at full load and documented 42 test cases.
+  smart: Generated example. Mapped hot spots on an isolated supply. I recorded thermal
+    images at full load and documented 42 test cases.
+  hardworking: Generated example. Mapped hot spots on an isolated supply. I recorded
+    thermal images at full load and documented 42 test cases.
+  trust: Generated example. Mapped hot spots on an isolated supply. I recorded thermal
+    images at full load and documented 42 test cases.
+input_hash: c35d017f
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/c35d017f.yaml
+at: '2025-01-03T19:52:31+00:00'
+model: simulated
+scores:
+  fit: 2.2
+  smart: 1.9
+  hardworking: 1
+  trust: 3.3
+overall_score: 2.2
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I recorded thermal images at full load and documented 42 test cases.
+confidences:
+  fit: 0.62
+  smart: 0.94
+  hardworking: 0.63
+  trust: 0.93

@@ -1,0 +1,28 @@
+id: 2048
+first_name: Kai Demo
+last_name: Example-1048
+title: Software Engineer
+email: sample-1048@example.invalid
+company: Example Workshop 19
+skills:
+- Go
+- TypeScript
+- Redis
+- Kubernetes
+- SQL
+- PostgreSQL
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 7
+synced_at: '2025-11-12T05:54:07+00:00'
+applications:
+- id: 3048
+  job_id: 101
+  created_at: '2025-11-10T16:21:07+00:00'
+  updated_at: '2025-11-12T05:54:07+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

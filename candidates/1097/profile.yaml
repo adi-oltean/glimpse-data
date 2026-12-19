@@ -1,0 +1,28 @@
+id: 1097
+first_name: Cedar Demo
+last_name: Example-0097
+title: Software Engineer
+email: sample-0097@example.invalid
+company: Example Lab 5
+skills:
+- TypeScript
+- Python
+- SQL
+- PostgreSQL
+- Go
+- Kubernetes
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Lab 5
+schools:
+- Example Technical College 23
+synced_at: '2025-01-22T15:17:23+00:00'
+applications:
+- id: 2097
+  job_id: 101
+  created_at: '2025-01-16T23:24:23+00:00'
+  updated_at: '2025-01-22T15:17:23+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

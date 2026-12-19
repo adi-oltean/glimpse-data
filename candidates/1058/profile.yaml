@@ -1,0 +1,29 @@
+id: 1058
+first_name: Indigo Demo
+last_name: Example-0058
+title: Software Engineer
+email: sample-0058@example.invalid
+company: Example Lab 2
+skills:
+- Redis
+- Go
+- SQL
+- Kubernetes
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 2
+schools:
+- Example Technical College 24
+synced_at: '2025-01-09T19:14:34+00:00'
+applications:
+- id: 2058
+  job_id: 101
+  created_at: '2025-01-04T13:37:34+00:00'
+  updated_at: '2025-01-09T19:14:34+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-01-09T19:14:34+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

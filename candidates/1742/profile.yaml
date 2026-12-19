@@ -1,0 +1,27 @@
+id: 1742
+first_name: Mika Demo
+last_name: Example-0742
+title: Software Engineer
+email: sample-0742@example.invalid
+company: Example Lab 23
+skills:
+- SQL
+- TypeScript
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 12
+synced_at: '2025-08-08T17:33:22+00:00'
+applications:
+- id: 2742
+  job_id: 101
+  created_at: '2025-08-05T07:59:22+00:00'
+  updated_at: '2025-08-08T17:33:22+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2025-08-08T17:33:22+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

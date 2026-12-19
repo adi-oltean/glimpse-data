@@ -1,0 +1,27 @@
+id: 3886
+first_name: Drew Demo
+last_name: Example-2886
+title: Power Electronics Engineer
+email: sample-2886@example.invalid
+company: Example Lab 24
+skills:
+- GaN
+- Magnetics
+- EMI
+- PWM
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 24
+schools:
+- Example Technical College 13
+synced_at: '2026-12-13T16:42:06+00:00'
+applications:
+- id: 4886
+  job_id: 103
+  created_at: '2026-12-08T12:36:06+00:00'
+  updated_at: '2026-12-13T16:42:06+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

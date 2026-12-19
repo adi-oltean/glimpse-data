@@ -1,0 +1,25 @@
+id: 2105
+first_name: Indigo Demo
+last_name: Example-1105
+title: Software Engineer
+email: sample-1105@example.invalid
+company: Example Lab 30
+skills:
+- Python
+- Kubernetes
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 12
+synced_at: '2025-12-02T20:14:23+00:00'
+applications:
+- id: 3105
+  job_id: 101
+  created_at: '2025-11-28T12:18:23+00:00'
+  updated_at: '2025-12-02T20:14:23+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

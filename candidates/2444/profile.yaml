@@ -1,0 +1,30 @@
+id: 2444
+first_name: Fern Demo
+last_name: Example-1444
+title: Software Engineer
+email: sample-1444@example.invalid
+company: Example Studio 17
+skills:
+- TypeScript
+- Redis
+- Go
+- PostgreSQL
+- Rust
+- Python
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 23
+synced_at: '2026-04-06T17:20:01+00:00'
+applications:
+- id: 3444
+  job_id: 101
+  created_at: '2026-04-01T19:53:01+00:00'
+  updated_at: '2026-04-06T17:20:01+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-04-06T17:20:01+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

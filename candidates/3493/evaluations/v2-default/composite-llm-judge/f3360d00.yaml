@@ -1,0 +1,33 @@
+candidate_id: 3493
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-07T14:48:32+00:00'
+justifications:
+  fit: Generated example. Tuned dead time for a three-phase inverter. I compared measurements
+    with the circuit model and documented 36 test cases.
+  smart: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 36 test cases.
+  hardworking: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 36 test cases.
+  trust: Generated example. Tuned dead time for a three-phase inverter. I compared
+    measurements with the circuit model and documented 36 test cases.
+input_hash: f3360d00
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/f3360d00.yaml
+at: '2026-11-07T14:48:32+00:00'
+model: simulated
+scores:
+  fit: 5.8
+  smart: 6.2
+  hardworking: 5.5
+  trust: 6.5
+overall_score: 5.8
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I compared measurements with the circuit model and documented 36 test
+  cases.
+confidences:
+  fit: 0.75
+  smart: 0.75
+  hardworking: 0.57
+  trust: 0.91

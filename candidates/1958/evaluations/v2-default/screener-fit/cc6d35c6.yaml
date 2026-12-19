@@ -1,0 +1,18 @@
+candidate_id: 1958
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-10-17T02:55:57+00:00'
+justifications:
+  role_fit: Generated example. Built a replay tool for delayed queue messages. I replayed
+    traffic from a test harness and documented 11 test cases.
+input_hash: cc6d35c6
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/cc6d35c6.yaml
+at: '2025-10-17T02:55:57+00:00'
+model: simulated
+scores:
+  role_fit: 4.9
+overall_score: 4.9
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I replayed traffic from a test harness and documented 11 test cases.

@@ -1,0 +1,28 @@
+id: 1921
+first_name: Quinn Demo
+last_name: Example-0921
+title: Power Electronics Engineer
+email: sample-0921@example.invalid
+company: Example Studio 30
+skills:
+- PWM
+- Thermal analysis
+- SPICE
+- PCB
+- GaN
+- Magnetics
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Studio 30
+schools:
+- Example Technical College 16
+synced_at: '2025-10-05T07:21:14+00:00'
+applications:
+- id: 2921
+  job_id: 103
+  created_at: '2025-10-02T22:14:14+00:00'
+  updated_at: '2025-10-05T07:21:14+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

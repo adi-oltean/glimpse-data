@@ -1,0 +1,32 @@
+candidate_id: 1530
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-06-07T11:40:06+00:00'
+justifications:
+  fit: Generated example. Debugged a bus lockup on a temperature logger. I compared
+    timing against a reference board and documented 32 test cases.
+  smart: Generated example. Debugged a bus lockup on a temperature logger. I compared
+    timing against a reference board and documented 32 test cases.
+  hardworking: Generated example. Debugged a bus lockup on a temperature logger. I
+    compared timing against a reference board and documented 32 test cases.
+  trust: Generated example. Debugged a bus lockup on a temperature logger. I compared
+    timing against a reference board and documented 32 test cases.
+input_hash: ef60fbb6
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/ef60fbb6.yaml
+at: '2025-06-07T11:40:06+00:00'
+model: simulated
+scores:
+  fit: 9.6
+  smart: 7.5
+  hardworking: 9.8
+  trust: 10
+overall_score: 9.6
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I compared timing against a reference board and documented 32 test cases.
+confidences:
+  fit: 0.79
+  smart: 0.9
+  hardworking: 0.81
+  trust: 0.92

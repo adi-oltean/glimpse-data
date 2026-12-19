@@ -1,0 +1,19 @@
+candidate_id: 1393
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-04-19T17:16:33+00:00'
+justifications:
+  mean: Generated example. Simulated load changes on a converter prototype. I compared
+    measurements with the circuit model and documented 13 test cases.
+input_hash: 9f3d64e0
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/9f3d64e0.yaml
+at: '2025-04-19T17:16:33+00:00'
+model: simulated
+scores:
+  mean: 8.76
+overall_score: 8.76
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I compared measurements with the circuit model and documented
+  13 test cases.

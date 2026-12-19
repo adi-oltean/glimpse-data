@@ -1,0 +1,27 @@
+id: 1105
+first_name: Max Demo
+last_name: Example-0105
+title: Power Electronics Engineer
+email: sample-0105@example.invalid
+company: Example Lab 1
+skills:
+- PCB
+- GaN
+- Thermal analysis
+- Magnetics
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 10
+synced_at: '2025-01-21T16:05:29+00:00'
+applications:
+- id: 2105
+  job_id: 103
+  created_at: '2025-01-20T02:53:29+00:00'
+  updated_at: '2025-01-21T16:05:29+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

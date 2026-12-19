@@ -1,0 +1,28 @@
+id: 3228
+first_name: Jules Demo
+last_name: Example-2228
+title: Electrical Engineer Intern
+email: sample-2228@example.invalid
+company: Example Lab 18
+skills:
+- Verilog
+- SPI
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 6
+synced_at: '2026-10-17T15:04:59+00:00'
+applications:
+- id: 4228
+  job_id: 102
+  created_at: '2026-10-14T05:24:59+00:00'
+  updated_at: '2026-10-17T15:04:59+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-10-17T15:04:59+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-07-07T07:30:27+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-07-07T07:30:27+00:00'
+  hash: 4da44553
+md:
+  ok: true
+  at: '2025-07-07T07:30:27+00:00'
+  hash: 6212a90c
+enrich:
+  ok: true
+  at: '2025-07-07T07:30:27+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-07-07T07:30:27+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: a5b61cb5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a5b61cb5.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.6
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      screener-quality:
+        input_hash: 6a11e5f0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/6a11e5f0.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          specificity: 5.0
+        overall_score: 5.0
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      advocate-work-history:
+        input_hash: b2b4d752
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/b2b4d752.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          delivery: 4.4
+        overall_score: 4.4
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      advocate-education:
+        input_hash: 12e1fe17
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/12e1fe17.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          learning: 6.0
+        overall_score: 6.0
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      advocate-projects:
+        input_hash: 37848b64
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/37848b64.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          ownership: 2.4
+        overall_score: 2.4
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      composite-weighted-mean:
+        input_hash: '56175476'
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/56175476.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          mean: 5.08
+        overall_score: 5.08
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+      composite-llm-judge:
+        input_hash: 0abbb073
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/0abbb073.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores:
+          fit: 7.4
+          smart: 2.4
+          hardworking: 5.4
+          trust: 6.6
+        overall_score: 7.4
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+        confidences:
+          fit: 0.62
+          smart: 0.5
+          hardworking: 0.89
+          trust: 0.92
+    score: 7.4
+    tier: above_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-07-07T07:30:27+00:00'
+    score: 7.6
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a5b61cb5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a5b61cb5.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-07-07T07:30:27+00:00'
+    score: 7.6
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a5b61cb5
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a5b61cb5.yaml
+        at: '2025-07-07T07:30:27+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Measured efficiency
+          across the input range of a buck converter. I compared measurements with
+          the circuit model and documented 54 test cases.
+index_hash: adab389f11a6

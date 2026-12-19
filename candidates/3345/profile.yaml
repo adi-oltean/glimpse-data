@@ -1,0 +1,28 @@
+id: 3345
+first_name: Fern Demo
+last_name: Example-2345
+title: Electrical Engineer
+email: sample-2345@example.invalid
+company: Example Workshop 26
+skills:
+- Verilog
+- UART
+- VHDL
+- KiCad
+- I2C
+- SystemVerilog
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 1
+synced_at: '2026-10-28T11:43:31+00:00'
+applications:
+- id: 4345
+  job_id: 102
+  created_at: '2026-10-24T10:32:31+00:00'
+  updated_at: '2026-10-28T11:43:31+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

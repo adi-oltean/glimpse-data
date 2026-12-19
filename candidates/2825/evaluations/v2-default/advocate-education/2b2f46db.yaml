@@ -1,0 +1,18 @@
+candidate_id: 2825
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-08-19T04:28:33+00:00'
+justifications:
+  learning: Generated example. Built a keyboard-accessible incident dashboard. I profiled
+    memory use at peak load and documented 39 test cases.
+input_hash: 2b2f46db
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/2b2f46db.yaml
+at: '2026-08-19T04:28:33+00:00'
+model: simulated
+scores:
+  learning: 5.1
+overall_score: 5.1
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I profiled memory use at peak load and documented 39 test cases.

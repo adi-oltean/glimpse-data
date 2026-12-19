@@ -1,0 +1,28 @@
+id: 2454
+first_name: Parker Demo
+last_name: Example-1454
+title: Electrical Engineer Intern
+email: sample-1454@example.invalid
+company: Example Works 12
+skills:
+- VHDL
+- FPGA
+- UART
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 12
+schools:
+- Example Technical College 16
+synced_at: '2026-04-10T01:29:21+00:00'
+applications:
+- id: 3454
+  job_id: 102
+  created_at: '2026-04-05T02:49:21+00:00'
+  updated_at: '2026-04-10T01:29:21+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-04-10T01:29:21+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

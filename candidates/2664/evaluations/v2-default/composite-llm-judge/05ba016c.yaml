@@ -1,0 +1,32 @@
+candidate_id: 2664
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-06-20T15:53:57+00:00'
+justifications:
+  fit: Generated example. Routed a low-noise microphone preamplifier. I compared timing
+    against a reference board and documented 47 test cases.
+  smart: Generated example. Routed a low-noise microphone preamplifier. I compared
+    timing against a reference board and documented 47 test cases.
+  hardworking: Generated example. Routed a low-noise microphone preamplifier. I compared
+    timing against a reference board and documented 47 test cases.
+  trust: Generated example. Routed a low-noise microphone preamplifier. I compared
+    timing against a reference board and documented 47 test cases.
+input_hash: 05ba016c
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/05ba016c.yaml
+at: '2026-06-20T15:53:57+00:00'
+model: simulated
+scores:
+  fit: 4.6
+  smart: 5.3
+  hardworking: 6.3
+  trust: 10
+overall_score: 4.6
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I compared timing against a reference board and documented 47 test cases.
+confidences:
+  fit: 0.74
+  smart: 0.82
+  hardworking: 0.71
+  trust: 0.92

@@ -1,0 +1,32 @@
+candidate_id: 1226
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-02-24T21:56:04+00:00'
+justifications:
+  fit: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I added regression tests for edge cases and documented 50 test cases.
+  smart: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I added regression tests for edge cases and documented 50 test cases.
+  hardworking: Generated example. Reworked a ledger query to avoid duplicate payment
+    rows. I added regression tests for edge cases and documented 50 test cases.
+  trust: Generated example. Reworked a ledger query to avoid duplicate payment rows.
+    I added regression tests for edge cases and documented 50 test cases.
+input_hash: 0a5e51ff
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/0a5e51ff.yaml
+at: '2025-02-24T21:56:04+00:00'
+model: simulated
+scores:
+  fit: 10
+  smart: 7.4
+  hardworking: 7.6
+  trust: 9.1
+overall_score: 10
+brief: Simulated review for software-engineer. Reworked a ledger query to avoid duplicate
+  payment rows. I added regression tests for edge cases and documented 50 test cases.
+confidences:
+  fit: 0.82
+  smart: 0.58
+  hardworking: 0.93
+  trust: 0.89

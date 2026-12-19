@@ -1,0 +1,28 @@
+id: 3723
+first_name: Jamie Demo
+last_name: Example-2723
+title: Electrical Engineer
+email: sample-2723@example.invalid
+company: Example Studio 19
+skills:
+- UART
+- Verilog
+- VHDL
+- FPGA
+- SPI
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Studio 19
+schools:
+- Example Technical College 10
+synced_at: '2026-11-30T03:53:18+00:00'
+applications:
+- id: 4723
+  job_id: 102
+  created_at: '2026-11-24T23:45:18+00:00'
+  updated_at: '2026-11-30T03:53:18+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

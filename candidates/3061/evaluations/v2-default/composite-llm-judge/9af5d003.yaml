@@ -1,0 +1,33 @@
+candidate_id: 3061
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-04T12:30:19+00:00'
+justifications:
+  fit: Generated example. Characterized core heating in a transformer prototype. I
+    compared measurements with the circuit model and documented 62 test cases.
+  smart: Generated example. Characterized core heating in a transformer prototype.
+    I compared measurements with the circuit model and documented 62 test cases.
+  hardworking: Generated example. Characterized core heating in a transformer prototype.
+    I compared measurements with the circuit model and documented 62 test cases.
+  trust: Generated example. Characterized core heating in a transformer prototype.
+    I compared measurements with the circuit model and documented 62 test cases.
+input_hash: 9af5d003
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/9af5d003.yaml
+at: '2026-10-04T12:30:19+00:00'
+model: simulated
+scores:
+  fit: 8.5
+  smart: 7.8
+  hardworking: 7.9
+  trust: 7.0
+overall_score: 8.5
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I compared measurements with the circuit model and documented
+  62 test cases.
+confidences:
+  fit: 0.51
+  smart: 0.56
+  hardworking: 0.54
+  trust: 0.59

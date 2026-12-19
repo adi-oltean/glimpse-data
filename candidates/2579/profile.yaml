@@ -1,0 +1,27 @@
+id: 2579
+first_name: Sam Demo
+last_name: Example-1579
+title: Software Engineer
+email: sample-1579@example.invalid
+company: Example Works 16
+skills:
+- Python
+- TypeScript
+- Kubernetes
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Works 16
+schools:
+- Example Technical College 18
+synced_at: '2026-05-24T01:06:26+00:00'
+applications:
+- id: 3579
+  job_id: 101
+  created_at: '2026-05-18T08:37:26+00:00'
+  updated_at: '2026-05-24T01:06:26+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-05-24T01:06:26+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

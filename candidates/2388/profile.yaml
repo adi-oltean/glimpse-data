@@ -1,0 +1,29 @@
+id: 2388
+first_name: Eden Demo
+last_name: Example-1388
+title: Electrical Engineer Intern
+email: sample-1388@example.invalid
+company: Example Studio 10
+skills:
+- FPGA
+- KiCad
+- Verilog
+- SystemVerilog
+- I2C
+- UART
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Studio 10
+schools:
+- Example Technical College 14
+synced_at: '2026-03-18T19:16:34+00:00'
+applications:
+- id: 3388
+  job_id: 102
+  created_at: '2026-03-14T14:46:34+00:00'
+  updated_at: '2026-03-18T19:16:34+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

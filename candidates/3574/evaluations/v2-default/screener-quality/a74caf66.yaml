@@ -1,0 +1,19 @@
+candidate_id: 3574
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-11-15T18:24:13+00:00'
+justifications:
+  specificity: Generated example. Characterized core heating in a transformer prototype.
+    I recorded thermal images at full load and documented 29 test cases.
+input_hash: a74caf66
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/a74caf66.yaml
+at: '2026-11-15T18:24:13+00:00'
+model: simulated
+scores:
+  specificity: 8.0
+overall_score: 8.0
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I recorded thermal images at full load and documented
+  29 test cases.

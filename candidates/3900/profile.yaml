@@ -1,0 +1,25 @@
+id: 3900
+first_name: Kai Demo
+last_name: Example-2900
+title: Electrical Engineer
+email: sample-2900@example.invalid
+company: Example Lab 16
+skills:
+- FPGA
+- I2C
+- SystemVerilog
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 16
+schools:
+- Example Technical College 23
+synced_at: '2026-12-10T23:08:27+00:00'
+applications:
+- id: 4900
+  job_id: 102
+  created_at: '2026-12-09T15:24:27+00:00'
+  updated_at: '2026-12-10T23:08:27+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

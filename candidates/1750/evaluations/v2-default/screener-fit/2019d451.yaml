@@ -1,0 +1,18 @@
+candidate_id: 1750
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-08-12T06:48:49+00:00'
+justifications:
+  role_fit: Generated example. Tuned dead time for a three-phase inverter. I recorded
+    thermal images at full load and documented 39 test cases.
+input_hash: 2019d451
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/2019d451.yaml
+at: '2025-08-12T06:48:49+00:00'
+model: simulated
+scores:
+  role_fit: 5.7
+overall_score: 5.7
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I recorded thermal images at full load and documented 39 test cases.

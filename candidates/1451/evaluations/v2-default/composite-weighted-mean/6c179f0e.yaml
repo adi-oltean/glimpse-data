@@ -1,0 +1,18 @@
+candidate_id: 1451
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-05-08T19:13:05+00:00'
+justifications:
+  mean: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 9 test cases.
+input_hash: 6c179f0e
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/6c179f0e.yaml
+at: '2025-05-08T19:13:05+00:00'
+model: simulated
+scores:
+  mean: 6.04
+overall_score: 6.04
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I checked recovery after a restart and documented 9 test cases.

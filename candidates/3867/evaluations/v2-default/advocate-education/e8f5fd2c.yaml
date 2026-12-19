@@ -1,0 +1,18 @@
+candidate_id: 3867
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-09T04:55:48+00:00'
+justifications:
+  learning: Generated example. Routed a low-noise microphone preamplifier. I documented
+    the bench setup and documented 6 test cases.
+input_hash: e8f5fd2c
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/e8f5fd2c.yaml
+at: '2026-12-09T04:55:48+00:00'
+model: simulated
+scores:
+  learning: 8.9
+overall_score: 8.9
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I documented the bench setup and documented 6 test cases.

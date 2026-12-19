@@ -1,0 +1,27 @@
+id: 3802
+first_name: Drew Demo
+last_name: Example-2802
+title: Power Electronics Engineer
+email: sample-2802@example.invalid
+company: Example Lab 32
+skills:
+- Magnetics
+- PCB
+- Thermal analysis
+- SPICE
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 15
+synced_at: '2026-12-01T21:49:45+00:00'
+applications:
+- id: 4802
+  job_id: 103
+  created_at: '2026-12-01T17:29:45+00:00'
+  updated_at: '2026-12-01T21:49:45+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

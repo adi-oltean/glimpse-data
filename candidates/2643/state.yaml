@@ -1,0 +1,143 @@
+gh:
+  ok: true
+  at: '2026-06-13T19:42:28+00:00'
+  is_rejected_all: true
+txt:
+  ok: true
+  at: '2026-06-13T19:42:28+00:00'
+  hash: adb11130
+md:
+  ok: true
+  at: '2026-06-13T19:42:28+00:00'
+  hash: 60e7598e
+enrich:
+  ok: true
+  at: '2026-06-13T19:42:28+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-06-13T19:42:28+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: c8e7c984
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c8e7c984.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 2.9
+        overall_score: 2.9
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      screener-quality:
+        input_hash: 18ce481f
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/18ce481f.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          specificity: 5.6
+        overall_score: 5.6
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      advocate-work-history:
+        input_hash: c872196c
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/c872196c.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          delivery: 4.6
+        overall_score: 4.6
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      advocate-education:
+        input_hash: 328dceec
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/328dceec.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          learning: 8.6
+        overall_score: 8.6
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      advocate-projects:
+        input_hash: 263872d3
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/263872d3.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          ownership: 5.2
+        overall_score: 5.2
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      composite-weighted-mean:
+        input_hash: 3ac608d9
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/3ac608d9.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          mean: 5.38
+        overall_score: 5.38
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+      composite-llm-judge:
+        input_hash: 2293c02f
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/2293c02f.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores:
+          fit: 5.0
+          smart: 4.7
+          hardworking: 5.2
+          trust: 4.7
+        overall_score: 5.0
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+        confidences:
+          fit: 0.76
+          smart: 0.72
+          hardworking: 0.59
+          trust: 0.63
+    score: 5.0
+    tier: average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-06-13T19:42:28+00:00'
+    score: 2.9
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: c8e7c984
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c8e7c984.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 2.9
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-06-13T19:42:28+00:00'
+    score: 2.9
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: c8e7c984
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/c8e7c984.yaml
+        at: '2026-06-13T19:42:28+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 2.9
+        brief: Simulated review for electrical-engineer. Implemented a clock-domain
+          crossing monitor. I documented the bench setup and documented 42 test cases.
+index_hash: c3906ee43908

@@ -1,0 +1,19 @@
+candidate_id: 3283
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-24T12:58:14+00:00'
+justifications:
+  delivery: Generated example. Characterized core heating in a transformer prototype.
+    I checked startup under load and documented 20 test cases.
+input_hash: 8d1fe99f
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/8d1fe99f.yaml
+at: '2026-10-24T12:58:14+00:00'
+model: simulated
+scores:
+  delivery: 9.1
+overall_score: 9.1
+brief: Simulated review for power-electrical-engineer. Characterized core heating
+  in a transformer prototype. I checked startup under load and documented 20 test
+  cases.

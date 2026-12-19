@@ -1,0 +1,26 @@
+id: 3578
+first_name: Jamie Demo
+last_name: Example-2578
+title: Software Engineer
+email: sample-2578@example.invalid
+company: Example Works 5
+skills:
+- Go
+- Redis
+- Kubernetes
+- Python
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 5
+schools:
+- Example Technical College 24
+synced_at: '2026-11-16T16:59:25+00:00'
+applications:
+- id: 4578
+  job_id: 101
+  created_at: '2026-11-12T09:27:25+00:00'
+  updated_at: '2026-11-16T16:59:25+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

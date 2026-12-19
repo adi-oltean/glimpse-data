@@ -1,0 +1,28 @@
+id: 2569
+first_name: Lee Demo
+last_name: Example-1569
+title: Power Electronics Engineer
+email: sample-1569@example.invalid
+company: Example Works 15
+skills:
+- PCB
+- EMI
+- Thermal analysis
+- PWM
+- Magnetics
+- DC-DC
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Works 15
+schools:
+- Example Technical College 3
+synced_at: '2026-05-17T23:29:21+00:00'
+applications:
+- id: 3569
+  job_id: 103
+  created_at: '2026-05-15T02:05:21+00:00'
+  updated_at: '2026-05-17T23:29:21+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

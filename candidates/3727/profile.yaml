@@ -1,0 +1,27 @@
+id: 3727
+first_name: Fern Demo
+last_name: Example-2727
+title: Power Electronics Engineer
+email: sample-2727@example.invalid
+company: Example Lab 1
+skills:
+- PWM
+- EMI
+- SPICE
+- PCB
+- Thermal analysis
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 17
+synced_at: '2026-11-28T12:46:37+00:00'
+applications:
+- id: 4727
+  job_id: 103
+  created_at: '2026-11-25T06:42:37+00:00'
+  updated_at: '2026-11-28T12:46:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

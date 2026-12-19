@@ -1,0 +1,19 @@
+candidate_id: 2750
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-24T11:04:05+00:00'
+justifications:
+  mean: Generated example. Wrote a collector for out-of-order sensor readings. I added
+    regression tests for edge cases and documented 32 test cases.
+input_hash: 2592b1ba
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/2592b1ba.yaml
+at: '2026-07-24T11:04:05+00:00'
+model: simulated
+scores:
+  mean: 4.1
+overall_score: 4.1
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I added regression tests for edge cases and documented 32 test
+  cases.

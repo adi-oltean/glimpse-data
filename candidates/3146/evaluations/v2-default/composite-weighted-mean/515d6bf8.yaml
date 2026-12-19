@@ -1,0 +1,18 @@
+candidate_id: 3146
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-08T09:54:39+00:00'
+justifications:
+  mean: Generated example. Built a keyboard-accessible incident dashboard. I checked
+    recovery after a restart and documented 56 test cases.
+input_hash: 515d6bf8
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/515d6bf8.yaml
+at: '2026-10-08T09:54:39+00:00'
+model: simulated
+scores:
+  mean: 5.14
+overall_score: 5.14
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I checked recovery after a restart and documented 56 test cases.

@@ -1,0 +1,27 @@
+id: 2850
+first_name: Sunny Demo
+last_name: Example-1850
+title: Electrical Engineer Intern
+email: sample-1850@example.invalid
+company: Example Works 9
+skills:
+- KiCad
+- Verilog
+- SPI
+- UART
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Works 9
+schools:
+- Example Technical College 3
+synced_at: '2026-08-29T17:39:21+00:00'
+applications:
+- id: 3850
+  job_id: 102
+  created_at: '2026-08-26T11:37:21+00:00'
+  updated_at: '2026-08-29T17:39:21+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

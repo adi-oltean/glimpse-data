@@ -1,0 +1,18 @@
+candidate_id: 2724
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-07-15T00:25:04+00:00'
+justifications:
+  mean: Generated example. Implemented a clock-domain crossing monitor. I tested the
+    interface at multiple clock rates and documented 48 test cases.
+input_hash: 6ae687ab
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/6ae687ab.yaml
+at: '2026-07-15T00:25:04+00:00'
+model: simulated
+scores:
+  mean: 8.08
+overall_score: 8.08
+brief: Simulated review for electrical-engineer. Implemented a clock-domain crossing
+  monitor. I tested the interface at multiple clock rates and documented 48 test cases.

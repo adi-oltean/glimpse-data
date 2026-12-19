@@ -1,0 +1,32 @@
+candidate_id: 3839
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-09T03:24:27+00:00'
+justifications:
+  fit: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 50 test cases.
+  smart: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 50 test cases.
+  hardworking: Generated example. Partitioned an event store by ingestion date. I
+    profiled memory use at peak load and documented 50 test cases.
+  trust: Generated example. Partitioned an event store by ingestion date. I profiled
+    memory use at peak load and documented 50 test cases.
+input_hash: 4bec9622
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/4bec9622.yaml
+at: '2026-12-09T03:24:27+00:00'
+model: simulated
+scores:
+  fit: 8.2
+  smart: 9.1
+  hardworking: 6.3
+  trust: 6.6
+overall_score: 8.2
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I profiled memory use at peak load and documented 50 test cases.
+confidences:
+  fit: 0.61
+  smart: 0.95
+  hardworking: 0.83
+  trust: 0.76

@@ -1,0 +1,28 @@
+id: 3617
+first_name: Blair Demo
+last_name: Example-2617
+title: Software Engineer
+email: sample-2617@example.invalid
+company: Example Lab 31
+skills:
+- Redis
+- Rust
+- SQL
+- Go
+- TypeScript
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 31
+schools:
+- Example Technical College 15
+synced_at: '2026-11-17T20:32:12+00:00'
+applications:
+- id: 4617
+  job_id: 101
+  created_at: '2026-11-15T19:01:12+00:00'
+  updated_at: '2026-11-17T20:32:12+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

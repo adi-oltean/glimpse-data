@@ -1,0 +1,18 @@
+candidate_id: 1410
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-04-24T15:32:52+00:00'
+justifications:
+  specificity: Generated example. Added a diagnostic port to a motor controller. I
+    captured traces on a logic analyzer and documented 34 test cases.
+input_hash: 3b4e85c1
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/3b4e85c1.yaml
+at: '2025-04-24T15:32:52+00:00'
+model: simulated
+scores:
+  specificity: 6.1
+overall_score: 6.1
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I captured traces on a logic analyzer and documented 34 test cases.

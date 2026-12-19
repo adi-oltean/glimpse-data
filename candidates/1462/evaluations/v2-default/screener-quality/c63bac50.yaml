@@ -1,0 +1,18 @@
+candidate_id: 1462
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-05-10T20:45:17+00:00'
+justifications:
+  specificity: Generated example. Mapped hot spots on an isolated supply. I recorded
+    thermal images at full load and documented 59 test cases.
+input_hash: c63bac50
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/c63bac50.yaml
+at: '2025-05-10T20:45:17+00:00'
+model: simulated
+scores:
+  specificity: 5.1
+overall_score: 5.1
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I recorded thermal images at full load and documented 59 test cases.

@@ -1,0 +1,18 @@
+candidate_id: 1983
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2025-10-21T17:02:04+00:00'
+justifications:
+  mean: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 34 test cases.
+input_hash: 56cbece3
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/56cbece3.yaml
+at: '2025-10-21T17:02:04+00:00'
+model: simulated
+scores:
+  mean: 6.38
+overall_score: 6.38
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I captured traces on a logic analyzer and documented 34 test cases.

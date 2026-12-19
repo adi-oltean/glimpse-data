@@ -1,0 +1,19 @@
+candidate_id: 3277
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-22T14:39:36+00:00'
+justifications:
+  delivery: Generated example. Simulated load changes on a converter prototype. I
+    compared measurements with the circuit model and documented 4 test cases.
+input_hash: 75f4b824
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/75f4b824.yaml
+at: '2026-10-22T14:39:36+00:00'
+model: simulated
+scores:
+  delivery: 4.4
+overall_score: 4.4
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I compared measurements with the circuit model and documented
+  4 test cases.

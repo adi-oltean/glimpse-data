@@ -1,0 +1,32 @@
+candidate_id: 3412
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-30T19:28:49+00:00'
+justifications:
+  fit: Generated example. Rerouted the high-current loop of a battery charger. I checked
+    startup under load and documented 11 test cases.
+  smart: Generated example. Rerouted the high-current loop of a battery charger. I
+    checked startup under load and documented 11 test cases.
+  hardworking: Generated example. Rerouted the high-current loop of a battery charger.
+    I checked startup under load and documented 11 test cases.
+  trust: Generated example. Rerouted the high-current loop of a battery charger. I
+    checked startup under load and documented 11 test cases.
+input_hash: 87f251ab
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/87f251ab.yaml
+at: '2026-10-30T19:28:49+00:00'
+model: simulated
+scores:
+  fit: 3.1
+  smart: 7.2
+  hardworking: 6.6
+  trust: 3.3
+overall_score: 3.1
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I checked startup under load and documented 11 test cases.
+confidences:
+  fit: 0.52
+  smart: 0.57
+  hardworking: 0.82
+  trust: 0.79

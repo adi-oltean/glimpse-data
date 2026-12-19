@@ -1,0 +1,32 @@
+candidate_id: 3082
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-06T15:37:45+00:00'
+justifications:
+  fit: Generated example. Mapped hot spots on an isolated supply. I compared measurements
+    with the circuit model and documented 64 test cases.
+  smart: Generated example. Mapped hot spots on an isolated supply. I compared measurements
+    with the circuit model and documented 64 test cases.
+  hardworking: Generated example. Mapped hot spots on an isolated supply. I compared
+    measurements with the circuit model and documented 64 test cases.
+  trust: Generated example. Mapped hot spots on an isolated supply. I compared measurements
+    with the circuit model and documented 64 test cases.
+input_hash: 531e7fa9
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/531e7fa9.yaml
+at: '2026-10-06T15:37:45+00:00'
+model: simulated
+scores:
+  fit: 7.3
+  smart: 7.2
+  hardworking: 7.9
+  trust: 7.8
+overall_score: 7.3
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I compared measurements with the circuit model and documented 64 test cases.
+confidences:
+  fit: 0.53
+  smart: 0.57
+  hardworking: 0.83
+  trust: 0.91

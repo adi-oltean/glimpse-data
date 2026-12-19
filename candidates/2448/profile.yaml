@@ -1,0 +1,27 @@
+id: 2448
+first_name: Parker Demo
+last_name: Example-1448
+title: Electrical Engineer
+email: sample-1448@example.invalid
+company: Example Workshop 3
+skills:
+- UART
+- SPI
+- SystemVerilog
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 3
+schools:
+- Example Technical College 13
+synced_at: '2026-04-06T10:43:48+00:00'
+applications:
+- id: 3448
+  job_id: 102
+  created_at: '2026-04-02T23:05:48+00:00'
+  updated_at: '2026-04-06T10:43:48+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-04-06T10:43:48+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,25 @@
+id: 3088
+first_name: Parker Demo
+last_name: Example-2088
+title: Power Electronics Engineer
+email: sample-2088@example.invalid
+company: Example Works 29
+skills:
+- PWM
+- EMI
+- GaN
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Works 29
+schools:
+- Example Technical College 17
+synced_at: '2026-10-04T13:58:19+00:00'
+applications:
+- id: 4088
+  job_id: 103
+  created_at: '2026-10-02T22:00:19+00:00'
+  updated_at: '2026-10-04T13:58:19+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

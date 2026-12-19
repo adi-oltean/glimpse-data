@@ -1,0 +1,28 @@
+id: 1321
+first_name: Jules Demo
+last_name: Example-0321
+title: Power Electronics Engineer
+email: sample-0321@example.invalid
+company: Example Workshop 19
+skills:
+- EMI
+- PWM
+- SPICE
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Workshop 19
+schools:
+- Example Technical College 10
+synced_at: '2025-03-29T15:04:51+00:00'
+applications:
+- id: 2321
+  job_id: 103
+  created_at: '2025-03-25T04:01:51+00:00'
+  updated_at: '2025-03-29T15:04:51+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-03-29T15:04:51+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-09-05T00:00:00+00:00'
+  at: '2025-01-03T00:31:54+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-09-05T00:00:00+00:00'
-  hash: e8d115c6
+  at: '2025-01-03T00:31:54+00:00'
+  hash: 44a7a1c3
 md:
   ok: true
-  at: '2026-09-05T00:00:00+00:00'
-  hash: 2e550acb
+  at: '2025-01-03T00:31:54+00:00'
+  hash: a4f83c66
 enrich:
   ok: true
-  at: '2026-09-05T00:00:00+00:00'
+  at: '2025-01-03T00:31:54+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-09-05T00:00:00+00:00'
+    at: '2025-01-03T00:31:54+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: d48c725a
+        input_hash: a47690b8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/d48c725a.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/a47690b8.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores: &id001
-          role_fit: 5.5
-        overall_score: 5.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          role_fit: 4.1
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       screener-quality:
-        input_hash: 8c156575
+        input_hash: 9a797ac6
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/8c156575.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/9a797ac6.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          specificity: 5.0
-        overall_score: 5.0
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          specificity: 7.0
+        overall_score: 7.0
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       advocate-work-history:
-        input_hash: 10d9462a
+        input_hash: 802f2655
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/10d9462a.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/802f2655.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          delivery: 4.3
-        overall_score: 4.3
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          delivery: 2.5
+        overall_score: 2.5
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       advocate-education:
-        input_hash: 503ca907
+        input_hash: b557710b
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/503ca907.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/b557710b.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          learning: 5.4
-        overall_score: 5.4
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          learning: 4.6
+        overall_score: 4.6
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       advocate-projects:
-        input_hash: e455a9ff
+        input_hash: 99cb2ed6
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/e455a9ff.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/99cb2ed6.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          ownership: 3.6
-        overall_score: 3.6
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          ownership: 6.9
+        overall_score: 6.9
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       composite-weighted-mean:
-        input_hash: de6a4f43
+        input_hash: 400e19a7
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/de6a4f43.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/400e19a7.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          mean: 4.76
-        overall_score: 4.76
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          mean: 5.02
+        overall_score: 5.02
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
       composite-llm-judge:
-        input_hash: d8783f0e
+        input_hash: 89c98908
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/d8783f0e.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/89c98908.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores:
-          fit: 5.7
-          smart: 5.7
+          fit: 4.1
+          smart: 5.2
           hardworking: 3.9
-          trust: 4.8
-        overall_score: 5.7
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+          trust: 3.8
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
         confidences:
-          fit: 0.58
-          smart: 0.93
-          hardworking: 0.73
-          trust: 0.52
-    score: 5.7
-    tier: average
+          fit: 0.5
+          smart: 0.71
+          hardworking: 0.63
+          trust: 0.55
+    score: 4.1
+    tier: below_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-09-05T00:00:00+00:00'
-    score: 5.5
-    tier: average
+    at: '2025-01-03T00:31:54+00:00'
+    score: 4.1
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: d48c725a
+        input_hash: a47690b8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/d48c725a.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/a47690b8.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-09-05T00:00:00+00:00'
-    score: 5.5
-    tier: average
+    at: '2025-01-03T00:31:54+00:00'
+    score: 4.1
+    tier: below_average
     agents:
       screener-fit:
-        input_hash: d48c725a
+        input_hash: a47690b8
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/d48c725a.yaml
-        at: '2026-09-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/a47690b8.yaml
+        at: '2025-01-03T00:31:54+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.5
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 22 test cases.
-index_hash: 9a8dc000245d
+        overall_score: 4.1
+        brief: Simulated review for power-electrical-engineer. Mapped hot spots on
+          an isolated supply. I compared measurements with the circuit model and documented
+          26 test cases.
+index_hash: 19dfde3b4c06

@@ -1,0 +1,25 @@
+id: 3305
+first_name: Casey Demo
+last_name: Example-2305
+title: Software Engineer
+email: sample-2305@example.invalid
+company: Example Lab 6
+skills:
+- Kubernetes
+- Rust
+- TypeScript
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 6
+schools:
+- Example Technical College 15
+synced_at: '2026-10-27T11:03:43+00:00'
+applications:
+- id: 4305
+  job_id: 101
+  created_at: '2026-10-21T12:02:43+00:00'
+  updated_at: '2026-10-27T11:03:43+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

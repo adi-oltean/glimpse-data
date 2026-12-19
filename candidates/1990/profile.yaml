@@ -1,0 +1,25 @@
+id: 1990
+first_name: Sunny Demo
+last_name: Example-0990
+title: Power Electronics Engineer
+email: sample-0990@example.invalid
+company: Example Lab 11
+skills:
+- DC-DC
+- EMI
+- PWM
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Lab 11
+schools:
+- Example Technical College 17
+synced_at: '2025-10-27T10:52:32+00:00'
+applications:
+- id: 2990
+  job_id: 103
+  created_at: '2025-10-22T14:36:32+00:00'
+  updated_at: '2025-10-27T10:52:32+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

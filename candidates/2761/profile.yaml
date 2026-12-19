@@ -1,0 +1,25 @@
+id: 2761
+first_name: Parker Demo
+last_name: Example-1761
+title: Power Electronics Engineer
+email: sample-1761@example.invalid
+company: Example Lab 16
+skills:
+- PCB
+- Magnetics
+- SPICE
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Lab 16
+schools:
+- Example Technical College 1
+synced_at: '2026-07-30T00:46:38+00:00'
+applications:
+- id: 3761
+  job_id: 103
+  created_at: '2026-07-23T15:39:38+00:00'
+  updated_at: '2026-07-30T00:46:38+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

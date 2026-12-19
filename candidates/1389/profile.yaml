@@ -1,0 +1,27 @@
+id: 1389
+first_name: Sky Demo
+last_name: Example-0389
+title: Electrical Engineer
+email: sample-0389@example.invalid
+company: Example Works 25
+skills:
+- FPGA
+- Verilog
+- VHDL
+- UART
+- SPI
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 25
+schools:
+- Example Technical College 9
+synced_at: '2025-04-13T16:20:44+00:00'
+applications:
+- id: 2389
+  job_id: 102
+  created_at: '2025-04-13T13:47:44+00:00'
+  updated_at: '2025-04-13T16:20:44+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 3459
+first_name: Kai Demo
+last_name: Example-2459
+title: Electrical Engineer
+email: sample-2459@example.invalid
+company: Example Studio 20
+skills:
+- SystemVerilog
+- SPI
+- UART
+- KiCad
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Studio 20
+schools:
+- Example Technical College 3
+synced_at: '2026-11-02T18:23:44+00:00'
+applications:
+- id: 4459
+  job_id: 102
+  created_at: '2026-11-02T00:55:44+00:00'
+  updated_at: '2026-11-02T18:23:44+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

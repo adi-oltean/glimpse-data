@@ -1,0 +1,26 @@
+id: 1931
+first_name: Kai Demo
+last_name: Example-0931
+title: Software Engineer Intern
+email: sample-0931@example.invalid
+company: Example Studio 9
+skills:
+- PostgreSQL
+- TypeScript
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 9
+schools:
+- Example Technical College 24
+synced_at: '2025-10-08T20:26:58+00:00'
+applications:
+- id: 2931
+  job_id: 101
+  created_at: '2025-10-05T13:52:58+00:00'
+  updated_at: '2025-10-08T20:26:58+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

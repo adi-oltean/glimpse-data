@@ -1,0 +1,25 @@
+id: 2770
+first_name: Jamie Demo
+last_name: Example-1770
+title: Power Electronics Engineer
+email: sample-1770@example.invalid
+company: Example Workshop 24
+skills:
+- Thermal analysis
+- DC-DC
+- PWM
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 24
+schools:
+- Example Technical College 16
+synced_at: '2026-07-31T11:57:19+00:00'
+applications:
+- id: 3770
+  job_id: 103
+  created_at: '2026-07-27T00:39:19+00:00'
+  updated_at: '2026-07-31T11:57:19+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,26 @@
+id: 2473
+first_name: Linden Demo
+last_name: Example-1473
+title: Power Electronics Engineer
+email: sample-1473@example.invalid
+company: Example Workshop 10
+skills:
+- DC-DC
+- PCB
+- GaN
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 23
+synced_at: '2026-04-19T10:03:57+00:00'
+applications:
+- id: 3473
+  job_id: 103
+  created_at: '2026-04-13T05:57:57+00:00'
+  updated_at: '2026-04-19T10:03:57+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

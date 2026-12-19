@@ -1,0 +1,26 @@
+id: 2691
+first_name: Linden Demo
+last_name: Example-1691
+title: Electrical Engineer Intern
+email: sample-1691@example.invalid
+company: Example Lab 1
+skills:
+- SystemVerilog
+- VHDL
+- FPGA
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 18
+synced_at: '2026-07-05T00:58:03+00:00'
+applications:
+- id: 3691
+  job_id: 102
+  created_at: '2026-06-30T10:25:03+00:00'
+  updated_at: '2026-07-05T00:58:03+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

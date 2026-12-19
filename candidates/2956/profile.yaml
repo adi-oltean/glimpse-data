@@ -1,0 +1,28 @@
+id: 2956
+first_name: Sunny Demo
+last_name: Example-1956
+title: Power Electronics Engineer
+email: sample-1956@example.invalid
+company: Example Lab 32
+skills:
+- GaN
+- PWM
+- EMI
+- DC-DC
+- PCB
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 16
+synced_at: '2026-09-25T04:44:08+00:00'
+applications:
+- id: 3956
+  job_id: 103
+  created_at: '2026-09-21T17:38:08+00:00'
+  updated_at: '2026-09-25T04:44:08+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

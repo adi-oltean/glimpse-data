@@ -1,0 +1,28 @@
+id: 3499
+first_name: Max Demo
+last_name: Example-2499
+title: Power Electronics Engineer
+email: sample-2499@example.invalid
+company: Example Workshop 26
+skills:
+- DC-DC
+- SPICE
+- GaN
+- PWM
+- EMI
+- Magnetics
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 26
+schools:
+- Example Technical College 2
+synced_at: '2026-11-07T10:39:35+00:00'
+applications:
+- id: 4499
+  job_id: 103
+  created_at: '2026-11-06T17:23:35+00:00'
+  updated_at: '2026-11-07T10:39:35+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

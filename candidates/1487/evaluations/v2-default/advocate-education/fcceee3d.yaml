@@ -1,0 +1,18 @@
+candidate_id: 1487
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-05-23T19:34:26+00:00'
+justifications:
+  learning: Generated example. Implemented a rolling upgrade check for batch workers.
+    I profiled memory use at peak load and documented 56 test cases.
+input_hash: fcceee3d
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/fcceee3d.yaml
+at: '2025-05-23T19:34:26+00:00'
+model: simulated
+scores:
+  learning: 6.1
+overall_score: 6.1
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I profiled memory use at peak load and documented 56 test cases.

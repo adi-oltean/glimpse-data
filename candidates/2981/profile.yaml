@@ -1,0 +1,26 @@
+id: 2981
+first_name: Parker Demo
+last_name: Example-1981
+title: Software Engineer
+email: sample-1981@example.invalid
+company: Example Studio 5
+skills:
+- Rust
+- Kubernetes
+- PostgreSQL
+- SQL
+headline: Created a streaming parser for compressed trace files
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 4
+synced_at: '2026-09-30T10:47:20+00:00'
+applications:
+- id: 3981
+  job_id: 101
+  created_at: '2026-09-23T21:56:20+00:00'
+  updated_at: '2026-09-30T10:47:20+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

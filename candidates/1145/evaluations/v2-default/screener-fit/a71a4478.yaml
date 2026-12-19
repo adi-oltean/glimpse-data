@@ -1,0 +1,18 @@
+candidate_id: 1145
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-02-09T06:38:09+00:00'
+justifications:
+  role_fit: Generated example. Created a streaming parser for compressed trace files.
+    I checked recovery after a restart and documented 16 test cases.
+input_hash: a71a4478
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/a71a4478.yaml
+at: '2025-02-09T06:38:09+00:00'
+model: simulated
+scores:
+  role_fit: 4.9
+overall_score: 4.9
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I checked recovery after a restart and documented 16 test cases.

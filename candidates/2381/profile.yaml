@@ -1,0 +1,25 @@
+id: 2381
+first_name: Drew Demo
+last_name: Example-1381
+title: Software Engineer
+email: sample-1381@example.invalid
+company: Example Studio 28
+skills:
+- SQL
+- Go
+- Redis
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 28
+schools:
+- Example Technical College 4
+synced_at: '2026-03-16T00:23:54+00:00'
+applications:
+- id: 3381
+  job_id: 101
+  created_at: '2026-03-11T16:18:54+00:00'
+  updated_at: '2026-03-16T00:23:54+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

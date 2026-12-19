@@ -1,0 +1,28 @@
+id: 2606
+first_name: Rowan Demo
+last_name: Example-1606
+title: Software Engineer
+email: sample-1606@example.invalid
+company: Example Lab 1
+skills:
+- Kubernetes
+- PostgreSQL
+- Python
+- Rust
+- SQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 1
+schools:
+- Example Technical College 16
+synced_at: '2026-05-30T22:38:37+00:00'
+applications:
+- id: 3606
+  job_id: 101
+  created_at: '2026-05-26T12:28:37+00:00'
+  updated_at: '2026-05-30T22:38:37+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

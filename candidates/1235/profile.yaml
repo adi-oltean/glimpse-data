@@ -1,0 +1,27 @@
+id: 1235
+first_name: Sage Demo
+last_name: Example-0235
+title: Software Engineer
+email: sample-0235@example.invalid
+company: Example Workshop 31
+skills:
+- Python
+- SQL
+- Redis
+- PostgreSQL
+- Go
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 31
+schools:
+- Example Technical College 13
+synced_at: '2025-03-04T08:04:39+00:00'
+applications:
+- id: 2235
+  job_id: 101
+  created_at: '2025-02-25T14:15:39+00:00'
+  updated_at: '2025-03-04T08:04:39+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

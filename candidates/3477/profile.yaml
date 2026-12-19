@@ -1,0 +1,28 @@
+id: 3477
+first_name: Cedar Demo
+last_name: Example-2477
+title: Electrical Engineer
+email: sample-2477@example.invalid
+company: Example Works 2
+skills:
+- VHDL
+- FPGA
+- UART
+- SystemVerilog
+- KiCad
+- Verilog
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 2
+schools:
+- Example Technical College 1
+synced_at: '2026-11-06T02:10:50+00:00'
+applications:
+- id: 4477
+  job_id: 102
+  created_at: '2026-11-04T06:23:50+00:00'
+  updated_at: '2026-11-06T02:10:50+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

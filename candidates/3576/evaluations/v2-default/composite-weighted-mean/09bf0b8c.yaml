@@ -1,0 +1,18 @@
+candidate_id: 3576
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-11-17T06:04:43+00:00'
+justifications:
+  mean: Generated example. Routed a low-noise microphone preamplifier. I documented
+    the bench setup and documented 4 test cases.
+input_hash: 09bf0b8c
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/09bf0b8c.yaml
+at: '2026-11-17T06:04:43+00:00'
+model: simulated
+scores:
+  mean: 4.64
+overall_score: 4.64
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I documented the bench setup and documented 4 test cases.

@@ -1,0 +1,27 @@
+id: 3483
+first_name: Indigo Demo
+last_name: Example-2483
+title: Electrical Engineer
+email: sample-2483@example.invalid
+company: Example Lab 18
+skills:
+- SystemVerilog
+- I2C
+- KiCad
+- UART
+- SPI
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 9
+synced_at: '2026-11-07T20:37:46+00:00'
+applications:
+- id: 4483
+  job_id: 102
+  created_at: '2026-11-04T20:55:46+00:00'
+  updated_at: '2026-11-07T20:37:46+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

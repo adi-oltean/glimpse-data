@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-10-19T07:39:08+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-10-19T07:39:08+00:00'
+  hash: 6c48ebd2
+md:
+  ok: true
+  at: '2026-10-19T07:39:08+00:00'
+  hash: e954a3b0
+enrich:
+  ok: true
+  at: '2026-10-19T07:39:08+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-10-19T07:39:08+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 68cad2dc
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/68cad2dc.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 3.6
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      screener-quality:
+        input_hash: 8b953815
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/8b953815.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          specificity: 2.5
+        overall_score: 2.5
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      advocate-work-history:
+        input_hash: 59860f43
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/59860f43.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          delivery: 5.3
+        overall_score: 5.3
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      advocate-education:
+        input_hash: 0f618f98
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/0f618f98.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          learning: 4.8
+        overall_score: 4.8
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      advocate-projects:
+        input_hash: 2b069dd5
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/2b069dd5.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          ownership: 5.6
+        overall_score: 5.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      composite-weighted-mean:
+        input_hash: 8fa0c785
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/8fa0c785.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          mean: 4.36
+        overall_score: 4.36
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+      composite-llm-judge:
+        input_hash: 511b0df7
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/511b0df7.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores:
+          fit: 2.3
+          smart: 4.9
+          hardworking: 6.9
+          trust: 5.1
+        overall_score: 2.3
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+        confidences:
+          fit: 0.56
+          smart: 0.71
+          hardworking: 0.58
+          trust: 0.87
+    score: 2.3
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-10-19T07:39:08+00:00'
+    score: 3.6
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 68cad2dc
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/68cad2dc.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-10-19T07:39:08+00:00'
+    score: 3.6
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 68cad2dc
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/68cad2dc.yaml
+        at: '2026-10-19T07:39:08+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 3.6
+        brief: Simulated review for power-electrical-engineer. Rerouted the high-current
+          loop of a battery charger. I recorded thermal images at full load and documented
+          5 test cases.
+index_hash: aa107cd7491f

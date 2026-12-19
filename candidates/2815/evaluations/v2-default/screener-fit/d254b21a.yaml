@@ -1,0 +1,19 @@
+candidate_id: 2815
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-08-18T17:06:19+00:00'
+justifications:
+  role_fit: Generated example. Located a conducted noise peak in a motor drive. I
+    recorded thermal images at full load and documented 48 test cases.
+input_hash: d254b21a
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/d254b21a.yaml
+at: '2026-08-18T17:06:19+00:00'
+model: simulated
+scores:
+  role_fit: 3.3
+overall_score: 3.3
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I recorded thermal images at full load and documented 48 test
+  cases.

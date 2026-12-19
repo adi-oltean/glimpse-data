@@ -1,0 +1,30 @@
+id: 2782
+first_name: Sam Demo
+last_name: Example-1782
+title: Power Electronics Engineer
+email: sample-1782@example.invalid
+company: Example Studio 24
+skills:
+- Thermal analysis
+- SPICE
+- PWM
+- PCB
+- GaN
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 21
+synced_at: '2026-08-06T09:13:28+00:00'
+applications:
+- id: 3782
+  job_id: 103
+  created_at: '2026-08-01T20:00:28+00:00'
+  updated_at: '2026-08-06T09:13:28+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-08-06T09:13:28+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

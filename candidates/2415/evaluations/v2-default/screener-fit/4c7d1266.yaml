@@ -1,0 +1,18 @@
+candidate_id: 2415
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-03-24T09:15:37+00:00'
+justifications:
+  role_fit: Generated example. Debugged a bus lockup on a temperature logger. I captured
+    traces on a logic analyzer and documented 56 test cases.
+input_hash: 4c7d1266
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/4c7d1266.yaml
+at: '2026-03-24T09:15:37+00:00'
+model: simulated
+scores:
+  role_fit: 10
+overall_score: 10
+brief: Simulated review for electrical-engineer. Debugged a bus lockup on a temperature
+  logger. I captured traces on a logic analyzer and documented 56 test cases.

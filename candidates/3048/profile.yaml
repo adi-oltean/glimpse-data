@@ -1,0 +1,25 @@
+id: 3048
+first_name: Max Demo
+last_name: Example-2048
+title: Electrical Engineer
+email: sample-2048@example.invalid
+company: Example Works 3
+skills:
+- FPGA
+- Verilog
+- I2C
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 3
+schools:
+- Example Technical College 5
+synced_at: '2026-10-03T04:54:28+00:00'
+applications:
+- id: 4048
+  job_id: 102
+  created_at: '2026-09-29T03:37:28+00:00'
+  updated_at: '2026-10-03T04:54:28+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

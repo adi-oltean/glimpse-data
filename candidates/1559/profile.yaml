@@ -1,0 +1,26 @@
+id: 1559
+first_name: Casey Demo
+last_name: Example-0559
+title: Software Engineer
+email: sample-0559@example.invalid
+company: Example Workshop 9
+skills:
+- PostgreSQL
+- Go
+- Kubernetes
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 9
+schools:
+- Example Technical College 22
+synced_at: '2025-06-12T13:15:30+00:00'
+applications:
+- id: 2559
+  job_id: 101
+  created_at: '2025-06-11T21:24:30+00:00'
+  updated_at: '2025-06-12T13:15:30+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 1428
+first_name: Avery Demo
+last_name: Example-0428
+title: Electrical Engineer
+email: sample-0428@example.invalid
+company: Example Lab 18
+skills:
+- KiCad
+- Verilog
+- VHDL
+- I2C
+- FPGA
+- UART
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Lab 18
+schools:
+- Example Technical College 16
+synced_at: '2025-04-29T16:52:27+00:00'
+applications:
+- id: 2428
+  job_id: 102
+  created_at: '2025-04-27T12:27:27+00:00'
+  updated_at: '2025-04-29T16:52:27+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

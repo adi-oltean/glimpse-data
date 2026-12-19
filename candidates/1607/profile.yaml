@@ -1,0 +1,26 @@
+id: 1607
+first_name: Blair Demo
+last_name: Example-0607
+title: Software Engineer
+email: sample-0607@example.invalid
+company: Example Workshop 4
+skills:
+- PostgreSQL
+- Kubernetes
+- Python
+- TypeScript
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 4
+synced_at: '2025-06-29T06:45:34+00:00'
+applications:
+- id: 2607
+  job_id: 101
+  created_at: '2025-06-24T22:19:34+00:00'
+  updated_at: '2025-06-29T06:45:34+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2972
+first_name: Rowan Demo
+last_name: Example-1972
+title: Software Engineer
+email: sample-1972@example.invalid
+company: Example Works 31
+skills:
+- PostgreSQL
+- Redis
+- SQL
+- Rust
+- Python
+- Kubernetes
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 31
+schools:
+- Example Technical College 6
+synced_at: '2026-09-29T19:02:55+00:00'
+applications:
+- id: 3972
+  job_id: 101
+  created_at: '2026-09-23T04:39:55+00:00'
+  updated_at: '2026-09-29T19:02:55+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

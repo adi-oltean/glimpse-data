@@ -1,0 +1,33 @@
+candidate_id: 2590
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-05-26T10:31:55+00:00'
+justifications:
+  fit: Generated example. Compared switching losses in two gate driver designs. I
+    compared measurements with the circuit model and documented 54 test cases.
+  smart: Generated example. Compared switching losses in two gate driver designs.
+    I compared measurements with the circuit model and documented 54 test cases.
+  hardworking: Generated example. Compared switching losses in two gate driver designs.
+    I compared measurements with the circuit model and documented 54 test cases.
+  trust: Generated example. Compared switching losses in two gate driver designs.
+    I compared measurements with the circuit model and documented 54 test cases.
+input_hash: 05819c1f
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/05819c1f.yaml
+at: '2026-05-26T10:31:55+00:00'
+model: simulated
+scores:
+  fit: 5.3
+  smart: 6.5
+  hardworking: 6.1
+  trust: 6.3
+overall_score: 5.3
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I compared measurements with the circuit model and documented
+  54 test cases.
+confidences:
+  fit: 0.58
+  smart: 0.8
+  hardworking: 0.61
+  trust: 0.51

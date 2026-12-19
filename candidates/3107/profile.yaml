@@ -1,0 +1,28 @@
+id: 3107
+first_name: Parker Demo
+last_name: Example-2107
+title: Software Engineer
+email: sample-2107@example.invalid
+company: Example Lab 8
+skills:
+- Redis
+- Python
+- PostgreSQL
+- TypeScript
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 19
+synced_at: '2026-10-05T03:47:09+00:00'
+applications:
+- id: 4107
+  job_id: 101
+  created_at: '2026-10-04T02:23:09+00:00'
+  updated_at: '2026-10-05T03:47:09+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-05T03:47:09+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

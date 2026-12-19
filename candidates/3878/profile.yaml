@@ -1,0 +1,30 @@
+id: 3878
+first_name: Blair Demo
+last_name: Example-2878
+title: Software Engineer
+email: sample-2878@example.invalid
+company: Example Works 1
+skills:
+- PostgreSQL
+- Rust
+- Kubernetes
+- Python
+- SQL
+- Go
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Works 1
+schools:
+- Example Technical College 10
+synced_at: '2026-12-10T01:54:34+00:00'
+applications:
+- id: 4878
+  job_id: 101
+  created_at: '2026-12-08T00:23:34+00:00'
+  updated_at: '2026-12-10T01:54:34+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-12-10T01:54:34+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 3164
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-10T23:15:18+00:00'
+justifications:
+  role_fit: Generated example. Built a replay tool for delayed queue messages. I profiled
+    memory use at peak load and documented 47 test cases.
+input_hash: b8cb3920
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/b8cb3920.yaml
+at: '2026-10-10T23:15:18+00:00'
+model: simulated
+scores:
+  role_fit: 4.2
+overall_score: 4.2
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I profiled memory use at peak load and documented 47 test cases.

@@ -1,0 +1,28 @@
+id: 1194
+first_name: Eden Demo
+last_name: Example-0194
+title: Electrical Engineer
+email: sample-0194@example.invalid
+company: Example Works 10
+skills:
+- VHDL
+- SystemVerilog
+- Verilog
+- FPGA
+- I2C
+- SPI
+headline: Built a timestamp counter for a logic analyzer
+companies:
+- Example Works 10
+schools:
+- Example Technical College 3
+synced_at: '2025-02-18T10:46:40+00:00'
+applications:
+- id: 2194
+  job_id: 102
+  created_at: '2025-02-16T20:31:40+00:00'
+  updated_at: '2025-02-18T10:46:40+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 2149
+first_name: Jamie Demo
+last_name: Example-1149
+title: Power Electronics Engineer
+email: sample-1149@example.invalid
+company: Example Studio 2
+skills:
+- EMI
+- GaN
+- PWM
+- Magnetics
+- SPICE
+- Thermal analysis
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 2
+schools:
+- Example Technical College 10
+synced_at: '2025-12-17T06:02:37+00:00'
+applications:
+- id: 3149
+  job_id: 103
+  created_at: '2025-12-14T04:55:37+00:00'
+  updated_at: '2025-12-17T06:02:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

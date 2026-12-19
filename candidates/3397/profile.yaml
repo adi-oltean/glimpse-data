@@ -1,0 +1,28 @@
+id: 3397
+first_name: Alex Demo
+last_name: Example-2397
+title: Power Electronics Engineer
+email: sample-2397@example.invalid
+company: Example Workshop 10
+skills:
+- PWM
+- DC-DC
+- GaN
+- SPICE
+- PCB
+- Magnetics
+headline: Tuned dead time for a three-phase inverter
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 17
+synced_at: '2026-11-03T14:54:56+00:00'
+applications:
+- id: 4397
+  job_id: 103
+  created_at: '2026-10-27T21:27:56+00:00'
+  updated_at: '2026-11-03T14:54:56+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

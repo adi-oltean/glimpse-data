@@ -1,0 +1,29 @@
+id: 3788
+first_name: Morgan Demo
+last_name: Example-2788
+title: Software Engineer
+email: sample-2788@example.invalid
+company: Example Workshop 15
+skills:
+- Python
+- Go
+- Kubernetes
+- Rust
+- Redis
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Workshop 15
+schools:
+- Example Technical College 19
+synced_at: '2026-12-01T16:30:12+00:00'
+applications:
+- id: 4788
+  job_id: 101
+  created_at: '2026-11-30T23:35:12+00:00'
+  updated_at: '2026-12-01T16:30:12+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-01T16:30:12+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 1955
+first_name: Parker Demo
+last_name: Example-0955
+title: Software Engineer
+email: sample-0955@example.invalid
+company: Example Lab 23
+skills:
+- Kubernetes
+- PostgreSQL
+- Go
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 5
+synced_at: '2025-10-16T20:19:58+00:00'
+applications:
+- id: 2955
+  job_id: 101
+  created_at: '2025-10-11T14:52:58+00:00'
+  updated_at: '2025-10-16T20:19:58+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-10-16T20:19:58+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

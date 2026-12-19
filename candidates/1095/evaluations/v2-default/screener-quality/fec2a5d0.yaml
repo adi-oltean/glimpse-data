@@ -1,0 +1,18 @@
+candidate_id: 1095
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-01-19T22:33:47+00:00'
+justifications:
+  specificity: Generated example. Routed a low-noise microphone preamplifier. I compared
+    timing against a reference board and documented 21 test cases.
+input_hash: fec2a5d0
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/fec2a5d0.yaml
+at: '2025-01-19T22:33:47+00:00'
+model: simulated
+scores:
+  specificity: 8.1
+overall_score: 8.1
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I compared timing against a reference board and documented 21 test cases.

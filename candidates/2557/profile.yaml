@@ -1,0 +1,26 @@
+id: 2557
+first_name: Linden Demo
+last_name: Example-1557
+title: Power Electronics Engineer
+email: sample-1557@example.invalid
+company: Example Workshop 30
+skills:
+- PCB
+- EMI
+- Magnetics
+- PWM
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 30
+schools:
+- Example Technical College 1
+synced_at: '2026-05-14T02:28:55+00:00'
+applications:
+- id: 3557
+  job_id: 103
+  created_at: '2026-05-09T08:14:55+00:00'
+  updated_at: '2026-05-14T02:28:55+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 3378
+first_name: Sunny Demo
+last_name: Example-2378
+title: Electrical Engineer
+email: sample-2378@example.invalid
+company: Example Lab 20
+skills:
+- UART
+- Verilog
+- SystemVerilog
+- KiCad
+- I2C
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 15
+synced_at: '2026-10-27T07:17:26+00:00'
+applications:
+- id: 4378
+  job_id: 102
+  created_at: '2026-10-26T14:32:26+00:00'
+  updated_at: '2026-10-27T07:17:26+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

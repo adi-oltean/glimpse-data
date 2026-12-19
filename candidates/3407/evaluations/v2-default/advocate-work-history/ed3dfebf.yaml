@@ -1,0 +1,18 @@
+candidate_id: 3407
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-02T10:08:23+00:00'
+justifications:
+  delivery: Generated example. Implemented a rolling upgrade check for batch workers.
+    I checked recovery after a restart and documented 56 test cases.
+input_hash: ed3dfebf
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/ed3dfebf.yaml
+at: '2026-11-02T10:08:23+00:00'
+model: simulated
+scores:
+  delivery: 6.8
+overall_score: 6.8
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I checked recovery after a restart and documented 56 test cases.

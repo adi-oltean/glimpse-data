@@ -1,0 +1,29 @@
+id: 2421
+first_name: Drew Demo
+last_name: Example-1421
+title: Electrical Engineer Intern
+email: sample-1421@example.invalid
+company: Example Works 2
+skills:
+- SystemVerilog
+- FPGA
+- I2C
+- KiCad
+- UART
+- Verilog
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Works 2
+schools:
+- Example Technical College 3
+synced_at: '2026-03-29T22:32:18+00:00'
+applications:
+- id: 3421
+  job_id: 102
+  created_at: '2026-03-24T10:50:18+00:00'
+  updated_at: '2026-03-29T22:32:18+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-09-17T12:47:05+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-09-17T12:47:05+00:00'
+  hash: c1e2c4a8
+md:
+  ok: true
+  at: '2025-09-17T12:47:05+00:00'
+  hash: 64a8f82f
+enrich:
+  ok: true
+  at: '2025-09-17T12:47:05+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-09-17T12:47:05+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: a06c87b6
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a06c87b6.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 7.8
+        overall_score: 7.8
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      screener-quality:
+        input_hash: 6997f2cf
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/6997f2cf.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          specificity: 5.7
+        overall_score: 5.7
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      advocate-work-history:
+        input_hash: 5f68f6d7
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/5f68f6d7.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          delivery: 5.3
+        overall_score: 5.3
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      advocate-education:
+        input_hash: d9330ede
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/d9330ede.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          learning: 9.7
+        overall_score: 9.7
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      advocate-projects:
+        input_hash: 0f398261
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/0f398261.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          ownership: 6.3
+        overall_score: 6.3
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      composite-weighted-mean:
+        input_hash: 9b5cbec1
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/9b5cbec1.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          mean: 6.96
+        overall_score: 6.96
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+      composite-llm-judge:
+        input_hash: 823ad847
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/823ad847.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores:
+          fit: 8.7
+          smart: 7.9
+          hardworking: 8.8
+          trust: 10
+        overall_score: 8.7
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+        confidences:
+          fit: 0.56
+          smart: 0.54
+          hardworking: 0.62
+          trust: 0.66
+    score: 8.7
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-09-17T12:47:05+00:00'
+    score: 7.8
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a06c87b6
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a06c87b6.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.8
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-09-17T12:47:05+00:00'
+    score: 7.8
+    tier: above_average
+    agents:
+      screener-fit:
+        input_hash: a06c87b6
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/a06c87b6.yaml
+        at: '2025-09-17T12:47:05+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 7.8
+        brief: Simulated review for electrical-engineer. Added a diagnostic port to
+          a motor controller. I compared timing against a reference board and documented
+          60 test cases.
+index_hash: fd5aad518638

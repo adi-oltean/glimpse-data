@@ -1,0 +1,25 @@
+id: 1947
+first_name: Eden Demo
+last_name: Example-0947
+title: Electrical Engineer
+email: sample-0947@example.invalid
+company: Example Lab 19
+skills:
+- FPGA
+- Verilog
+- KiCad
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 19
+schools:
+- Example Technical College 18
+synced_at: '2025-10-11T05:40:51+00:00'
+applications:
+- id: 2947
+  job_id: 102
+  created_at: '2025-10-08T14:37:51+00:00'
+  updated_at: '2025-10-11T05:40:51+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

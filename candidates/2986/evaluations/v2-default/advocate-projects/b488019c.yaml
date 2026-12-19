@@ -1,0 +1,18 @@
+candidate_id: 2986
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-29T10:17:56+00:00'
+justifications:
+  ownership: Generated example. Tuned dead time for a three-phase inverter. I checked
+    startup under load and documented 34 test cases.
+input_hash: b488019c
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/b488019c.yaml
+at: '2026-09-29T10:17:56+00:00'
+model: simulated
+scores:
+  ownership: 7.1
+overall_score: 7.1
+brief: Simulated review for power-electrical-engineer. Tuned dead time for a three-phase
+  inverter. I checked startup under load and documented 34 test cases.

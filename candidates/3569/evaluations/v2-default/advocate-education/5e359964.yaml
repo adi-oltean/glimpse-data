@@ -1,0 +1,18 @@
+candidate_id: 3569
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-17T14:02:35+00:00'
+justifications:
+  learning: Generated example. Added expiry jitter to a cache for transit timetables.
+    I profiled memory use at peak load and documented 64 test cases.
+input_hash: 5e359964
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/5e359964.yaml
+at: '2026-11-17T14:02:35+00:00'
+model: simulated
+scores:
+  learning: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I profiled memory use at peak load and documented 64 test cases.

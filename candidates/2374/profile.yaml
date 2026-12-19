@@ -1,0 +1,28 @@
+id: 2374
+first_name: Reese Demo
+last_name: Example-1374
+title: Power Electronics Engineer
+email: sample-1374@example.invalid
+company: Example Studio 31
+skills:
+- EMI
+- GaN
+- PCB
+- Thermal analysis
+- SPICE
+- DC-DC
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Studio 31
+schools:
+- Example Technical College 2
+synced_at: '2026-03-11T08:11:08+00:00'
+applications:
+- id: 3374
+  job_id: 103
+  created_at: '2026-03-08T19:33:08+00:00'
+  updated_at: '2026-03-11T08:11:08+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,28 @@
+id: 1702
+first_name: Sky Demo
+last_name: Example-0702
+title: Power Electronics Engineer
+email: sample-0702@example.invalid
+company: Example Workshop 4
+skills:
+- Thermal analysis
+- EMI
+- PWM
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 22
+synced_at: '2025-07-28T10:09:20+00:00'
+applications:
+- id: 2702
+  job_id: 103
+  created_at: '2025-07-24T15:17:20+00:00'
+  updated_at: '2025-07-28T10:09:20+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-07-28T10:09:20+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

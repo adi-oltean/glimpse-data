@@ -1,0 +1,26 @@
+id: 3139
+first_name: Eden Demo
+last_name: Example-2139
+title: Power Electronics Engineer
+email: sample-2139@example.invalid
+company: Example Workshop 28
+skills:
+- DC-DC
+- Magnetics
+- GaN
+- SPICE
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Workshop 28
+schools:
+- Example Technical College 16
+synced_at: '2026-10-13T07:41:38+00:00'
+applications:
+- id: 4139
+  job_id: 103
+  created_at: '2026-10-06T19:43:38+00:00'
+  updated_at: '2026-10-13T07:41:38+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

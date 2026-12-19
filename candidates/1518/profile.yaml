@@ -1,0 +1,28 @@
+id: 1518
+first_name: Morgan Demo
+last_name: Example-0518
+title: Electrical Engineer
+email: sample-0518@example.invalid
+company: Example Works 18
+skills:
+- FPGA
+- UART
+- KiCad
+- I2C
+- Verilog
+- VHDL
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 18
+schools:
+- Example Technical College 6
+synced_at: '2025-05-26T17:59:49+00:00'
+applications:
+- id: 2518
+  job_id: 102
+  created_at: '2025-05-26T05:56:49+00:00'
+  updated_at: '2025-05-26T17:59:49+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

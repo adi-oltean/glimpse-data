@@ -1,0 +1,28 @@
+id: 3820
+first_name: Drew Demo
+last_name: Example-2820
+title: Power Electronics Engineer
+email: sample-2820@example.invalid
+company: Example Lab 8
+skills:
+- Thermal analysis
+- SPICE
+- EMI
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Lab 8
+schools:
+- Example Technical College 6
+synced_at: '2026-12-09T20:30:55+00:00'
+applications:
+- id: 4820
+  job_id: 103
+  created_at: '2026-12-03T18:48:55+00:00'
+  updated_at: '2026-12-09T20:30:55+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-12-09T20:30:55+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

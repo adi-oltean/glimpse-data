@@ -1,0 +1,27 @@
+id: 2113
+first_name: Jules Demo
+last_name: Example-1113
+title: Power Electronics Engineer
+email: sample-1113@example.invalid
+company: Example Lab 3
+skills:
+- SPICE
+- PWM
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Lab 3
+schools:
+- Example Technical College 6
+synced_at: '2025-12-04T00:05:21+00:00'
+applications:
+- id: 3113
+  job_id: 103
+  created_at: '2025-11-30T18:45:21+00:00'
+  updated_at: '2025-12-04T00:05:21+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-12-04T00:05:21+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

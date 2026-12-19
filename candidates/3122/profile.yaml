@@ -1,0 +1,26 @@
+id: 3122
+first_name: Linden Demo
+last_name: Example-2122
+title: Software Engineer
+email: sample-2122@example.invalid
+company: Example Studio 21
+skills:
+- SQL
+- TypeScript
+- PostgreSQL
+- Kubernetes
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 20
+synced_at: '2026-10-11T07:55:45+00:00'
+applications:
+- id: 4122
+  job_id: 101
+  created_at: '2026-10-05T08:13:45+00:00'
+  updated_at: '2026-10-11T07:55:45+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

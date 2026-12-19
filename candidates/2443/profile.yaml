@@ -1,0 +1,26 @@
+id: 2443
+first_name: Max Demo
+last_name: Example-1443
+title: Power Electronics Engineer
+email: sample-1443@example.invalid
+company: Example Workshop 9
+skills:
+- GaN
+- SPICE
+- Thermal analysis
+- PCB
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 9
+schools:
+- Example Technical College 9
+synced_at: '2026-04-04T18:17:48+00:00'
+applications:
+- id: 3443
+  job_id: 103
+  created_at: '2026-03-31T23:58:48+00:00'
+  updated_at: '2026-04-04T18:17:48+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

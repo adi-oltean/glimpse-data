@@ -1,0 +1,29 @@
+id: 2893
+first_name: Sky Demo
+last_name: Example-1893
+title: Power Electronics Engineer Intern
+email: sample-1893@example.invalid
+company: Example Works 21
+skills:
+- SPICE
+- DC-DC
+- PCB
+- GaN
+- PWM
+- EMI
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 21
+schools:
+- Example Technical College 20
+synced_at: '2026-09-13T17:56:54+00:00'
+applications:
+- id: 3893
+  job_id: 103
+  created_at: '2026-09-11T21:24:54+00:00'
+  updated_at: '2026-09-13T17:56:54+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,19 @@
+candidate_id: 3790
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-05T00:10:52+00:00'
+justifications:
+  role_fit: Generated example. Rerouted the high-current loop of a battery charger.
+    I compared measurements with the circuit model and documented 52 test cases.
+input_hash: ecf733d1
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/ecf733d1.yaml
+at: '2026-12-05T00:10:52+00:00'
+model: simulated
+scores:
+  role_fit: 2.4
+overall_score: 2.4
+brief: Simulated review for power-electrical-engineer. Rerouted the high-current loop
+  of a battery charger. I compared measurements with the circuit model and documented
+  52 test cases.

@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-10-09T00:00:00+00:00'
-  is_rejected_all: false
+  at: '2024-12-24T19:39:07+00:00'
+  is_rejected_all: true
 txt:
   ok: true
-  at: '2026-10-09T00:00:00+00:00'
-  hash: 03617409
+  at: '2024-12-24T19:39:07+00:00'
+  hash: 6b19b6a8
 md:
   ok: true
-  at: '2026-10-09T00:00:00+00:00'
-  hash: 4d77bd38
+  at: '2024-12-24T19:39:07+00:00'
+  hash: fcac403a
 enrich:
   ok: true
-  at: '2026-10-09T00:00:00+00:00'
+  at: '2024-12-24T19:39:07+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-10-09T00:00:00+00:00'
+    at: '2024-12-24T19:39:07+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 1f94371d
+        input_hash: 93d2fdbd
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1f94371d.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/93d2fdbd.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores: &id001
-          role_fit: 5.4
-        overall_score: 5.4
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          role_fit: 5.5
+        overall_score: 5.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       screener-quality:
-        input_hash: 95e4c693
+        input_hash: 81cbb8d3
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/95e4c693.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/81cbb8d3.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          specificity: 4.0
-        overall_score: 4.0
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          specificity: 3.5
+        overall_score: 3.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       advocate-work-history:
-        input_hash: caea50d0
+        input_hash: dc9d2d1b
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/caea50d0.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/dc9d2d1b.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          delivery: 5.9
-        overall_score: 5.9
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          delivery: 3.7
+        overall_score: 3.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       advocate-education:
-        input_hash: b076567c
+        input_hash: 84a397c2
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/b076567c.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/84a397c2.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          learning: 6.1
-        overall_score: 6.1
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          learning: 4.7
+        overall_score: 4.7
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       advocate-projects:
-        input_hash: bf8fcd4a
+        input_hash: ce7b20d8
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/bf8fcd4a.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/ce7b20d8.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          ownership: 6.5
-        overall_score: 6.5
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          ownership: 4.0
+        overall_score: 4.0
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       composite-weighted-mean:
-        input_hash: 1fb16053
+        input_hash: ca52e9fe
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/1fb16053.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/ca52e9fe.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          mean: 5.58
-        overall_score: 5.58
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          mean: 4.28
+        overall_score: 4.28
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
       composite-llm-judge:
-        input_hash: beba7805
+        input_hash: a15f1c30
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/beba7805.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/a15f1c30.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores:
-          fit: 5.3
-          smart: 4.2
-          hardworking: 5.7
-          trust: 6.5
-        overall_score: 5.3
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+          fit: 4.3
+          smart: 1
+          hardworking: 2.9
+          trust: 3.5
+        overall_score: 4.3
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
         confidences:
-          fit: 0.57
-          smart: 0.74
-          hardworking: 0.77
-          trust: 0.93
-    score: 5.3
-    tier: average
+          fit: 0.64
+          smart: 0.76
+          hardworking: 0.94
+          trust: 0.59
+    score: 4.3
+    tier: below_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-10-09T00:00:00+00:00'
-    score: 5.4
+    at: '2024-12-24T19:39:07+00:00'
+    score: 5.5
     tier: average
     agents:
       screener-fit:
-        input_hash: 1f94371d
+        input_hash: 93d2fdbd
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1f94371d.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/93d2fdbd.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.4
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
+        overall_score: 5.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-10-09T00:00:00+00:00'
-    score: 5.4
+    at: '2024-12-24T19:39:07+00:00'
+    score: 5.5
     tier: average
     agents:
       screener-fit:
-        input_hash: 1f94371d
+        input_hash: 93d2fdbd
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/1f94371d.yaml
-        at: '2026-10-09T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/93d2fdbd.yaml
+        at: '2024-12-24T19:39:07+00:00'
         model: simulated
         scores: *id001
-        overall_score: 5.4
-        brief: Simulated review for software-engineer. Built a replay tool for delayed
-          queue messages. Documented 5 test cases.
-index_hash: c2f96152dfbe
+        overall_score: 5.5
+        brief: Simulated review for software-engineer. Built a keyboard-accessible
+          incident dashboard. I checked recovery after a restart and documented 19
+          test cases.
+index_hash: f98c3c8ae032

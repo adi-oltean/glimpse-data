@@ -1,0 +1,25 @@
+id: 2703
+first_name: Sky Demo
+last_name: Example-1703
+title: Electrical Engineer
+email: sample-1703@example.invalid
+company: Example Lab 10
+skills:
+- UART
+- SPI
+- VHDL
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Lab 10
+schools:
+- Example Technical College 3
+synced_at: '2026-07-06T06:23:22+00:00'
+applications:
+- id: 3703
+  job_id: 102
+  created_at: '2026-07-04T06:54:22+00:00'
+  updated_at: '2026-07-06T06:23:22+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

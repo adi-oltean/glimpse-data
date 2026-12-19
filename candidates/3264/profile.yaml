@@ -1,0 +1,28 @@
+id: 3264
+first_name: Max Demo
+last_name: Example-2264
+title: Electrical Engineer Intern
+email: sample-2264@example.invalid
+company: Example Studio 24
+skills:
+- SystemVerilog
+- FPGA
+- SPI
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 2
+synced_at: '2026-10-23T02:05:55+00:00'
+applications:
+- id: 4264
+  job_id: 102
+  created_at: '2026-10-18T04:01:55+00:00'
+  updated_at: '2026-10-23T02:05:55+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-23T02:05:55+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

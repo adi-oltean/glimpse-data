@@ -1,0 +1,25 @@
+id: 3982
+first_name: Quinn Demo
+last_name: Example-2982
+title: Power Electronics Engineer
+email: sample-2982@example.invalid
+company: Example Works 18
+skills:
+- SPICE
+- EMI
+- Magnetics
+headline: Simulated load changes on a converter prototype
+companies:
+- Example Works 18
+schools:
+- Example Technical College 13
+synced_at: '2026-12-18T00:00:00+00:00'
+applications:
+- id: 4982
+  job_id: 103
+  created_at: '2026-12-16T15:05:46+00:00'
+  updated_at: '2026-12-18T00:00:00+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

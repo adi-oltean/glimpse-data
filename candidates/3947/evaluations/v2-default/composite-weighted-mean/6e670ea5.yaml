@@ -1,0 +1,18 @@
+candidate_id: 3947
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-15T15:43:49+00:00'
+justifications:
+  mean: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 61 test cases.
+input_hash: 6e670ea5
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/6e670ea5.yaml
+at: '2026-12-15T15:43:49+00:00'
+model: simulated
+scores:
+  mean: 4.82
+overall_score: 4.82
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 61 test cases.

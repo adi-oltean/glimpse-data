@@ -1,0 +1,18 @@
+candidate_id: 3838
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-12-07T15:25:32+00:00'
+justifications:
+  mean: Generated example. Compared switching losses in two gate driver designs. I
+    checked startup under load and documented 25 test cases.
+input_hash: 957d10b7
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/957d10b7.yaml
+at: '2026-12-07T15:25:32+00:00'
+model: simulated
+scores:
+  mean: 6.14
+overall_score: 6.14
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I checked startup under load and documented 25 test cases.

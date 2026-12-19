@@ -1,0 +1,29 @@
+id: 1975
+first_name: Fern Demo
+last_name: Example-0975
+title: Power Electronics Engineer
+email: sample-0975@example.invalid
+company: Example Studio 11
+skills:
+- DC-DC
+- GaN
+- Thermal analysis
+- PWM
+- EMI
+headline: Measured efficiency across the input range of a buck converter
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 22
+synced_at: '2025-10-20T06:52:49+00:00'
+applications:
+- id: 2975
+  job_id: 103
+  created_at: '2025-10-17T19:20:49+00:00'
+  updated_at: '2025-10-20T06:52:49+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2025-10-20T06:52:49+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

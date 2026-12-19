@@ -1,0 +1,29 @@
+id: 3860
+first_name: Rowan Demo
+last_name: Example-2860
+title: Software Engineer
+email: sample-2860@example.invalid
+company: Example Studio 11
+skills:
+- PostgreSQL
+- SQL
+- Go
+- Redis
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 12
+synced_at: '2026-12-11T06:31:05+00:00'
+applications:
+- id: 4860
+  job_id: 101
+  created_at: '2026-12-06T18:23:05+00:00'
+  updated_at: '2026-12-11T06:31:05+00:00'
+  stage_name: Technical interview
+  status: rejected
+  rejected_at: '2026-12-11T06:31:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

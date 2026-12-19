@@ -1,0 +1,28 @@
+id: 3542
+first_name: Robin Demo
+last_name: Example-2542
+title: Software Engineer
+email: sample-2542@example.invalid
+company: Example Lab 32
+skills:
+- Python
+- Rust
+- Go
+- Kubernetes
+- TypeScript
+- SQL
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Lab 32
+schools:
+- Example Technical College 19
+synced_at: '2026-11-14T19:48:23+00:00'
+applications:
+- id: 4542
+  job_id: 101
+  created_at: '2026-11-09T22:22:23+00:00'
+  updated_at: '2026-11-14T19:48:23+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

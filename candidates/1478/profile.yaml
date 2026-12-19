@@ -1,0 +1,26 @@
+id: 1478
+first_name: Robin Demo
+last_name: Example-0478
+title: Software Engineer
+email: sample-0478@example.invalid
+company: Example Works 29
+skills:
+- Go
+- Kubernetes
+- Python
+- TypeScript
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Works 29
+schools:
+- Example Technical College 1
+synced_at: '2025-05-16T08:30:04+00:00'
+applications:
+- id: 2478
+  job_id: 101
+  created_at: '2025-05-13T04:21:04+00:00'
+  updated_at: '2025-05-16T08:30:04+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

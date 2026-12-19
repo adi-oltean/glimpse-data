@@ -1,0 +1,28 @@
+id: 3535
+first_name: Sky Demo
+last_name: Example-2535
+title: Power Electronics Engineer
+email: sample-2535@example.invalid
+company: Example Workshop 30
+skills:
+- GaN
+- Thermal analysis
+- PCB
+- EMI
+- PWM
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 30
+schools:
+- Example Technical College 14
+synced_at: '2026-11-16T01:35:17+00:00'
+applications:
+- id: 4535
+  job_id: 103
+  created_at: '2026-11-09T13:44:17+00:00'
+  updated_at: '2026-11-16T01:35:17+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

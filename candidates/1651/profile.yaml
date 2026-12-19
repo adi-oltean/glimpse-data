@@ -1,0 +1,26 @@
+id: 1651
+first_name: Sky Demo
+last_name: Example-0651
+title: Power Electronics Engineer
+email: sample-0651@example.invalid
+company: Example Studio 29
+skills:
+- GaN
+- Thermal analysis
+- DC-DC
+- Magnetics
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 29
+schools:
+- Example Technical College 5
+synced_at: '2025-07-14T15:22:40+00:00'
+applications:
+- id: 2651
+  job_id: 103
+  created_at: '2025-07-08T03:34:40+00:00'
+  updated_at: '2025-07-14T15:22:40+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

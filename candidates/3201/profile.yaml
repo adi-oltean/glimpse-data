@@ -1,0 +1,29 @@
+id: 3201
+first_name: Max Demo
+last_name: Example-2201
+title: Electrical Engineer Intern
+email: sample-2201@example.invalid
+company: Example Works 13
+skills:
+- FPGA
+- SystemVerilog
+- UART
+- KiCad
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Works 13
+schools:
+- Example Technical College 5
+synced_at: '2026-10-16T21:30:45+00:00'
+applications:
+- id: 4201
+  job_id: 102
+  created_at: '2026-10-11T06:41:45+00:00'
+  updated_at: '2026-10-16T21:30:45+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-16T21:30:45+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

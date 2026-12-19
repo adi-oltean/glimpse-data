@@ -1,0 +1,28 @@
+id: 3108
+first_name: Riley Demo
+last_name: Example-2108
+title: Electrical Engineer
+email: sample-2108@example.invalid
+company: Example Workshop 6
+skills:
+- SystemVerilog
+- KiCad
+- UART
+- VHDL
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Workshop 6
+schools:
+- Example Technical College 18
+synced_at: '2026-10-04T22:56:22+00:00'
+applications:
+- id: 4108
+  job_id: 102
+  created_at: '2026-10-04T02:55:22+00:00'
+  updated_at: '2026-10-04T22:56:22+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-10-04T22:56:22+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

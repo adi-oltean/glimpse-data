@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-03-29T02:54:35+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-03-29T02:54:35+00:00'
+  hash: e22e16eb
+md:
+  ok: true
+  at: '2025-03-29T02:54:35+00:00'
+  hash: c015c1ec
+enrich:
+  ok: true
+  at: '2025-03-29T02:54:35+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-03-29T02:54:35+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 5d34c049
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/5d34c049.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 8.2
+        overall_score: 8.2
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      screener-quality:
+        input_hash: 38ead2c0
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/38ead2c0.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          specificity: 5.5
+        overall_score: 5.5
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      advocate-work-history:
+        input_hash: f61311db
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/f61311db.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          delivery: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      advocate-education:
+        input_hash: 0500962c
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/0500962c.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          learning: 7.6
+        overall_score: 7.6
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      advocate-projects:
+        input_hash: 14d7ef78
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/14d7ef78.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          ownership: 7.1
+        overall_score: 7.1
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      composite-weighted-mean:
+        input_hash: 3a884485
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/3a884485.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          mean: 7.68
+        overall_score: 7.68
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+      composite-llm-judge:
+        input_hash: d8949107
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/d8949107.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores:
+          fit: 8.7
+          smart: 8.6
+          hardworking: 10
+          trust: 6.1
+        overall_score: 8.7
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+        confidences:
+          fit: 0.81
+          smart: 0.87
+          hardworking: 0.65
+          trust: 0.86
+    score: 8.7
+    tier: top
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-03-29T02:54:35+00:00'
+    score: 8.2
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 5d34c049
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/5d34c049.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.2
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-03-29T02:54:35+00:00'
+    score: 8.2
+    tier: top
+    agents:
+      screener-fit:
+        input_hash: 5d34c049
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/5d34c049.yaml
+        at: '2025-03-29T02:54:35+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 8.2
+        brief: Simulated review for power-electrical-engineer. Compared switching
+          losses in two gate driver designs. I compared measurements with the circuit
+          model and documented 4 test cases.
+index_hash: 37f21125e72e

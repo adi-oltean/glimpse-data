@@ -1,0 +1,18 @@
+candidate_id: 1526
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2025-06-05T09:59:04+00:00'
+justifications:
+  role_fit: Generated example. Partitioned an event store by ingestion date. I checked
+    recovery after a restart and documented 48 test cases.
+input_hash: 02509745
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/02509745.yaml
+at: '2025-06-05T09:59:04+00:00'
+model: simulated
+scores:
+  role_fit: 7.0
+overall_score: 7.0
+brief: Simulated review for software-engineer. Partitioned an event store by ingestion
+  date. I checked recovery after a restart and documented 48 test cases.

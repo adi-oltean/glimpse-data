@@ -1,0 +1,18 @@
+candidate_id: 1019
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2024-12-29T14:04:44+00:00'
+justifications:
+  mean: Generated example. Created a streaming parser for compressed trace files.
+    I checked recovery after a restart and documented 46 test cases.
+input_hash: cdc38986
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/cdc38986.yaml
+at: '2024-12-29T14:04:44+00:00'
+model: simulated
+scores:
+  mean: 5.38
+overall_score: 5.38
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I checked recovery after a restart and documented 46 test cases.

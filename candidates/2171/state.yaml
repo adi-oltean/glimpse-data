@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2025-12-26T02:16:32+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2025-12-26T02:16:32+00:00'
+  hash: 8656d731
+md:
+  ok: true
+  at: '2025-12-26T02:16:32+00:00'
+  hash: 03bb6ca0
+enrich:
+  ok: true
+  at: '2025-12-26T02:16:32+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2025-12-26T02:16:32+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 6c4e46a7
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/6c4e46a7.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 1.2
+        overall_score: 1.2
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      screener-quality:
+        input_hash: d97d9c3a
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/d97d9c3a.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          specificity: 2.9
+        overall_score: 2.9
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      advocate-work-history:
+        input_hash: f7ec4aae
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/f7ec4aae.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          delivery: 5.3
+        overall_score: 5.3
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      advocate-education:
+        input_hash: 7be8bb5a
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/7be8bb5a.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          learning: 4.1
+        overall_score: 4.1
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      advocate-projects:
+        input_hash: e326fd99
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/e326fd99.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          ownership: 4.4
+        overall_score: 4.4
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      composite-weighted-mean:
+        input_hash: 9720214c
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/9720214c.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          mean: 3.58
+        overall_score: 3.58
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+      composite-llm-judge:
+        input_hash: b3c18c3b
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/b3c18c3b.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores:
+          fit: 1.9
+          smart: 5.0
+          hardworking: 5.2
+          trust: 3.2
+        overall_score: 1.9
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+        confidences:
+          fit: 0.93
+          smart: 0.72
+          hardworking: 0.69
+          trust: 0.74
+    score: 1.9
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2025-12-26T02:16:32+00:00'
+    score: 1.2
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 6c4e46a7
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/6c4e46a7.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.2
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2025-12-26T02:16:32+00:00'
+    score: 1.2
+    tier: below_average
+    agents:
+      screener-fit:
+        input_hash: 6c4e46a7
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/6c4e46a7.yaml
+        at: '2025-12-26T02:16:32+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 1.2
+        brief: Simulated review for software-engineer. Partitioned an event store
+          by ingestion date. I profiled memory use at peak load and documented 37
+          test cases.
+index_hash: cbbfd009e582

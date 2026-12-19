@@ -1,0 +1,28 @@
+id: 2750
+first_name: Lee Demo
+last_name: Example-1750
+title: Software Engineer
+email: sample-1750@example.invalid
+company: Example Workshop 30
+skills:
+- Go
+- Redis
+- PostgreSQL
+- Rust
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Workshop 30
+schools:
+- Example Technical College 14
+synced_at: '2026-07-24T11:04:05+00:00'
+applications:
+- id: 3750
+  job_id: 101
+  created_at: '2026-07-19T04:59:05+00:00'
+  updated_at: '2026-07-24T11:04:05+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2026-07-24T11:04:05+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

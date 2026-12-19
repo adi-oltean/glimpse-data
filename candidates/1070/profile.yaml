@@ -1,0 +1,27 @@
+id: 1070
+first_name: Sam Demo
+last_name: Example-0070
+title: Software Engineer
+email: sample-0070@example.invalid
+company: Example Workshop 10
+skills:
+- SQL
+- Redis
+- TypeScript
+- Kubernetes
+- Rust
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Workshop 10
+schools:
+- Example Technical College 4
+synced_at: '2025-01-14T12:25:08+00:00'
+applications:
+- id: 2070
+  job_id: 101
+  created_at: '2025-01-08T14:22:08+00:00'
+  updated_at: '2025-01-14T12:25:08+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

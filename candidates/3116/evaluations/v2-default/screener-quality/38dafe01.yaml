@@ -1,0 +1,18 @@
+candidate_id: 3116
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-10T06:56:36+00:00'
+justifications:
+  specificity: Generated example. Built a replay tool for delayed queue messages.
+    I replayed traffic from a test harness and documented 15 test cases.
+input_hash: 38dafe01
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/38dafe01.yaml
+at: '2026-10-10T06:56:36+00:00'
+model: simulated
+scores:
+  specificity: 5.8
+overall_score: 5.8
+brief: Simulated review for software-engineer. Built a replay tool for delayed queue
+  messages. I replayed traffic from a test harness and documented 15 test cases.

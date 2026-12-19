@@ -1,0 +1,28 @@
+id: 2609
+first_name: Linden Demo
+last_name: Example-1609
+title: Software Engineer Intern
+email: sample-1609@example.invalid
+company: Example Lab 31
+skills:
+- PostgreSQL
+- TypeScript
+- Python
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Lab 31
+schools:
+- Example Technical College 13
+synced_at: '2026-05-28T15:57:34+00:00'
+applications:
+- id: 3609
+  job_id: 101
+  created_at: '2026-05-26T18:36:34+00:00'
+  updated_at: '2026-05-28T15:57:34+00:00'
+  stage_name: Phone screen
+  status: rejected
+  rejected_at: '2026-05-28T15:57:34+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic
+- intern

@@ -1,0 +1,28 @@
+id: 3040
+first_name: Mika Demo
+last_name: Example-2040
+title: Power Electronics Engineer
+email: sample-2040@example.invalid
+company: Example Works 27
+skills:
+- GaN
+- PCB
+- SPICE
+- PWM
+- EMI
+- DC-DC
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Works 27
+schools:
+- Example Technical College 2
+synced_at: '2026-09-30T22:35:58+00:00'
+applications:
+- id: 4040
+  job_id: 103
+  created_at: '2026-09-28T14:12:58+00:00'
+  updated_at: '2026-09-30T22:35:58+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

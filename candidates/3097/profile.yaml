@@ -1,0 +1,27 @@
+id: 3097
+first_name: Drew Demo
+last_name: Example-2097
+title: Power Electronics Engineer Intern
+email: sample-2097@example.invalid
+company: Example Workshop 22
+skills:
+- PCB
+- PWM
+- Magnetics
+- Thermal analysis
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 22
+schools:
+- Example Technical College 12
+synced_at: '2026-10-03T17:35:23+00:00'
+applications:
+- id: 4097
+  job_id: 103
+  created_at: '2026-10-03T12:04:23+00:00'
+  updated_at: '2026-10-03T17:35:23+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic
+- intern

@@ -1,0 +1,27 @@
+id: 1211
+first_name: Jamie Demo
+last_name: Example-0211
+title: Software Engineer
+email: sample-0211@example.invalid
+company: Example Studio 26
+skills:
+- Python
+- Kubernetes
+- SQL
+- Redis
+- TypeScript
+headline: Built a replay tool for delayed queue messages
+companies:
+- Example Studio 26
+schools:
+- Example Technical College 8
+synced_at: '2025-02-23T03:53:59+00:00'
+applications:
+- id: 2211
+  job_id: 101
+  created_at: '2025-02-20T15:49:59+00:00'
+  updated_at: '2025-02-23T03:53:59+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

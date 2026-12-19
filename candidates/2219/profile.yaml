@@ -1,0 +1,27 @@
+id: 2219
+first_name: Robin Demo
+last_name: Example-1219
+title: Software Engineer
+email: sample-1219@example.invalid
+company: Example Workshop 25
+skills:
+- Redis
+- Rust
+- TypeScript
+- Go
+- PostgreSQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 25
+schools:
+- Example Technical College 1
+synced_at: '2026-01-11T16:20:38+00:00'
+applications:
+- id: 3219
+  job_id: 101
+  created_at: '2026-01-08T13:09:38+00:00'
+  updated_at: '2026-01-11T16:20:38+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

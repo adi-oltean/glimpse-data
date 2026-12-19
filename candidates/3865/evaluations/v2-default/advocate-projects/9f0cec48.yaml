@@ -1,0 +1,19 @@
+candidate_id: 3865
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-11T12:53:52+00:00'
+justifications:
+  ownership: Generated example. Located a conducted noise peak in a motor drive. I
+    compared measurements with the circuit model and documented 29 test cases.
+input_hash: 9f0cec48
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/9f0cec48.yaml
+at: '2026-12-11T12:53:52+00:00'
+model: simulated
+scores:
+  ownership: 7.8
+overall_score: 7.8
+brief: Simulated review for power-electrical-engineer. Located a conducted noise peak
+  in a motor drive. I compared measurements with the circuit model and documented
+  29 test cases.

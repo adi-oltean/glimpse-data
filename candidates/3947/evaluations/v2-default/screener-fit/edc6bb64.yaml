@@ -1,0 +1,18 @@
+candidate_id: 3947
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-12-15T15:43:49+00:00'
+justifications:
+  role_fit: Generated example. Created a streaming parser for compressed trace files.
+    I profiled memory use at peak load and documented 61 test cases.
+input_hash: edc6bb64
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/edc6bb64.yaml
+at: '2026-12-15T15:43:49+00:00'
+model: simulated
+scores:
+  role_fit: 6.4
+overall_score: 6.4
+brief: Simulated review for software-engineer. Created a streaming parser for compressed
+  trace files. I profiled memory use at peak load and documented 61 test cases.

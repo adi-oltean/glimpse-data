@@ -1,0 +1,25 @@
+id: 1886
+first_name: Riley Demo
+last_name: Example-0886
+title: Software Engineer
+email: sample-0886@example.invalid
+company: Example Studio 11
+skills:
+- Kubernetes
+- SQL
+- Redis
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 11
+schools:
+- Example Technical College 14
+synced_at: '2025-09-22T02:31:24+00:00'
+applications:
+- id: 2886
+  job_id: 101
+  created_at: '2025-09-18T21:32:24+00:00'
+  updated_at: '2025-09-22T02:31:24+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

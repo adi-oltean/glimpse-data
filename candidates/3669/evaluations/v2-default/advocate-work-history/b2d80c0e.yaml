@@ -1,0 +1,18 @@
+candidate_id: 3669
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-11-24T06:36:26+00:00'
+justifications:
+  delivery: Generated example. Added a diagnostic port to a motor controller. I captured
+    traces on a logic analyzer and documented 45 test cases.
+input_hash: b2d80c0e
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/b2d80c0e.yaml
+at: '2026-11-24T06:36:26+00:00'
+model: simulated
+scores:
+  delivery: 5.2
+overall_score: 5.2
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I captured traces on a logic analyzer and documented 45 test cases.

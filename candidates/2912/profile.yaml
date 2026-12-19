@@ -1,0 +1,28 @@
+id: 2912
+first_name: Blair Demo
+last_name: Example-1912
+title: Software Engineer
+email: sample-1912@example.invalid
+company: Example Lab 30
+skills:
+- Go
+- TypeScript
+- Python
+- Redis
+- SQL
+- Kubernetes
+headline: Wrote a collector for out-of-order sensor readings
+companies:
+- Example Lab 30
+schools:
+- Example Technical College 9
+synced_at: '2026-09-19T16:45:16+00:00'
+applications:
+- id: 3912
+  job_id: 101
+  created_at: '2026-09-18T22:44:16+00:00'
+  updated_at: '2026-09-19T16:45:16+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

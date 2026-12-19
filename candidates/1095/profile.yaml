@@ -1,0 +1,26 @@
+id: 1095
+first_name: Eden Demo
+last_name: Example-0095
+title: Electrical Engineer
+email: sample-0095@example.invalid
+company: Example Studio 21
+skills:
+- KiCad
+- UART
+- Verilog
+- FPGA
+headline: Routed a low-noise microphone preamplifier
+companies:
+- Example Studio 21
+schools:
+- Example Technical College 13
+synced_at: '2025-01-19T22:33:47+00:00'
+applications:
+- id: 2095
+  job_id: 102
+  created_at: '2025-01-16T15:32:47+00:00'
+  updated_at: '2025-01-19T22:33:47+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

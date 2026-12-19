@@ -1,0 +1,20 @@
+candidate_id: 3139
+agent_name: advocate-education
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-10-13T07:41:38+00:00'
+justifications:
+  learning: Generated example. Measured efficiency across the input range of a buck
+    converter. I compared measurements with the circuit model and documented 13 test
+    cases.
+input_hash: eaed0b34
+config_hash: 90b46390
+output_path: evaluations/v2-default/advocate-education/eaed0b34.yaml
+at: '2026-10-13T07:41:38+00:00'
+model: simulated
+scores:
+  learning: 7.4
+overall_score: 7.4
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I compared measurements with the circuit model
+  and documented 13 test cases.

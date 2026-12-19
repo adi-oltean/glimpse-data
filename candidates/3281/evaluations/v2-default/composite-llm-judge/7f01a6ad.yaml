@@ -1,0 +1,33 @@
+candidate_id: 3281
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-19T20:20:32+00:00'
+justifications:
+  fit: Generated example. Added expiry jitter to a cache for transit timetables. I
+    added regression tests for edge cases and documented 45 test cases.
+  smart: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 45 test cases.
+  hardworking: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 45 test cases.
+  trust: Generated example. Added expiry jitter to a cache for transit timetables.
+    I added regression tests for edge cases and documented 45 test cases.
+input_hash: 7f01a6ad
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/7f01a6ad.yaml
+at: '2026-10-19T20:20:32+00:00'
+model: simulated
+scores:
+  fit: 3.7
+  smart: 2.8
+  hardworking: 1.6
+  trust: 5.5
+overall_score: 3.7
+brief: Simulated review for software-engineer. Added expiry jitter to a cache for
+  transit timetables. I added regression tests for edge cases and documented 45 test
+  cases.
+confidences:
+  fit: 0.78
+  smart: 0.91
+  hardworking: 0.56
+  trust: 0.73

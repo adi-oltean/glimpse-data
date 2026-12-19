@@ -1,0 +1,28 @@
+id: 3215
+first_name: Cedar Demo
+last_name: Example-2215
+title: Software Engineer
+email: sample-2215@example.invalid
+company: Example Works 8
+skills:
+- Redis
+- Go
+- SQL
+- PostgreSQL
+- Kubernetes
+- Rust
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Works 8
+schools:
+- Example Technical College 23
+synced_at: '2026-10-18T04:49:57+00:00'
+applications:
+- id: 4215
+  job_id: 101
+  created_at: '2026-10-12T14:34:57+00:00'
+  updated_at: '2026-10-18T04:49:57+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

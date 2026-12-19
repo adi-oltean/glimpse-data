@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-09-25T00:00:00+00:00'
+  at: '2024-12-28T08:17:53+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-09-25T00:00:00+00:00'
-  hash: 050dc872
+  at: '2024-12-28T08:17:53+00:00'
+  hash: 23097fa5
 md:
   ok: true
-  at: '2026-09-25T00:00:00+00:00'
-  hash: e1900811
+  at: '2024-12-28T08:17:53+00:00'
+  hash: 50d31f70
 enrich:
   ok: true
-  at: '2026-09-25T00:00:00+00:00'
+  at: '2024-12-28T08:17:53+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-09-25T00:00:00+00:00'
+    at: '2024-12-28T08:17:53+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 2f5b5c93
+        input_hash: 4c36a50d
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2f5b5c93.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/4c36a50d.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores: &id001
-          role_fit: 6.4
-        overall_score: 6.4
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          role_fit: 5.2
+        overall_score: 5.2
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       screener-quality:
-        input_hash: 49fa0f6e
+        input_hash: 4cfb5897
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/49fa0f6e.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/4cfb5897.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          specificity: 8.3
-        overall_score: 8.3
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          specificity: 10
+        overall_score: 10
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       advocate-work-history:
-        input_hash: c77cdbe5
+        input_hash: a1e603ef
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/c77cdbe5.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/a1e603ef.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          delivery: 8.2
-        overall_score: 8.2
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          delivery: 7.5
+        overall_score: 7.5
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       advocate-education:
-        input_hash: c8df97b0
+        input_hash: 042d57b3
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/c8df97b0.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/042d57b3.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          learning: 6.0
-        overall_score: 6.0
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          learning: 5.1
+        overall_score: 5.1
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       advocate-projects:
-        input_hash: 1c97020e
+        input_hash: 894c2f58
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/1c97020e.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/894c2f58.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          ownership: 6.4
-        overall_score: 6.4
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          ownership: 8.0
+        overall_score: 8.0
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       composite-weighted-mean:
-        input_hash: 2aef8fff
+        input_hash: a0ac67de
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/2aef8fff.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/a0ac67de.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          mean: 7.06
-        overall_score: 7.06
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          mean: 7.16
+        overall_score: 7.16
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
       composite-llm-judge:
-        input_hash: 5865a192
+        input_hash: 12239af2
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/5865a192.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/12239af2.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores:
-          fit: 7.6
-          smart: 6.4
-          hardworking: 6.1
-          trust: 8.4
-        overall_score: 7.6
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+          fit: 4.8
+          smart: 8.3
+          hardworking: 6.5
+          trust: 10
+        overall_score: 4.8
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
         confidences:
-          fit: 0.76
-          smart: 0.71
-          hardworking: 0.85
-          trust: 0.86
-    score: 7.6
-    tier: above_average
+          fit: 0.92
+          smart: 0.83
+          hardworking: 0.61
+          trust: 0.52
+    score: 4.8
+    tier: below_average
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-09-25T00:00:00+00:00'
-    score: 6.4
+    at: '2024-12-28T08:17:53+00:00'
+    score: 5.2
     tier: average
     agents:
       screener-fit:
-        input_hash: 2f5b5c93
+        input_hash: 4c36a50d
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2f5b5c93.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/4c36a50d.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.4
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
+        overall_score: 5.2
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-09-25T00:00:00+00:00'
-    score: 6.4
+    at: '2024-12-28T08:17:53+00:00'
+    score: 5.2
     tier: average
     agents:
       screener-fit:
-        input_hash: 2f5b5c93
+        input_hash: 4c36a50d
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2f5b5c93.yaml
-        at: '2026-09-25T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/4c36a50d.yaml
+        at: '2024-12-28T08:17:53+00:00'
         model: simulated
         scores: *id001
-        overall_score: 6.4
-        brief: Simulated review for power-electrical-engineer. Simulated load changes
-          on a converter prototype. Documented 26 test cases.
-index_hash: a5c954143ff7
+        overall_score: 5.2
+        brief: Simulated review for power-electrical-engineer. Tuned dead time for
+          a three-phase inverter. I recorded thermal images at full load and documented
+          28 test cases.
+index_hash: 878a8dd65cf5

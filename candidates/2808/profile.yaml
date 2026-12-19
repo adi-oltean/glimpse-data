@@ -1,0 +1,25 @@
+id: 2808
+first_name: Sunny Demo
+last_name: Example-1808
+title: Electrical Engineer
+email: sample-1808@example.invalid
+company: Example Workshop 12
+skills:
+- UART
+- Verilog
+- SPI
+headline: Added a diagnostic port to a motor controller
+companies:
+- Example Workshop 12
+schools:
+- Example Technical College 20
+synced_at: '2026-08-17T10:16:22+00:00'
+applications:
+- id: 3808
+  job_id: 102
+  created_at: '2026-08-11T10:20:22+00:00'
+  updated_at: '2026-08-17T10:16:22+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

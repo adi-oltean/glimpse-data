@@ -1,0 +1,27 @@
+id: 1825
+first_name: Jules Demo
+last_name: Example-0825
+title: Power Electronics Engineer
+email: sample-0825@example.invalid
+company: Example Workshop 32
+skills:
+- GaN
+- Magnetics
+- Thermal analysis
+- PCB
+- PWM
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Workshop 32
+schools:
+- Example Technical College 14
+synced_at: '2025-09-01T15:39:48+00:00'
+applications:
+- id: 2825
+  job_id: 103
+  created_at: '2025-09-01T09:35:48+00:00'
+  updated_at: '2025-09-01T15:39:48+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

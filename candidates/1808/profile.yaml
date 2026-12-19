@@ -1,0 +1,25 @@
+id: 1808
+first_name: Kai Demo
+last_name: Example-0808
+title: Software Engineer
+email: sample-0808@example.invalid
+company: Example Workshop 29
+skills:
+- Redis
+- Go
+- SQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Workshop 29
+schools:
+- Example Technical College 4
+synced_at: '2025-08-29T16:21:45+00:00'
+applications:
+- id: 2808
+  job_id: 101
+  created_at: '2025-08-27T03:57:45+00:00'
+  updated_at: '2025-08-29T16:21:45+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

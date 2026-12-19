@@ -1,0 +1,19 @@
+candidate_id: 3765
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-12-02T03:46:18+00:00'
+justifications:
+  ownership: Generated example. Built a timestamp counter for a logic analyzer. I
+    tested the interface at multiple clock rates and documented 11 test cases.
+input_hash: 0b8abd6c
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/0b8abd6c.yaml
+at: '2026-12-02T03:46:18+00:00'
+model: simulated
+scores:
+  ownership: 7.3
+overall_score: 7.3
+brief: Simulated review for electrical-engineer. Built a timestamp counter for a logic
+  analyzer. I tested the interface at multiple clock rates and documented 11 test
+  cases.

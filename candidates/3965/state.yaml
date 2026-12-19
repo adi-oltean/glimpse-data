@@ -1,0 +1,152 @@
+gh:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  is_rejected_all: false
+txt:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: 57be7de8
+md:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+  hash: 8d882446
+enrich:
+  ok: true
+  at: '2026-12-18T00:00:00+00:00'
+eval:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    crew_hash: b7b7d074
+    agents:
+      screener-fit:
+        input_hash: 9d67292a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/9d67292a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: &id001
+          role_fit: 5.9
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      screener-quality:
+        input_hash: 9d57bffe
+        config_hash: be5d82cf
+        output_path: evaluations/v2-default/screener-quality/9d57bffe.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          specificity: 6.3
+        overall_score: 6.3
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      advocate-work-history:
+        input_hash: 5cda8d32
+        config_hash: b63490f0
+        output_path: evaluations/v2-default/advocate-work-history/5cda8d32.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          delivery: 2.6
+        overall_score: 2.6
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      advocate-education:
+        input_hash: d4553e8f
+        config_hash: 90b46390
+        output_path: evaluations/v2-default/advocate-education/d4553e8f.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          learning: 4.7
+        overall_score: 4.7
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      advocate-projects:
+        input_hash: b0566570
+        config_hash: 110046f8
+        output_path: evaluations/v2-default/advocate-projects/b0566570.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          ownership: 4.9
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      composite-weighted-mean:
+        input_hash: e99c6531
+        config_hash: dd7c6944
+        output_path: evaluations/v2-default/composite-weighted-mean/e99c6531.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          mean: 4.88
+        overall_score: 4.88
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+      composite-llm-judge:
+        input_hash: 0bc0df83
+        config_hash: 3921aac2
+        output_path: evaluations/v2-default/composite-llm-judge/0bc0df83.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores:
+          fit: 4.9
+          smart: 7.8
+          hardworking: 6.0
+          trust: 4.8
+        overall_score: 4.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+        confidences:
+          fit: 0.9
+          smart: 0.71
+          hardworking: 0.82
+          trust: 0.59
+    score: 4.9
+    tier: below_average
+pre-screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 5.9
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 9d67292a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/9d67292a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+screen:
+  v2-default:
+    ok: true
+    at: '2026-12-18T00:00:00+00:00'
+    score: 5.9
+    tier: average
+    agents:
+      screener-fit:
+        input_hash: 9d67292a
+        config_hash: 39a8cb21
+        output_path: evaluations/v2-default/screener-fit/9d67292a.yaml
+        at: '2026-12-18T00:00:00+00:00'
+        model: simulated
+        scores: *id001
+        overall_score: 5.9
+        brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+          sensor readings. I profiled memory use at peak load and documented 5 test
+          cases.
+index_hash: 276856995b71

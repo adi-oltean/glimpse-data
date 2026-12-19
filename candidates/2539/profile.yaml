@@ -1,0 +1,29 @@
+id: 2539
+first_name: Riley Demo
+last_name: Example-1539
+title: Power Electronics Engineer Intern
+email: sample-1539@example.invalid
+company: Example Works 12
+skills:
+- EMI
+- SPICE
+- GaN
+- Thermal analysis
+- PWM
+- PCB
+headline: Located a conducted noise peak in a motor drive
+companies:
+- Example Works 12
+schools:
+- Example Technical College 14
+synced_at: '2026-05-10T06:18:17+00:00'
+applications:
+- id: 3539
+  job_id: 103
+  created_at: '2026-05-04T11:31:17+00:00'
+  updated_at: '2026-05-10T06:18:17+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

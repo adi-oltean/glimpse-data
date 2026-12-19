@@ -1,0 +1,19 @@
+candidate_id: 2346
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-03-03T12:10:50+00:00'
+justifications:
+  role_fit: Generated example. Designed a loopback fixture for a sensor board. I compared
+    timing against a reference board and documented 36 test cases.
+input_hash: '27381919'
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/27381919.yaml
+at: '2026-03-03T12:10:50+00:00'
+model: simulated
+scores:
+  role_fit: 4.0
+overall_score: 4.0
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I compared timing against a reference board and documented 36 test
+  cases.

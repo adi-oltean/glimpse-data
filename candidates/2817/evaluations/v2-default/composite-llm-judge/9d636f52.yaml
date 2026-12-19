@@ -1,0 +1,32 @@
+candidate_id: 2817
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-08-16T11:41:26+00:00'
+justifications:
+  fit: Generated example. Designed a loopback fixture for a sensor board. I captured
+    traces on a logic analyzer and documented 56 test cases.
+  smart: Generated example. Designed a loopback fixture for a sensor board. I captured
+    traces on a logic analyzer and documented 56 test cases.
+  hardworking: Generated example. Designed a loopback fixture for a sensor board.
+    I captured traces on a logic analyzer and documented 56 test cases.
+  trust: Generated example. Designed a loopback fixture for a sensor board. I captured
+    traces on a logic analyzer and documented 56 test cases.
+input_hash: 9d636f52
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/9d636f52.yaml
+at: '2026-08-16T11:41:26+00:00'
+model: simulated
+scores:
+  fit: 5.0
+  smart: 5.8
+  hardworking: 4.5
+  trust: 7.5
+overall_score: 5.0
+brief: Simulated review for electrical-engineer. Designed a loopback fixture for a
+  sensor board. I captured traces on a logic analyzer and documented 56 test cases.
+confidences:
+  fit: 0.66
+  smart: 0.67
+  hardworking: 0.57
+  trust: 0.73

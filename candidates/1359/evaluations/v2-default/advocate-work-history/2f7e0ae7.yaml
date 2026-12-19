@@ -1,0 +1,18 @@
+candidate_id: 1359
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-04-10T11:10:20+00:00'
+justifications:
+  delivery: Generated example. Routed a low-noise microphone preamplifier. I compared
+    timing against a reference board and documented 51 test cases.
+input_hash: 2f7e0ae7
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/2f7e0ae7.yaml
+at: '2025-04-10T11:10:20+00:00'
+model: simulated
+scores:
+  delivery: 1
+overall_score: 1
+brief: Simulated review for electrical-engineer. Routed a low-noise microphone preamplifier.
+  I compared timing against a reference board and documented 51 test cases.

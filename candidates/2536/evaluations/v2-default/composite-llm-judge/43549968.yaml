@@ -1,0 +1,32 @@
+candidate_id: 2536
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-05-04T19:33:27+00:00'
+justifications:
+  fit: Generated example. Simulated load changes on a converter prototype. I checked
+    startup under load and documented 4 test cases.
+  smart: Generated example. Simulated load changes on a converter prototype. I checked
+    startup under load and documented 4 test cases.
+  hardworking: Generated example. Simulated load changes on a converter prototype.
+    I checked startup under load and documented 4 test cases.
+  trust: Generated example. Simulated load changes on a converter prototype. I checked
+    startup under load and documented 4 test cases.
+input_hash: '43549968'
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/43549968.yaml
+at: '2026-05-04T19:33:27+00:00'
+model: simulated
+scores:
+  fit: 6.4
+  smart: 4.6
+  hardworking: 7.3
+  trust: 6.5
+overall_score: 6.4
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I checked startup under load and documented 4 test cases.
+confidences:
+  fit: 0.6
+  smart: 0.53
+  hardworking: 0.79
+  trust: 0.85

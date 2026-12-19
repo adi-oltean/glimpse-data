@@ -1,0 +1,26 @@
+id: 2102
+first_name: Drew Demo
+last_name: Example-1102
+title: Software Engineer
+email: sample-1102@example.invalid
+company: Example Studio 17
+skills:
+- Redis
+- Python
+- PostgreSQL
+- SQL
+headline: Added expiry jitter to a cache for transit timetables
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 18
+synced_at: '2025-11-30T18:21:37+00:00'
+applications:
+- id: 3102
+  job_id: 101
+  created_at: '2025-11-27T22:16:37+00:00'
+  updated_at: '2025-11-30T18:21:37+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

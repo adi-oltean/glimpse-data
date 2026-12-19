@@ -1,0 +1,26 @@
+id: 1047
+first_name: Mika Demo
+last_name: Example-0047
+title: Electrical Engineer Intern
+email: sample-0047@example.invalid
+company: Example Lab 13
+skills:
+- Verilog
+- FPGA
+- I2C
+headline: Implemented a clock-domain crossing monitor
+companies:
+- Example Lab 13
+schools:
+- Example Technical College 9
+synced_at: '2025-01-08T12:52:41+00:00'
+applications:
+- id: 2047
+  job_id: 102
+  created_at: '2025-01-02T00:57:41+00:00'
+  updated_at: '2025-01-08T12:52:41+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

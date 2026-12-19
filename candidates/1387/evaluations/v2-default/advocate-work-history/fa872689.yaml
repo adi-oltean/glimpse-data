@@ -1,0 +1,18 @@
+candidate_id: 1387
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-04-14T05:55:54+00:00'
+justifications:
+  delivery: Generated example. Compared switching losses in two gate driver designs.
+    I checked startup under load and documented 11 test cases.
+input_hash: fa872689
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/fa872689.yaml
+at: '2025-04-14T05:55:54+00:00'
+model: simulated
+scores:
+  delivery: 7.4
+overall_score: 7.4
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I checked startup under load and documented 11 test cases.

@@ -1,0 +1,18 @@
+candidate_id: 1334
+agent_name: advocate-work-history
+agent_type: advocate
+layer: L1
+evaluated_at: '2025-04-01T23:18:53+00:00'
+justifications:
+  delivery: Generated example. Built a keyboard-accessible incident dashboard. I added
+    regression tests for edge cases and documented 30 test cases.
+input_hash: fcf410c4
+config_hash: b63490f0
+output_path: evaluations/v2-default/advocate-work-history/fcf410c4.yaml
+at: '2025-04-01T23:18:53+00:00'
+model: simulated
+scores:
+  delivery: 4.8
+overall_score: 4.8
+brief: Simulated review for software-engineer. Built a keyboard-accessible incident
+  dashboard. I added regression tests for edge cases and documented 30 test cases.

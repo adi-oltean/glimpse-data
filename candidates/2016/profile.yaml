@@ -1,0 +1,25 @@
+id: 2016
+first_name: Drew Demo
+last_name: Example-1016
+title: Electrical Engineer
+email: sample-1016@example.invalid
+company: Example Studio 29
+skills:
+- SystemVerilog
+- SPI
+- UART
+headline: Verified a packet arbiter under burst traffic
+companies:
+- Example Studio 29
+schools:
+- Example Technical College 15
+synced_at: '2025-11-02T13:04:30+00:00'
+applications:
+- id: 3016
+  job_id: 102
+  created_at: '2025-10-31T16:15:30+00:00'
+  updated_at: '2025-11-02T13:04:30+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

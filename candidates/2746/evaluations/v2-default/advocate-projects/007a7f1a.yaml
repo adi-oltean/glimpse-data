@@ -1,0 +1,19 @@
+candidate_id: 2746
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-07-17T16:03:08+00:00'
+justifications:
+  ownership: Generated example. Compared switching losses in two gate driver designs.
+    I compared measurements with the circuit model and documented 48 test cases.
+input_hash: 007a7f1a
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/007a7f1a.yaml
+at: '2026-07-17T16:03:08+00:00'
+model: simulated
+scores:
+  ownership: 2.4
+overall_score: 2.4
+brief: Simulated review for power-electrical-engineer. Compared switching losses in
+  two gate driver designs. I compared measurements with the circuit model and documented
+  48 test cases.

@@ -1,0 +1,28 @@
+id: 2315
+first_name: Indigo Demo
+last_name: Example-1315
+title: Software Engineer
+email: sample-1315@example.invalid
+company: Example Studio 24
+skills:
+- SQL
+- PostgreSQL
+- Redis
+- Python
+- Kubernetes
+- TypeScript
+headline: Reworked a ledger query to avoid duplicate payment rows
+companies:
+- Example Studio 24
+schools:
+- Example Technical College 17
+synced_at: '2026-02-19T15:10:05+00:00'
+applications:
+- id: 3315
+  job_id: 101
+  created_at: '2026-02-17T06:47:05+00:00'
+  updated_at: '2026-02-19T15:10:05+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

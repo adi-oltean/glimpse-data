@@ -1,0 +1,18 @@
+candidate_id: 2884
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-09-12T22:04:42+00:00'
+justifications:
+  role_fit: Generated example. Mapped hot spots on an isolated supply. I recorded
+    thermal images at full load and documented 8 test cases.
+input_hash: d53d52c3
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/d53d52c3.yaml
+at: '2026-09-12T22:04:42+00:00'
+model: simulated
+scores:
+  role_fit: 7.2
+overall_score: 7.2
+brief: Simulated review for power-electrical-engineer. Mapped hot spots on an isolated
+  supply. I recorded thermal images at full load and documented 8 test cases.

@@ -1,0 +1,27 @@
+id: 1366
+first_name: Jules Demo
+last_name: Example-0366
+title: Power Electronics Engineer
+email: sample-0366@example.invalid
+company: Example Workshop 31
+skills:
+- PCB
+- Magnetics
+- Thermal analysis
+- SPICE
+- EMI
+headline: Rerouted the high-current loop of a battery charger
+companies:
+- Example Workshop 31
+schools:
+- Example Technical College 14
+synced_at: '2025-04-08T20:21:37+00:00'
+applications:
+- id: 2366
+  job_id: 103
+  created_at: '2025-04-07T17:02:37+00:00'
+  updated_at: '2025-04-08T20:21:37+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

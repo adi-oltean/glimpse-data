@@ -1,0 +1,26 @@
+id: 2806
+first_name: Sage Demo
+last_name: Example-1806
+title: Power Electronics Engineer
+email: sample-1806@example.invalid
+company: Example Lab 20
+skills:
+- GaN
+- EMI
+- PWM
+- Thermal analysis
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Lab 20
+schools:
+- Example Technical College 7
+synced_at: '2026-08-16T18:55:56+00:00'
+applications:
+- id: 3806
+  job_id: 103
+  created_at: '2026-08-11T04:33:56+00:00'
+  updated_at: '2026-08-16T18:55:56+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

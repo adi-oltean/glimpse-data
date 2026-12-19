@@ -1,0 +1,27 @@
+id: 3374
+first_name: Max Demo
+last_name: Example-2374
+title: Software Engineer
+email: sample-2374@example.invalid
+company: Example Studio 5
+skills:
+- TypeScript
+- Redis
+- Rust
+- PostgreSQL
+- SQL
+headline: Built a keyboard-accessible incident dashboard
+companies:
+- Example Studio 5
+schools:
+- Example Technical College 5
+synced_at: '2026-10-31T06:32:40+00:00'
+applications:
+- id: 4374
+  job_id: 101
+  created_at: '2026-10-26T06:21:40+00:00'
+  updated_at: '2026-10-31T06:32:40+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

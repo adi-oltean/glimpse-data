@@ -1,0 +1,28 @@
+id: 2950
+first_name: Riley Demo
+last_name: Example-1950
+title: Power Electronics Engineer
+email: sample-1950@example.invalid
+company: Example Workshop 4
+skills:
+- Thermal analysis
+- PCB
+- Magnetics
+- EMI
+- DC-DC
+- SPICE
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Workshop 4
+schools:
+- Example Technical College 23
+synced_at: '2026-09-27T14:30:25+00:00'
+applications:
+- id: 3950
+  job_id: 103
+  created_at: '2026-09-21T11:31:25+00:00'
+  updated_at: '2026-09-27T14:30:25+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

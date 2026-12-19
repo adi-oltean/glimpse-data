@@ -1,0 +1,27 @@
+id: 1424
+first_name: Morgan Demo
+last_name: Example-0424
+title: Software Engineer
+email: sample-0424@example.invalid
+company: Example Studio 14
+skills:
+- Kubernetes
+- Redis
+- Python
+- Rust
+- PostgreSQL
+headline: Implemented a rolling upgrade check for batch workers
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 19
+synced_at: '2025-04-28T04:24:33+00:00'
+applications:
+- id: 2424
+  job_id: 101
+  created_at: '2025-04-26T05:15:33+00:00'
+  updated_at: '2025-04-28T04:24:33+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

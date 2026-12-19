@@ -1,143 +1,152 @@
 gh:
   ok: true
-  at: '2026-12-05T00:00:00+00:00'
+  at: '2024-12-30T05:42:42+00:00'
   is_rejected_all: false
 txt:
   ok: true
-  at: '2026-12-05T00:00:00+00:00'
-  hash: 23642afb
+  at: '2024-12-30T05:42:42+00:00'
+  hash: 005dd8cb
 md:
   ok: true
-  at: '2026-12-05T00:00:00+00:00'
-  hash: 90d60bfe
+  at: '2024-12-30T05:42:42+00:00'
+  hash: 3b5d6d16
 enrich:
   ok: true
-  at: '2026-12-05T00:00:00+00:00'
+  at: '2024-12-30T05:42:42+00:00'
 eval:
   v2-default:
     ok: true
-    at: '2026-12-05T00:00:00+00:00'
+    at: '2024-12-30T05:42:42+00:00'
     crew_hash: b7b7d074
     agents:
       screener-fit:
-        input_hash: 2059d764
+        input_hash: 8551443a
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2059d764.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/8551443a.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores: &id001
-          role_fit: 8.0
-        overall_score: 8.0
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          role_fit: 8.7
+        overall_score: 8.7
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       screener-quality:
-        input_hash: 0be2d978
+        input_hash: de6f7ed6
         config_hash: be5d82cf
-        output_path: evaluations/v2-default/screener-quality/0be2d978.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-quality/de6f7ed6.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          specificity: 9.5
-        overall_score: 9.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          specificity: 8.7
+        overall_score: 8.7
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       advocate-work-history:
-        input_hash: 00678ebf
+        input_hash: 11de3a49
         config_hash: b63490f0
-        output_path: evaluations/v2-default/advocate-work-history/00678ebf.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-work-history/11de3a49.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          delivery: 8.5
-        overall_score: 8.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          delivery: 5.3
+        overall_score: 5.3
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       advocate-education:
-        input_hash: 8c4de42c
+        input_hash: 2df1d24f
         config_hash: 90b46390
-        output_path: evaluations/v2-default/advocate-education/8c4de42c.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-education/2df1d24f.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          learning: 8.5
-        overall_score: 8.5
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          learning: 7.8
+        overall_score: 7.8
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       advocate-projects:
-        input_hash: 73bfc8e7
+        input_hash: 2bb6c4d8
         config_hash: 110046f8
-        output_path: evaluations/v2-default/advocate-projects/73bfc8e7.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/advocate-projects/2bb6c4d8.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          ownership: 7.0
-        overall_score: 7.0
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          ownership: 4.1
+        overall_score: 4.1
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       composite-weighted-mean:
-        input_hash: 2ab20396
+        input_hash: 6d79d2b7
         config_hash: dd7c6944
-        output_path: evaluations/v2-default/composite-weighted-mean/2ab20396.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-weighted-mean/6d79d2b7.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          mean: 8.3
-        overall_score: 8.3
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          mean: 6.92
+        overall_score: 6.92
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
       composite-llm-judge:
-        input_hash: e3ed92de
+        input_hash: c2be299d
         config_hash: 3921aac2
-        output_path: evaluations/v2-default/composite-llm-judge/e3ed92de.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/composite-llm-judge/c2be299d.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores:
-          fit: 7.1
-          smart: 8.7
-          hardworking: 8.5
-          trust: 7.8
-        overall_score: 7.1
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+          fit: 8.9
+          smart: 6.7
+          hardworking: 6.9
+          trust: 7.2
+        overall_score: 8.9
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
         confidences:
-          fit: 0.62
-          smart: 0.8
-          hardworking: 0.64
-          trust: 0.62
-    score: 7.1
-    tier: above_average
+          fit: 0.87
+          smart: 0.95
+          hardworking: 0.94
+          trust: 0.71
+    score: 8.9
+    tier: top
 pre-screen:
   v2-default:
     ok: true
-    at: '2026-12-05T00:00:00+00:00'
-    score: 8.0
+    at: '2024-12-30T05:42:42+00:00'
+    score: 8.7
     tier: top
     agents:
       screener-fit:
-        input_hash: 2059d764
+        input_hash: 8551443a
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2059d764.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/8551443a.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores: *id001
-        overall_score: 8.0
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
+        overall_score: 8.7
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
 screen:
   v2-default:
     ok: true
-    at: '2026-12-05T00:00:00+00:00'
-    score: 8.0
+    at: '2024-12-30T05:42:42+00:00'
+    score: 8.7
     tier: top
     agents:
       screener-fit:
-        input_hash: 2059d764
+        input_hash: 8551443a
         config_hash: 39a8cb21
-        output_path: evaluations/v2-default/screener-fit/2059d764.yaml
-        at: '2026-12-05T00:00:00+00:00'
+        output_path: evaluations/v2-default/screener-fit/8551443a.yaml
+        at: '2024-12-30T05:42:42+00:00'
         model: simulated
         scores: *id001
-        overall_score: 8.0
-        brief: Simulated review for electrical-engineer. Designed a loopback fixture
-          for a sensor board. Documented 25 test cases.
-index_hash: 6df2ae039a00
+        overall_score: 8.7
+        brief: Simulated review for electrical-engineer. Verified a packet arbiter
+          under burst traffic. I documented the bench setup and documented 23 test
+          cases.
+index_hash: fc07752d7411

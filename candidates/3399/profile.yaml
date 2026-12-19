@@ -1,0 +1,27 @@
+id: 3399
+first_name: Sage Demo
+last_name: Example-2399
+title: Electrical Engineer
+email: sample-2399@example.invalid
+company: Example Lab 23
+skills:
+- FPGA
+- KiCad
+- UART
+- VHDL
+- I2C
+headline: Designed a loopback fixture for a sensor board
+companies:
+- Example Lab 23
+schools:
+- Example Technical College 18
+synced_at: '2026-11-01T17:42:56+00:00'
+applications:
+- id: 4399
+  job_id: 102
+  created_at: '2026-10-28T03:10:56+00:00'
+  updated_at: '2026-11-01T17:42:56+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

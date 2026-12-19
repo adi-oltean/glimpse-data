@@ -1,0 +1,25 @@
+id: 2755
+first_name: Mika Demo
+last_name: Example-1755
+title: Power Electronics Engineer
+email: sample-1755@example.invalid
+company: Example Studio 17
+skills:
+- Magnetics
+- PCB
+- SPICE
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 16
+synced_at: '2026-07-26T14:32:20+00:00'
+applications:
+- id: 3755
+  job_id: 103
+  created_at: '2026-07-20T18:00:20+00:00'
+  updated_at: '2026-07-26T14:32:20+00:00'
+  stage_name: Review
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,18 @@
+candidate_id: 2917
+agent_name: advocate-projects
+agent_type: advocate
+layer: L1
+evaluated_at: '2026-09-25T02:25:22+00:00'
+justifications:
+  ownership: Generated example. Simulated load changes on a converter prototype. I
+    swept the input voltage and documented 18 test cases.
+input_hash: 0e800b00
+config_hash: 110046f8
+output_path: evaluations/v2-default/advocate-projects/0e800b00.yaml
+at: '2026-09-25T02:25:22+00:00'
+model: simulated
+scores:
+  ownership: 5.8
+overall_score: 5.8
+brief: Simulated review for power-electrical-engineer. Simulated load changes on a
+  converter prototype. I swept the input voltage and documented 18 test cases.

@@ -1,0 +1,20 @@
+candidate_id: 2233
+agent_name: screener-quality
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-01-18T19:49:01+00:00'
+justifications:
+  specificity: Generated example. Measured efficiency across the input range of a
+    buck converter. I recorded thermal images at full load and documented 10 test
+    cases.
+input_hash: aa66bbd4
+config_hash: be5d82cf
+output_path: evaluations/v2-default/screener-quality/aa66bbd4.yaml
+at: '2026-01-18T19:49:01+00:00'
+model: simulated
+scores:
+  specificity: 6.8
+overall_score: 6.8
+brief: Simulated review for power-electrical-engineer. Measured efficiency across
+  the input range of a buck converter. I recorded thermal images at full load and
+  documented 10 test cases.

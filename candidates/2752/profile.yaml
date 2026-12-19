@@ -1,0 +1,26 @@
+id: 2752
+first_name: Riley Demo
+last_name: Example-1752
+title: Power Electronics Engineer Intern
+email: sample-1752@example.invalid
+company: Example Studio 13
+skills:
+- GaN
+- DC-DC
+- EMI
+headline: Compared switching losses in two gate driver designs
+companies:
+- Example Studio 13
+schools:
+- Example Technical College 5
+synced_at: '2026-07-26T14:35:04+00:00'
+applications:
+- id: 3752
+  job_id: 103
+  created_at: '2026-07-19T19:21:04+00:00'
+  updated_at: '2026-07-26T14:35:04+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic
+- intern

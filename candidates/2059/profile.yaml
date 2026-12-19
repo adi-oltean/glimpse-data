@@ -1,0 +1,27 @@
+id: 2059
+first_name: Kai Demo
+last_name: Example-1059
+title: Power Electronics Engineer
+email: sample-1059@example.invalid
+company: Example Works 24
+skills:
+- Thermal analysis
+- PCB
+- EMI
+- Magnetics
+- DC-DC
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 24
+schools:
+- Example Technical College 6
+synced_at: '2025-11-16T12:07:35+00:00'
+applications:
+- id: 3059
+  job_id: 103
+  created_at: '2025-11-13T05:37:35+00:00'
+  updated_at: '2025-11-16T12:07:35+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

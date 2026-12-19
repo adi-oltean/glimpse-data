@@ -1,0 +1,27 @@
+id: 3308
+first_name: Quinn Demo
+last_name: Example-2308
+title: Software Engineer
+email: sample-2308@example.invalid
+company: Example Studio 14
+skills:
+- PostgreSQL
+- Python
+- TypeScript
+- Rust
+- SQL
+headline: Partitioned an event store by ingestion date
+companies:
+- Example Studio 14
+schools:
+- Example Technical College 3
+synced_at: '2026-10-23T10:50:18+00:00'
+applications:
+- id: 4308
+  job_id: 101
+  created_at: '2026-10-21T18:35:18+00:00'
+  updated_at: '2026-10-23T10:50:18+00:00'
+  stage_name: Technical interview
+  status: in_process
+tags:
+- synthetic

@@ -1,0 +1,27 @@
+id: 1192
+first_name: Remy Demo
+last_name: Example-0192
+title: Power Electronics Engineer
+email: sample-0192@example.invalid
+company: Example Works 32
+skills:
+- Thermal analysis
+- DC-DC
+- SPICE
+- GaN
+- Magnetics
+headline: Mapped hot spots on an isolated supply
+companies:
+- Example Works 32
+schools:
+- Example Technical College 2
+synced_at: '2025-02-21T17:26:46+00:00'
+applications:
+- id: 2192
+  job_id: 103
+  created_at: '2025-02-16T07:31:46+00:00'
+  updated_at: '2025-02-21T17:26:46+00:00'
+  stage_name: Phone screen
+  status: in_process
+tags:
+- synthetic

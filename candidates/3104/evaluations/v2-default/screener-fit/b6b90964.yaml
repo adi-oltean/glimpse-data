@@ -1,0 +1,18 @@
+candidate_id: 3104
+agent_name: screener-fit
+agent_type: adversarial
+layer: L1
+evaluated_at: '2026-10-04T22:58:26+00:00'
+justifications:
+  role_fit: Generated example. Wrote a collector for out-of-order sensor readings.
+    I checked recovery after a restart and documented 38 test cases.
+input_hash: b6b90964
+config_hash: 39a8cb21
+output_path: evaluations/v2-default/screener-fit/b6b90964.yaml
+at: '2026-10-04T22:58:26+00:00'
+model: simulated
+scores:
+  role_fit: 10
+overall_score: 10
+brief: Simulated review for software-engineer. Wrote a collector for out-of-order
+  sensor readings. I checked recovery after a restart and documented 38 test cases.

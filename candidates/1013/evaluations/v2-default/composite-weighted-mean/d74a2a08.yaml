@@ -1,0 +1,19 @@
+candidate_id: 1013
+agent_name: composite-weighted-mean
+agent_type: aggregator
+layer: L2
+evaluated_at: '2024-12-27T22:57:23+00:00'
+justifications:
+  mean: Generated example. Implemented a rolling upgrade check for batch workers.
+    I added regression tests for edge cases and documented 23 test cases.
+input_hash: d74a2a08
+config_hash: dd7c6944
+output_path: evaluations/v2-default/composite-weighted-mean/d74a2a08.yaml
+at: '2024-12-27T22:57:23+00:00'
+model: simulated
+scores:
+  mean: 6.26
+overall_score: 6.26
+brief: Simulated review for software-engineer. Implemented a rolling upgrade check
+  for batch workers. I added regression tests for edge cases and documented 23 test
+  cases.

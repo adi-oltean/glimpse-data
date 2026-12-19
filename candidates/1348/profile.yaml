@@ -1,0 +1,27 @@
+id: 1348
+first_name: Sam Demo
+last_name: Example-0348
+title: Power Electronics Engineer
+email: sample-0348@example.invalid
+company: Example Studio 17
+skills:
+- Magnetics
+- Thermal analysis
+- GaN
+headline: Characterized core heating in a transformer prototype
+companies:
+- Example Studio 17
+schools:
+- Example Technical College 3
+synced_at: '2025-04-09T05:18:57+00:00'
+applications:
+- id: 2348
+  job_id: 103
+  created_at: '2025-04-02T19:46:57+00:00'
+  updated_at: '2025-04-09T05:18:57+00:00'
+  stage_name: Review
+  status: rejected
+  rejected_at: '2025-04-09T05:18:57+00:00'
+  rejected_by: Demo Reviewer
+tags:
+- synthetic

@@ -1,0 +1,32 @@
+candidate_id: 3378
+agent_name: composite-llm-judge
+agent_type: aggregator
+layer: L2
+evaluated_at: '2026-10-27T07:17:26+00:00'
+justifications:
+  fit: Generated example. Added a diagnostic port to a motor controller. I documented
+    the bench setup and documented 11 test cases.
+  smart: Generated example. Added a diagnostic port to a motor controller. I documented
+    the bench setup and documented 11 test cases.
+  hardworking: Generated example. Added a diagnostic port to a motor controller. I
+    documented the bench setup and documented 11 test cases.
+  trust: Generated example. Added a diagnostic port to a motor controller. I documented
+    the bench setup and documented 11 test cases.
+input_hash: 35d1ace5
+config_hash: 3921aac2
+output_path: evaluations/v2-default/composite-llm-judge/35d1ace5.yaml
+at: '2026-10-27T07:17:26+00:00'
+model: simulated
+scores:
+  fit: 4.9
+  smart: 5.7
+  hardworking: 5.0
+  trust: 5.8
+overall_score: 4.9
+brief: Simulated review for electrical-engineer. Added a diagnostic port to a motor
+  controller. I documented the bench setup and documented 11 test cases.
+confidences:
+  fit: 0.92
+  smart: 0.74
+  hardworking: 0.81
+  trust: 0.7
